@@ -44819,276 +44819,276 @@ date,uf,key,value,unit,source
 2026-04-30,TO,delinquency_vehicle,6.077505,%,BCB SCR.data v2
 2026-04-30,TO,problem_assets_pf,13.903757,%,BCB SCR.data v2
 2026-04-30,TO,problem_assets_pj,6.943688,%,BCB SCR.data v2
-2026-05-31,AC,credit_balance_pf,15122.464954,R$ mi,BCB SCR.data v2
-2026-05-31,AC,credit_balance_pj,4833.381028,R$ mi,BCB SCR.data v2
-2026-05-31,AC,delinquency_card,12.815662,%,BCB SCR.data v2
-2026-05-31,AC,delinquency_personal,5.296556,%,BCB SCR.data v2
-2026-05-31,AC,delinquency_pf,6.916279,%,BCB SCR.data v2
-2026-05-31,AC,delinquency_pj,5.047792,%,BCB SCR.data v2
-2026-05-31,AC,delinquency_revolving,18.564968,%,BCB SCR.data v2
-2026-05-31,AC,delinquency_vehicle,5.125969,%,BCB SCR.data v2
-2026-05-31,AC,problem_assets_pf,10.128438,%,BCB SCR.data v2
-2026-05-31,AC,problem_assets_pj,6.900853,%,BCB SCR.data v2
-2026-05-31,AL,credit_balance_pf,43559.983996,R$ mi,BCB SCR.data v2
-2026-05-31,AL,credit_balance_pj,16541.755429,R$ mi,BCB SCR.data v2
-2026-05-31,AL,delinquency_card,13.219019,%,BCB SCR.data v2
-2026-05-31,AL,delinquency_personal,5.372376,%,BCB SCR.data v2
-2026-05-31,AL,delinquency_pf,6.977464,%,BCB SCR.data v2
-2026-05-31,AL,delinquency_pj,3.40365,%,BCB SCR.data v2
-2026-05-31,AL,delinquency_revolving,33.743847,%,BCB SCR.data v2
-2026-05-31,AL,delinquency_vehicle,9.99027,%,BCB SCR.data v2
-2026-05-31,AL,problem_assets_pf,10.020461,%,BCB SCR.data v2
-2026-05-31,AL,problem_assets_pj,6.426188,%,BCB SCR.data v2
-2026-05-31,AM,credit_balance_pf,46026.700349,R$ mi,BCB SCR.data v2
-2026-05-31,AM,credit_balance_pj,33759.880779,R$ mi,BCB SCR.data v2
-2026-05-31,AM,delinquency_card,13.442298,%,BCB SCR.data v2
-2026-05-31,AM,delinquency_personal,6.401482,%,BCB SCR.data v2
-2026-05-31,AM,delinquency_pf,7.378709,%,BCB SCR.data v2
-2026-05-31,AM,delinquency_pj,4.406399,%,BCB SCR.data v2
-2026-05-31,AM,delinquency_revolving,22.797245,%,BCB SCR.data v2
-2026-05-31,AM,delinquency_vehicle,7.94712,%,BCB SCR.data v2
-2026-05-31,AM,problem_assets_pf,10.711772,%,BCB SCR.data v2
-2026-05-31,AM,problem_assets_pj,6.066505,%,BCB SCR.data v2
-2026-05-31,AP,credit_balance_pf,13513.371396,R$ mi,BCB SCR.data v2
-2026-05-31,AP,credit_balance_pj,6239.292807,R$ mi,BCB SCR.data v2
-2026-05-31,AP,delinquency_card,17.314748,%,BCB SCR.data v2
-2026-05-31,AP,delinquency_personal,5.296635,%,BCB SCR.data v2
-2026-05-31,AP,delinquency_pf,7.083823,%,BCB SCR.data v2
-2026-05-31,AP,delinquency_pj,4.67003,%,BCB SCR.data v2
-2026-05-31,AP,delinquency_revolving,23.053079,%,BCB SCR.data v2
-2026-05-31,AP,delinquency_vehicle,5.744784,%,BCB SCR.data v2
-2026-05-31,AP,problem_assets_pf,10.931499,%,BCB SCR.data v2
-2026-05-31,AP,problem_assets_pj,7.304971,%,BCB SCR.data v2
-2026-05-31,BA,credit_balance_pf,194748.444768,R$ mi,BCB SCR.data v2
-2026-05-31,BA,credit_balance_pj,102786.62112,R$ mi,BCB SCR.data v2
-2026-05-31,BA,delinquency_card,13.0019,%,BCB SCR.data v2
-2026-05-31,BA,delinquency_personal,6.300476,%,BCB SCR.data v2
-2026-05-31,BA,delinquency_pf,7.357605,%,BCB SCR.data v2
-2026-05-31,BA,delinquency_pj,3.24753,%,BCB SCR.data v2
-2026-05-31,BA,delinquency_revolving,26.208526,%,BCB SCR.data v2
-2026-05-31,BA,delinquency_vehicle,7.243107,%,BCB SCR.data v2
-2026-05-31,BA,problem_assets_pf,10.643533,%,BCB SCR.data v2
-2026-05-31,BA,problem_assets_pj,6.112482,%,BCB SCR.data v2
-2026-05-31,CE,credit_balance_pf,116432.198085,R$ mi,BCB SCR.data v2
-2026-05-31,CE,credit_balance_pj,56778.121316,R$ mi,BCB SCR.data v2
-2026-05-31,CE,delinquency_card,11.508145,%,BCB SCR.data v2
-2026-05-31,CE,delinquency_personal,5.422813,%,BCB SCR.data v2
-2026-05-31,CE,delinquency_pf,6.239629,%,BCB SCR.data v2
-2026-05-31,CE,delinquency_pj,4.041338,%,BCB SCR.data v2
-2026-05-31,CE,delinquency_revolving,29.193222,%,BCB SCR.data v2
-2026-05-31,CE,delinquency_vehicle,6.414534,%,BCB SCR.data v2
-2026-05-31,CE,problem_assets_pf,9.158167,%,BCB SCR.data v2
-2026-05-31,CE,problem_assets_pj,6.898102,%,BCB SCR.data v2
-2026-05-31,DF,credit_balance_pf,107087.563819,R$ mi,BCB SCR.data v2
-2026-05-31,DF,credit_balance_pj,71480.612588,R$ mi,BCB SCR.data v2
-2026-05-31,DF,delinquency_card,9.295195,%,BCB SCR.data v2
-2026-05-31,DF,delinquency_personal,4.209066,%,BCB SCR.data v2
-2026-05-31,DF,delinquency_pf,4.532187,%,BCB SCR.data v2
-2026-05-31,DF,delinquency_pj,2.034057,%,BCB SCR.data v2
-2026-05-31,DF,delinquency_revolving,23.671751,%,BCB SCR.data v2
-2026-05-31,DF,delinquency_vehicle,5.349828,%,BCB SCR.data v2
-2026-05-31,DF,problem_assets_pf,7.4699,%,BCB SCR.data v2
-2026-05-31,DF,problem_assets_pj,3.671913,%,BCB SCR.data v2
-2026-05-31,ES,credit_balance_pf,78329.43767,R$ mi,BCB SCR.data v2
-2026-05-31,ES,credit_balance_pj,52834.344435,R$ mi,BCB SCR.data v2
-2026-05-31,ES,delinquency_card,8.854915,%,BCB SCR.data v2
-2026-05-31,ES,delinquency_personal,5.332288,%,BCB SCR.data v2
-2026-05-31,ES,delinquency_pf,4.704741,%,BCB SCR.data v2
-2026-05-31,ES,delinquency_pj,3.138492,%,BCB SCR.data v2
-2026-05-31,ES,delinquency_revolving,21.598896,%,BCB SCR.data v2
-2026-05-31,ES,delinquency_vehicle,4.82355,%,BCB SCR.data v2
-2026-05-31,ES,problem_assets_pf,7.498701,%,BCB SCR.data v2
-2026-05-31,ES,problem_assets_pj,8.844444,%,BCB SCR.data v2
-2026-05-31,GO,credit_balance_pf,257136.664972,R$ mi,BCB SCR.data v2
-2026-05-31,GO,credit_balance_pj,88630.648104,R$ mi,BCB SCR.data v2
-2026-05-31,GO,delinquency_card,11.816988,%,BCB SCR.data v2
-2026-05-31,GO,delinquency_personal,7.206111,%,BCB SCR.data v2
-2026-05-31,GO,delinquency_pf,7.433272,%,BCB SCR.data v2
-2026-05-31,GO,delinquency_pj,4.650718,%,BCB SCR.data v2
-2026-05-31,GO,delinquency_revolving,19.23055,%,BCB SCR.data v2
-2026-05-31,GO,delinquency_vehicle,6.787492,%,BCB SCR.data v2
-2026-05-31,GO,problem_assets_pf,11.920253,%,BCB SCR.data v2
-2026-05-31,GO,problem_assets_pj,8.921187,%,BCB SCR.data v2
-2026-05-31,MA,credit_balance_pf,90377.780441,R$ mi,BCB SCR.data v2
-2026-05-31,MA,credit_balance_pj,25128.934298,R$ mi,BCB SCR.data v2
-2026-05-31,MA,delinquency_card,12.492954,%,BCB SCR.data v2
-2026-05-31,MA,delinquency_personal,5.646233,%,BCB SCR.data v2
-2026-05-31,MA,delinquency_pf,9.670144,%,BCB SCR.data v2
-2026-05-31,MA,delinquency_pj,6.630034,%,BCB SCR.data v2
-2026-05-31,MA,delinquency_revolving,19.880045,%,BCB SCR.data v2
-2026-05-31,MA,delinquency_vehicle,6.571308,%,BCB SCR.data v2
-2026-05-31,MA,problem_assets_pf,13.68065,%,BCB SCR.data v2
-2026-05-31,MA,problem_assets_pj,9.898734,%,BCB SCR.data v2
-2026-05-31,MG,credit_balance_pf,444646.461071,R$ mi,BCB SCR.data v2
-2026-05-31,MG,credit_balance_pj,224870.959536,R$ mi,BCB SCR.data v2
-2026-05-31,MG,delinquency_card,9.287517,%,BCB SCR.data v2
-2026-05-31,MG,delinquency_personal,5.8878,%,BCB SCR.data v2
-2026-05-31,MG,delinquency_pf,5.490324,%,BCB SCR.data v2
-2026-05-31,MG,delinquency_pj,3.421908,%,BCB SCR.data v2
-2026-05-31,MG,delinquency_revolving,19.017848,%,BCB SCR.data v2
-2026-05-31,MG,delinquency_vehicle,5.89999,%,BCB SCR.data v2
-2026-05-31,MG,problem_assets_pf,8.896278,%,BCB SCR.data v2
-2026-05-31,MG,problem_assets_pj,6.124328,%,BCB SCR.data v2
-2026-05-31,MS,credit_balance_pf,104481.076507,R$ mi,BCB SCR.data v2
-2026-05-31,MS,credit_balance_pj,38284.364422,R$ mi,BCB SCR.data v2
-2026-05-31,MS,delinquency_card,11.851098,%,BCB SCR.data v2
-2026-05-31,MS,delinquency_personal,5.845729,%,BCB SCR.data v2
-2026-05-31,MS,delinquency_pf,7.231811,%,BCB SCR.data v2
-2026-05-31,MS,delinquency_pj,4.827146,%,BCB SCR.data v2
-2026-05-31,MS,delinquency_revolving,15.84766,%,BCB SCR.data v2
-2026-05-31,MS,delinquency_vehicle,6.417692,%,BCB SCR.data v2
-2026-05-31,MS,problem_assets_pf,11.915934,%,BCB SCR.data v2
-2026-05-31,MS,problem_assets_pj,9.994669,%,BCB SCR.data v2
-2026-05-31,MT,credit_balance_pf,180412.510884,R$ mi,BCB SCR.data v2
-2026-05-31,MT,credit_balance_pj,82483.197449,R$ mi,BCB SCR.data v2
-2026-05-31,MT,delinquency_card,11.08917,%,BCB SCR.data v2
-2026-05-31,MT,delinquency_personal,6.679791,%,BCB SCR.data v2
-2026-05-31,MT,delinquency_pf,6.416387,%,BCB SCR.data v2
-2026-05-31,MT,delinquency_pj,4.364733,%,BCB SCR.data v2
-2026-05-31,MT,delinquency_revolving,14.795745,%,BCB SCR.data v2
-2026-05-31,MT,delinquency_vehicle,5.617424,%,BCB SCR.data v2
-2026-05-31,MT,problem_assets_pf,10.795801,%,BCB SCR.data v2
-2026-05-31,MT,problem_assets_pj,7.749317,%,BCB SCR.data v2
-2026-05-31,PA,credit_balance_pf,113767.506523,R$ mi,BCB SCR.data v2
-2026-05-31,PA,credit_balance_pj,53713.304076,R$ mi,BCB SCR.data v2
-2026-05-31,PA,delinquency_card,12.516997,%,BCB SCR.data v2
-2026-05-31,PA,delinquency_personal,5.573134,%,BCB SCR.data v2
-2026-05-31,PA,delinquency_pf,7.343703,%,BCB SCR.data v2
-2026-05-31,PA,delinquency_pj,4.520479,%,BCB SCR.data v2
-2026-05-31,PA,delinquency_revolving,22.410552,%,BCB SCR.data v2
-2026-05-31,PA,delinquency_vehicle,7.686533,%,BCB SCR.data v2
-2026-05-31,PA,problem_assets_pf,10.613852,%,BCB SCR.data v2
-2026-05-31,PA,problem_assets_pj,7.110342,%,BCB SCR.data v2
-2026-05-31,PB,credit_balance_pf,63056.201036,R$ mi,BCB SCR.data v2
-2026-05-31,PB,credit_balance_pj,14898.392742,R$ mi,BCB SCR.data v2
-2026-05-31,PB,delinquency_card,11.680074,%,BCB SCR.data v2
-2026-05-31,PB,delinquency_personal,4.955952,%,BCB SCR.data v2
-2026-05-31,PB,delinquency_pf,5.552932,%,BCB SCR.data v2
-2026-05-31,PB,delinquency_pj,9.062208,%,BCB SCR.data v2
-2026-05-31,PB,delinquency_revolving,28.262656,%,BCB SCR.data v2
-2026-05-31,PB,delinquency_vehicle,6.020615,%,BCB SCR.data v2
-2026-05-31,PB,problem_assets_pf,9.318399,%,BCB SCR.data v2
-2026-05-31,PB,problem_assets_pj,11.120321,%,BCB SCR.data v2
-2026-05-31,PE,credit_balance_pf,122068.205281,R$ mi,BCB SCR.data v2
-2026-05-31,PE,credit_balance_pj,50975.207099,R$ mi,BCB SCR.data v2
-2026-05-31,PE,delinquency_card,12.49676,%,BCB SCR.data v2
-2026-05-31,PE,delinquency_personal,5.64617,%,BCB SCR.data v2
-2026-05-31,PE,delinquency_pf,6.637908,%,BCB SCR.data v2
-2026-05-31,PE,delinquency_pj,3.473861,%,BCB SCR.data v2
-2026-05-31,PE,delinquency_revolving,27.565743,%,BCB SCR.data v2
-2026-05-31,PE,delinquency_vehicle,7.353001,%,BCB SCR.data v2
-2026-05-31,PE,problem_assets_pf,9.825092,%,BCB SCR.data v2
-2026-05-31,PE,problem_assets_pj,6.469688,%,BCB SCR.data v2
-2026-05-31,PI,credit_balance_pf,41062.17005,R$ mi,BCB SCR.data v2
-2026-05-31,PI,credit_balance_pj,28108.660716,R$ mi,BCB SCR.data v2
-2026-05-31,PI,delinquency_card,12.735477,%,BCB SCR.data v2
-2026-05-31,PI,delinquency_personal,5.316606,%,BCB SCR.data v2
-2026-05-31,PI,delinquency_pf,6.868975,%,BCB SCR.data v2
-2026-05-31,PI,delinquency_pj,2.795899,%,BCB SCR.data v2
-2026-05-31,PI,delinquency_revolving,25.182569,%,BCB SCR.data v2
-2026-05-31,PI,delinquency_vehicle,7.288958,%,BCB SCR.data v2
-2026-05-31,PI,problem_assets_pf,10.550424,%,BCB SCR.data v2
-2026-05-31,PI,problem_assets_pj,3.90194,%,BCB SCR.data v2
-2026-05-31,PR,credit_balance_pf,351360.619046,R$ mi,BCB SCR.data v2
-2026-05-31,PR,credit_balance_pj,211606.114063,R$ mi,BCB SCR.data v2
-2026-05-31,PR,delinquency_card,9.663569,%,BCB SCR.data v2
-2026-05-31,PR,delinquency_personal,5.430633,%,BCB SCR.data v2
-2026-05-31,PR,delinquency_pf,5.028261,%,BCB SCR.data v2
-2026-05-31,PR,delinquency_pj,3.652629,%,BCB SCR.data v2
-2026-05-31,PR,delinquency_revolving,20.149157,%,BCB SCR.data v2
-2026-05-31,PR,delinquency_vehicle,5.956649,%,BCB SCR.data v2
-2026-05-31,PR,problem_assets_pf,8.200884,%,BCB SCR.data v2
-2026-05-31,PR,problem_assets_pj,6.586884,%,BCB SCR.data v2
-2026-05-31,RJ,credit_balance_pf,292605.451636,R$ mi,BCB SCR.data v2
-2026-05-31,RJ,credit_balance_pj,285291.371903,R$ mi,BCB SCR.data v2
-2026-05-31,RJ,delinquency_card,11.423061,%,BCB SCR.data v2
-2026-05-31,RJ,delinquency_personal,6.174823,%,BCB SCR.data v2
-2026-05-31,RJ,delinquency_pf,6.935059,%,BCB SCR.data v2
-2026-05-31,RJ,delinquency_pj,1.881734,%,BCB SCR.data v2
-2026-05-31,RJ,delinquency_revolving,22.813958,%,BCB SCR.data v2
-2026-05-31,RJ,delinquency_vehicle,10.507866,%,BCB SCR.data v2
-2026-05-31,RJ,problem_assets_pf,10.038041,%,BCB SCR.data v2
-2026-05-31,RJ,problem_assets_pj,7.231532,%,BCB SCR.data v2
-2026-05-31,RN,credit_balance_pf,53428.843896,R$ mi,BCB SCR.data v2
-2026-05-31,RN,credit_balance_pj,19293.177867,R$ mi,BCB SCR.data v2
-2026-05-31,RN,delinquency_card,12.638534,%,BCB SCR.data v2
-2026-05-31,RN,delinquency_personal,5.161586,%,BCB SCR.data v2
-2026-05-31,RN,delinquency_pf,6.092149,%,BCB SCR.data v2
-2026-05-31,RN,delinquency_pj,3.974948,%,BCB SCR.data v2
-2026-05-31,RN,delinquency_revolving,32.047285,%,BCB SCR.data v2
-2026-05-31,RN,delinquency_vehicle,6.030888,%,BCB SCR.data v2
-2026-05-31,RN,problem_assets_pf,10.085542,%,BCB SCR.data v2
-2026-05-31,RN,problem_assets_pj,5.757682,%,BCB SCR.data v2
-2026-05-31,RO,credit_balance_pf,52483.852646,R$ mi,BCB SCR.data v2
-2026-05-31,RO,credit_balance_pj,12404.747509,R$ mi,BCB SCR.data v2
-2026-05-31,RO,delinquency_card,10.9122,%,BCB SCR.data v2
-2026-05-31,RO,delinquency_personal,6.470137,%,BCB SCR.data v2
-2026-05-31,RO,delinquency_pf,6.862659,%,BCB SCR.data v2
-2026-05-31,RO,delinquency_pj,6.24291,%,BCB SCR.data v2
-2026-05-31,RO,delinquency_revolving,13.425409,%,BCB SCR.data v2
-2026-05-31,RO,delinquency_vehicle,5.802692,%,BCB SCR.data v2
-2026-05-31,RO,problem_assets_pf,10.524692,%,BCB SCR.data v2
-2026-05-31,RO,problem_assets_pj,9.55355,%,BCB SCR.data v2
-2026-05-31,RR,credit_balance_pf,13045.166668,R$ mi,BCB SCR.data v2
-2026-05-31,RR,credit_balance_pj,3726.924215,R$ mi,BCB SCR.data v2
-2026-05-31,RR,delinquency_card,14.233227,%,BCB SCR.data v2
-2026-05-31,RR,delinquency_personal,6.934763,%,BCB SCR.data v2
-2026-05-31,RR,delinquency_pf,7.20208,%,BCB SCR.data v2
-2026-05-31,RR,delinquency_pj,4.454481,%,BCB SCR.data v2
-2026-05-31,RR,delinquency_revolving,17.735203,%,BCB SCR.data v2
-2026-05-31,RR,delinquency_vehicle,6.784406,%,BCB SCR.data v2
-2026-05-31,RR,problem_assets_pf,10.155866,%,BCB SCR.data v2
-2026-05-31,RR,problem_assets_pj,6.592847,%,BCB SCR.data v2
-2026-05-31,RS,credit_balance_pf,346906.109939,R$ mi,BCB SCR.data v2
-2026-05-31,RS,credit_balance_pj,186017.800842,R$ mi,BCB SCR.data v2
-2026-05-31,RS,delinquency_card,9.996581,%,BCB SCR.data v2
-2026-05-31,RS,delinquency_personal,6.259715,%,BCB SCR.data v2
-2026-05-31,RS,delinquency_pf,5.603404,%,BCB SCR.data v2
-2026-05-31,RS,delinquency_pj,3.594514,%,BCB SCR.data v2
-2026-05-31,RS,delinquency_revolving,16.978366,%,BCB SCR.data v2
-2026-05-31,RS,delinquency_vehicle,6.690801,%,BCB SCR.data v2
-2026-05-31,RS,problem_assets_pf,9.083471,%,BCB SCR.data v2
-2026-05-31,RS,problem_assets_pj,6.359475,%,BCB SCR.data v2
-2026-05-31,SC,credit_balance_pf,229528.507571,R$ mi,BCB SCR.data v2
-2026-05-31,SC,credit_balance_pj,181664.530006,R$ mi,BCB SCR.data v2
-2026-05-31,SC,delinquency_card,8.340872,%,BCB SCR.data v2
-2026-05-31,SC,delinquency_personal,5.689438,%,BCB SCR.data v2
-2026-05-31,SC,delinquency_pf,4.460902,%,BCB SCR.data v2
-2026-05-31,SC,delinquency_pj,2.869122,%,BCB SCR.data v2
-2026-05-31,SC,delinquency_revolving,13.10787,%,BCB SCR.data v2
-2026-05-31,SC,delinquency_vehicle,5.949539,%,BCB SCR.data v2
-2026-05-31,SC,problem_assets_pf,7.082727,%,BCB SCR.data v2
-2026-05-31,SC,problem_assets_pj,5.27641,%,BCB SCR.data v2
-2026-05-31,SE,credit_balance_pf,37406.611592,R$ mi,BCB SCR.data v2
-2026-05-31,SE,credit_balance_pj,10168.434836,R$ mi,BCB SCR.data v2
-2026-05-31,SE,delinquency_card,11.741365,%,BCB SCR.data v2
-2026-05-31,SE,delinquency_personal,5.901256,%,BCB SCR.data v2
-2026-05-31,SE,delinquency_pf,6.151424,%,BCB SCR.data v2
-2026-05-31,SE,delinquency_pj,4.755395,%,BCB SCR.data v2
-2026-05-31,SE,delinquency_revolving,28.507585,%,BCB SCR.data v2
-2026-05-31,SE,delinquency_vehicle,7.531506,%,BCB SCR.data v2
-2026-05-31,SE,problem_assets_pf,9.170286,%,BCB SCR.data v2
-2026-05-31,SE,problem_assets_pj,8.06513,%,BCB SCR.data v2
-2026-05-31,SP,credit_balance_pf,1240958.921009,R$ mi,BCB SCR.data v2
-2026-05-31,SP,credit_balance_pj,1022131.921218,R$ mi,BCB SCR.data v2
-2026-05-31,SP,delinquency_card,10.240436,%,BCB SCR.data v2
-2026-05-31,SP,delinquency_personal,6.120566,%,BCB SCR.data v2
-2026-05-31,SP,delinquency_pf,5.211505,%,BCB SCR.data v2
-2026-05-31,SP,delinquency_pj,2.301141,%,BCB SCR.data v2
-2026-05-31,SP,delinquency_revolving,19.101803,%,BCB SCR.data v2
-2026-05-31,SP,delinquency_vehicle,5.982733,%,BCB SCR.data v2
-2026-05-31,SP,problem_assets_pf,8.271079,%,BCB SCR.data v2
-2026-05-31,SP,problem_assets_pj,6.795243,%,BCB SCR.data v2
-2026-05-31,TO,credit_balance_pf,43538.63007,R$ mi,BCB SCR.data v2
-2026-05-31,TO,credit_balance_pj,16703.24092,R$ mi,BCB SCR.data v2
-2026-05-31,TO,delinquency_card,11.969811,%,BCB SCR.data v2
-2026-05-31,TO,delinquency_personal,7.299203,%,BCB SCR.data v2
-2026-05-31,TO,delinquency_pf,9.679185,%,BCB SCR.data v2
-2026-05-31,TO,delinquency_pj,4.353587,%,BCB SCR.data v2
-2026-05-31,TO,delinquency_revolving,16.074661,%,BCB SCR.data v2
-2026-05-31,TO,delinquency_vehicle,6.174718,%,BCB SCR.data v2
-2026-05-31,TO,problem_assets_pf,14.097179,%,BCB SCR.data v2
-2026-05-31,TO,problem_assets_pj,6.66236,%,BCB SCR.data v2
+2026-05-31,AC,credit_balance_pf,15122.545628,R$ mi,BCB SCR.data v2
+2026-05-31,AC,credit_balance_pj,4833.5044,R$ mi,BCB SCR.data v2
+2026-05-31,AC,delinquency_card,12.815214,%,BCB SCR.data v2
+2026-05-31,AC,delinquency_personal,5.298582,%,BCB SCR.data v2
+2026-05-31,AC,delinquency_pf,6.916341,%,BCB SCR.data v2
+2026-05-31,AC,delinquency_pj,5.047663,%,BCB SCR.data v2
+2026-05-31,AC,delinquency_revolving,18.596362,%,BCB SCR.data v2
+2026-05-31,AC,delinquency_vehicle,5.125809,%,BCB SCR.data v2
+2026-05-31,AC,problem_assets_pf,10.127996,%,BCB SCR.data v2
+2026-05-31,AC,problem_assets_pj,6.900144,%,BCB SCR.data v2
+2026-05-31,AL,credit_balance_pf,43557.601345,R$ mi,BCB SCR.data v2
+2026-05-31,AL,credit_balance_pj,16541.979527,R$ mi,BCB SCR.data v2
+2026-05-31,AL,delinquency_card,13.223256,%,BCB SCR.data v2
+2026-05-31,AL,delinquency_personal,5.371582,%,BCB SCR.data v2
+2026-05-31,AL,delinquency_pf,6.978604,%,BCB SCR.data v2
+2026-05-31,AL,delinquency_pj,3.403451,%,BCB SCR.data v2
+2026-05-31,AL,delinquency_revolving,33.753294,%,BCB SCR.data v2
+2026-05-31,AL,delinquency_vehicle,9.994454,%,BCB SCR.data v2
+2026-05-31,AL,problem_assets_pf,10.024187,%,BCB SCR.data v2
+2026-05-31,AL,problem_assets_pj,6.425411,%,BCB SCR.data v2
+2026-05-31,AM,credit_balance_pf,46015.291632,R$ mi,BCB SCR.data v2
+2026-05-31,AM,credit_balance_pj,33759.643498,R$ mi,BCB SCR.data v2
+2026-05-31,AM,delinquency_card,13.444899,%,BCB SCR.data v2
+2026-05-31,AM,delinquency_personal,6.401201,%,BCB SCR.data v2
+2026-05-31,AM,delinquency_pf,7.379024,%,BCB SCR.data v2
+2026-05-31,AM,delinquency_pj,4.40643,%,BCB SCR.data v2
+2026-05-31,AM,delinquency_revolving,22.809844,%,BCB SCR.data v2
+2026-05-31,AM,delinquency_vehicle,7.946409,%,BCB SCR.data v2
+2026-05-31,AM,problem_assets_pf,10.711539,%,BCB SCR.data v2
+2026-05-31,AM,problem_assets_pj,6.066548,%,BCB SCR.data v2
+2026-05-31,AP,credit_balance_pf,13516.946559,R$ mi,BCB SCR.data v2
+2026-05-31,AP,credit_balance_pj,6240.390515,R$ mi,BCB SCR.data v2
+2026-05-31,AP,delinquency_card,17.313362,%,BCB SCR.data v2
+2026-05-31,AP,delinquency_personal,5.296361,%,BCB SCR.data v2
+2026-05-31,AP,delinquency_pf,7.083057,%,BCB SCR.data v2
+2026-05-31,AP,delinquency_pj,4.669045,%,BCB SCR.data v2
+2026-05-31,AP,delinquency_revolving,23.041757,%,BCB SCR.data v2
+2026-05-31,AP,delinquency_vehicle,5.747696,%,BCB SCR.data v2
+2026-05-31,AP,problem_assets_pf,10.930239,%,BCB SCR.data v2
+2026-05-31,AP,problem_assets_pj,7.303522,%,BCB SCR.data v2
+2026-05-31,BA,credit_balance_pf,194727.875081,R$ mi,BCB SCR.data v2
+2026-05-31,BA,credit_balance_pj,102786.199579,R$ mi,BCB SCR.data v2
+2026-05-31,BA,delinquency_card,12.998946,%,BCB SCR.data v2
+2026-05-31,BA,delinquency_personal,6.298663,%,BCB SCR.data v2
+2026-05-31,BA,delinquency_pf,7.353466,%,BCB SCR.data v2
+2026-05-31,BA,delinquency_pj,3.247486,%,BCB SCR.data v2
+2026-05-31,BA,delinquency_revolving,26.207977,%,BCB SCR.data v2
+2026-05-31,BA,delinquency_vehicle,7.242167,%,BCB SCR.data v2
+2026-05-31,BA,problem_assets_pf,10.639134,%,BCB SCR.data v2
+2026-05-31,BA,problem_assets_pj,6.112444,%,BCB SCR.data v2
+2026-05-31,CE,credit_balance_pf,116440.663288,R$ mi,BCB SCR.data v2
+2026-05-31,CE,credit_balance_pj,56777.125891,R$ mi,BCB SCR.data v2
+2026-05-31,CE,delinquency_card,11.508729,%,BCB SCR.data v2
+2026-05-31,CE,delinquency_personal,5.422311,%,BCB SCR.data v2
+2026-05-31,CE,delinquency_pf,6.239963,%,BCB SCR.data v2
+2026-05-31,CE,delinquency_pj,4.040636,%,BCB SCR.data v2
+2026-05-31,CE,delinquency_revolving,29.197211,%,BCB SCR.data v2
+2026-05-31,CE,delinquency_vehicle,6.414605,%,BCB SCR.data v2
+2026-05-31,CE,problem_assets_pf,9.158716,%,BCB SCR.data v2
+2026-05-31,CE,problem_assets_pj,6.897404,%,BCB SCR.data v2
+2026-05-31,DF,credit_balance_pf,107089.698571,R$ mi,BCB SCR.data v2
+2026-05-31,DF,credit_balance_pj,71518.203334,R$ mi,BCB SCR.data v2
+2026-05-31,DF,delinquency_card,9.290592,%,BCB SCR.data v2
+2026-05-31,DF,delinquency_personal,4.207939,%,BCB SCR.data v2
+2026-05-31,DF,delinquency_pf,4.529413,%,BCB SCR.data v2
+2026-05-31,DF,delinquency_pj,2.032974,%,BCB SCR.data v2
+2026-05-31,DF,delinquency_revolving,23.640554,%,BCB SCR.data v2
+2026-05-31,DF,delinquency_vehicle,5.349029,%,BCB SCR.data v2
+2026-05-31,DF,problem_assets_pf,7.466499,%,BCB SCR.data v2
+2026-05-31,DF,problem_assets_pj,3.669422,%,BCB SCR.data v2
+2026-05-31,ES,credit_balance_pf,78335.234613,R$ mi,BCB SCR.data v2
+2026-05-31,ES,credit_balance_pj,52838.289646,R$ mi,BCB SCR.data v2
+2026-05-31,ES,delinquency_card,8.855466,%,BCB SCR.data v2
+2026-05-31,ES,delinquency_personal,5.33318,%,BCB SCR.data v2
+2026-05-31,ES,delinquency_pf,4.705314,%,BCB SCR.data v2
+2026-05-31,ES,delinquency_pj,3.138246,%,BCB SCR.data v2
+2026-05-31,ES,delinquency_revolving,21.605739,%,BCB SCR.data v2
+2026-05-31,ES,delinquency_vehicle,4.820804,%,BCB SCR.data v2
+2026-05-31,ES,problem_assets_pf,7.499212,%,BCB SCR.data v2
+2026-05-31,ES,problem_assets_pj,8.845163,%,BCB SCR.data v2
+2026-05-31,GO,credit_balance_pf,257100.705683,R$ mi,BCB SCR.data v2
+2026-05-31,GO,credit_balance_pj,88629.809369,R$ mi,BCB SCR.data v2
+2026-05-31,GO,delinquency_card,11.817693,%,BCB SCR.data v2
+2026-05-31,GO,delinquency_personal,7.206675,%,BCB SCR.data v2
+2026-05-31,GO,delinquency_pf,7.436171,%,BCB SCR.data v2
+2026-05-31,GO,delinquency_pj,4.650826,%,BCB SCR.data v2
+2026-05-31,GO,delinquency_revolving,19.238856,%,BCB SCR.data v2
+2026-05-31,GO,delinquency_vehicle,6.790245,%,BCB SCR.data v2
+2026-05-31,GO,problem_assets_pf,11.924307,%,BCB SCR.data v2
+2026-05-31,GO,problem_assets_pj,8.921751,%,BCB SCR.data v2
+2026-05-31,MA,credit_balance_pf,90412.952932,R$ mi,BCB SCR.data v2
+2026-05-31,MA,credit_balance_pj,25129.206488,R$ mi,BCB SCR.data v2
+2026-05-31,MA,delinquency_card,12.490364,%,BCB SCR.data v2
+2026-05-31,MA,delinquency_personal,5.644418,%,BCB SCR.data v2
+2026-05-31,MA,delinquency_pf,9.664272,%,BCB SCR.data v2
+2026-05-31,MA,delinquency_pj,6.629972,%,BCB SCR.data v2
+2026-05-31,MA,delinquency_revolving,19.886018,%,BCB SCR.data v2
+2026-05-31,MA,delinquency_vehicle,6.567276,%,BCB SCR.data v2
+2026-05-31,MA,problem_assets_pf,13.672778,%,BCB SCR.data v2
+2026-05-31,MA,problem_assets_pj,9.898243,%,BCB SCR.data v2
+2026-05-31,MG,credit_balance_pf,444611.21317,R$ mi,BCB SCR.data v2
+2026-05-31,MG,credit_balance_pj,224863.155776,R$ mi,BCB SCR.data v2
+2026-05-31,MG,delinquency_card,9.286917,%,BCB SCR.data v2
+2026-05-31,MG,delinquency_personal,5.887765,%,BCB SCR.data v2
+2026-05-31,MG,delinquency_pf,5.490902,%,BCB SCR.data v2
+2026-05-31,MG,delinquency_pj,3.421966,%,BCB SCR.data v2
+2026-05-31,MG,delinquency_revolving,19.019193,%,BCB SCR.data v2
+2026-05-31,MG,delinquency_vehicle,5.900997,%,BCB SCR.data v2
+2026-05-31,MG,problem_assets_pf,8.897419,%,BCB SCR.data v2
+2026-05-31,MG,problem_assets_pj,6.124438,%,BCB SCR.data v2
+2026-05-31,MS,credit_balance_pf,104477.729013,R$ mi,BCB SCR.data v2
+2026-05-31,MS,credit_balance_pj,38266.172153,R$ mi,BCB SCR.data v2
+2026-05-31,MS,delinquency_card,11.85252,%,BCB SCR.data v2
+2026-05-31,MS,delinquency_personal,5.842764,%,BCB SCR.data v2
+2026-05-31,MS,delinquency_pf,7.233797,%,BCB SCR.data v2
+2026-05-31,MS,delinquency_pj,4.829465,%,BCB SCR.data v2
+2026-05-31,MS,delinquency_revolving,15.847195,%,BCB SCR.data v2
+2026-05-31,MS,delinquency_vehicle,6.41589,%,BCB SCR.data v2
+2026-05-31,MS,problem_assets_pf,11.919036,%,BCB SCR.data v2
+2026-05-31,MS,problem_assets_pj,9.999458,%,BCB SCR.data v2
+2026-05-31,MT,credit_balance_pf,180368.941057,R$ mi,BCB SCR.data v2
+2026-05-31,MT,credit_balance_pj,82482.877482,R$ mi,BCB SCR.data v2
+2026-05-31,MT,delinquency_card,11.088022,%,BCB SCR.data v2
+2026-05-31,MT,delinquency_personal,6.678865,%,BCB SCR.data v2
+2026-05-31,MT,delinquency_pf,6.410943,%,BCB SCR.data v2
+2026-05-31,MT,delinquency_pj,4.36468,%,BCB SCR.data v2
+2026-05-31,MT,delinquency_revolving,14.792985,%,BCB SCR.data v2
+2026-05-31,MT,delinquency_vehicle,5.616316,%,BCB SCR.data v2
+2026-05-31,MT,problem_assets_pf,10.78893,%,BCB SCR.data v2
+2026-05-31,MT,problem_assets_pj,7.749263,%,BCB SCR.data v2
+2026-05-31,PA,credit_balance_pf,113730.633282,R$ mi,BCB SCR.data v2
+2026-05-31,PA,credit_balance_pj,53711.268842,R$ mi,BCB SCR.data v2
+2026-05-31,PA,delinquency_card,12.515727,%,BCB SCR.data v2
+2026-05-31,PA,delinquency_personal,5.572841,%,BCB SCR.data v2
+2026-05-31,PA,delinquency_pf,7.342878,%,BCB SCR.data v2
+2026-05-31,PA,delinquency_pj,4.520726,%,BCB SCR.data v2
+2026-05-31,PA,delinquency_revolving,22.411891,%,BCB SCR.data v2
+2026-05-31,PA,delinquency_vehicle,7.681952,%,BCB SCR.data v2
+2026-05-31,PA,problem_assets_pf,10.612164,%,BCB SCR.data v2
+2026-05-31,PA,problem_assets_pj,7.110696,%,BCB SCR.data v2
+2026-05-31,PB,credit_balance_pf,63061.804508,R$ mi,BCB SCR.data v2
+2026-05-31,PB,credit_balance_pj,14898.340092,R$ mi,BCB SCR.data v2
+2026-05-31,PB,delinquency_card,11.679054,%,BCB SCR.data v2
+2026-05-31,PB,delinquency_personal,4.954584,%,BCB SCR.data v2
+2026-05-31,PB,delinquency_pf,5.551481,%,BCB SCR.data v2
+2026-05-31,PB,delinquency_pj,9.062343,%,BCB SCR.data v2
+2026-05-31,PB,delinquency_revolving,28.265906,%,BCB SCR.data v2
+2026-05-31,PB,delinquency_vehicle,6.014167,%,BCB SCR.data v2
+2026-05-31,PB,problem_assets_pf,9.317583,%,BCB SCR.data v2
+2026-05-31,PB,problem_assets_pj,11.120186,%,BCB SCR.data v2
+2026-05-31,PE,credit_balance_pf,122075.698756,R$ mi,BCB SCR.data v2
+2026-05-31,PE,credit_balance_pj,50974.748438,R$ mi,BCB SCR.data v2
+2026-05-31,PE,delinquency_card,12.496255,%,BCB SCR.data v2
+2026-05-31,PE,delinquency_personal,5.645524,%,BCB SCR.data v2
+2026-05-31,PE,delinquency_pf,6.637426,%,BCB SCR.data v2
+2026-05-31,PE,delinquency_pj,3.47396,%,BCB SCR.data v2
+2026-05-31,PE,delinquency_revolving,27.57091,%,BCB SCR.data v2
+2026-05-31,PE,delinquency_vehicle,7.352136,%,BCB SCR.data v2
+2026-05-31,PE,problem_assets_pf,9.824803,%,BCB SCR.data v2
+2026-05-31,PE,problem_assets_pj,6.470068,%,BCB SCR.data v2
+2026-05-31,PI,credit_balance_pf,41064.105318,R$ mi,BCB SCR.data v2
+2026-05-31,PI,credit_balance_pj,28108.502198,R$ mi,BCB SCR.data v2
+2026-05-31,PI,delinquency_card,12.735541,%,BCB SCR.data v2
+2026-05-31,PI,delinquency_personal,5.315892,%,BCB SCR.data v2
+2026-05-31,PI,delinquency_pf,6.86939,%,BCB SCR.data v2
+2026-05-31,PI,delinquency_pj,2.795523,%,BCB SCR.data v2
+2026-05-31,PI,delinquency_revolving,25.18341,%,BCB SCR.data v2
+2026-05-31,PI,delinquency_vehicle,7.289591,%,BCB SCR.data v2
+2026-05-31,PI,problem_assets_pf,10.550903,%,BCB SCR.data v2
+2026-05-31,PI,problem_assets_pj,3.90157,%,BCB SCR.data v2
+2026-05-31,PR,credit_balance_pf,351436.143278,R$ mi,BCB SCR.data v2
+2026-05-31,PR,credit_balance_pj,211640.059082,R$ mi,BCB SCR.data v2
+2026-05-31,PR,delinquency_card,9.663933,%,BCB SCR.data v2
+2026-05-31,PR,delinquency_personal,5.430574,%,BCB SCR.data v2
+2026-05-31,PR,delinquency_pf,5.02788,%,BCB SCR.data v2
+2026-05-31,PR,delinquency_pj,3.651964,%,BCB SCR.data v2
+2026-05-31,PR,delinquency_revolving,20.151294,%,BCB SCR.data v2
+2026-05-31,PR,delinquency_vehicle,5.957428,%,BCB SCR.data v2
+2026-05-31,PR,problem_assets_pf,8.200235,%,BCB SCR.data v2
+2026-05-31,PR,problem_assets_pj,6.585775,%,BCB SCR.data v2
+2026-05-31,RJ,credit_balance_pf,292607.532578,R$ mi,BCB SCR.data v2
+2026-05-31,RJ,credit_balance_pj,285341.620201,R$ mi,BCB SCR.data v2
+2026-05-31,RJ,delinquency_card,11.423783,%,BCB SCR.data v2
+2026-05-31,RJ,delinquency_personal,6.174606,%,BCB SCR.data v2
+2026-05-31,RJ,delinquency_pf,6.934959,%,BCB SCR.data v2
+2026-05-31,RJ,delinquency_pj,1.881449,%,BCB SCR.data v2
+2026-05-31,RJ,delinquency_revolving,22.815945,%,BCB SCR.data v2
+2026-05-31,RJ,delinquency_vehicle,10.508566,%,BCB SCR.data v2
+2026-05-31,RJ,problem_assets_pf,10.038107,%,BCB SCR.data v2
+2026-05-31,RJ,problem_assets_pj,7.230082,%,BCB SCR.data v2
+2026-05-31,RN,credit_balance_pf,53426.738127,R$ mi,BCB SCR.data v2
+2026-05-31,RN,credit_balance_pj,19292.723897,R$ mi,BCB SCR.data v2
+2026-05-31,RN,delinquency_card,12.638161,%,BCB SCR.data v2
+2026-05-31,RN,delinquency_personal,5.161034,%,BCB SCR.data v2
+2026-05-31,RN,delinquency_pf,6.092425,%,BCB SCR.data v2
+2026-05-31,RN,delinquency_pj,3.974854,%,BCB SCR.data v2
+2026-05-31,RN,delinquency_revolving,32.046812,%,BCB SCR.data v2
+2026-05-31,RN,delinquency_vehicle,6.031891,%,BCB SCR.data v2
+2026-05-31,RN,problem_assets_pf,10.085256,%,BCB SCR.data v2
+2026-05-31,RN,problem_assets_pj,5.757626,%,BCB SCR.data v2
+2026-05-31,RO,credit_balance_pf,52475.601627,R$ mi,BCB SCR.data v2
+2026-05-31,RO,credit_balance_pj,12404.503915,R$ mi,BCB SCR.data v2
+2026-05-31,RO,delinquency_card,10.914145,%,BCB SCR.data v2
+2026-05-31,RO,delinquency_personal,6.469817,%,BCB SCR.data v2
+2026-05-31,RO,delinquency_pf,6.863115,%,BCB SCR.data v2
+2026-05-31,RO,delinquency_pj,6.242919,%,BCB SCR.data v2
+2026-05-31,RO,delinquency_revolving,13.478743,%,BCB SCR.data v2
+2026-05-31,RO,delinquency_vehicle,5.802797,%,BCB SCR.data v2
+2026-05-31,RO,problem_assets_pf,10.525435,%,BCB SCR.data v2
+2026-05-31,RO,problem_assets_pj,9.553817,%,BCB SCR.data v2
+2026-05-31,RR,credit_balance_pf,13045.388398,R$ mi,BCB SCR.data v2
+2026-05-31,RR,credit_balance_pj,3726.918835,R$ mi,BCB SCR.data v2
+2026-05-31,RR,delinquency_card,14.223573,%,BCB SCR.data v2
+2026-05-31,RR,delinquency_personal,6.934171,%,BCB SCR.data v2
+2026-05-31,RR,delinquency_pf,7.199188,%,BCB SCR.data v2
+2026-05-31,RR,delinquency_pj,4.454113,%,BCB SCR.data v2
+2026-05-31,RR,delinquency_revolving,17.741118,%,BCB SCR.data v2
+2026-05-31,RR,delinquency_vehicle,6.780073,%,BCB SCR.data v2
+2026-05-31,RR,problem_assets_pf,10.15272,%,BCB SCR.data v2
+2026-05-31,RR,problem_assets_pj,6.592482,%,BCB SCR.data v2
+2026-05-31,RS,credit_balance_pf,346880.939799,R$ mi,BCB SCR.data v2
+2026-05-31,RS,credit_balance_pj,185982.252575,R$ mi,BCB SCR.data v2
+2026-05-31,RS,delinquency_card,9.995804,%,BCB SCR.data v2
+2026-05-31,RS,delinquency_personal,6.259551,%,BCB SCR.data v2
+2026-05-31,RS,delinquency_pf,5.603423,%,BCB SCR.data v2
+2026-05-31,RS,delinquency_pj,3.595229,%,BCB SCR.data v2
+2026-05-31,RS,delinquency_revolving,16.977731,%,BCB SCR.data v2
+2026-05-31,RS,delinquency_vehicle,6.690931,%,BCB SCR.data v2
+2026-05-31,RS,problem_assets_pf,9.083417,%,BCB SCR.data v2
+2026-05-31,RS,problem_assets_pj,6.36044,%,BCB SCR.data v2
+2026-05-31,SC,credit_balance_pf,229573.653216,R$ mi,BCB SCR.data v2
+2026-05-31,SC,credit_balance_pj,181625.682,R$ mi,BCB SCR.data v2
+2026-05-31,SC,delinquency_card,8.344738,%,BCB SCR.data v2
+2026-05-31,SC,delinquency_personal,5.691798,%,BCB SCR.data v2
+2026-05-31,SC,delinquency_pf,4.463379,%,BCB SCR.data v2
+2026-05-31,SC,delinquency_pj,2.869788,%,BCB SCR.data v2
+2026-05-31,SC,delinquency_revolving,13.110567,%,BCB SCR.data v2
+2026-05-31,SC,delinquency_vehicle,5.954149,%,BCB SCR.data v2
+2026-05-31,SC,problem_assets_pf,7.085657,%,BCB SCR.data v2
+2026-05-31,SC,problem_assets_pj,5.278001,%,BCB SCR.data v2
+2026-05-31,SE,credit_balance_pf,37407.264816,R$ mi,BCB SCR.data v2
+2026-05-31,SE,credit_balance_pj,10170.045267,R$ mi,BCB SCR.data v2
+2026-05-31,SE,delinquency_card,11.745187,%,BCB SCR.data v2
+2026-05-31,SE,delinquency_personal,5.90328,%,BCB SCR.data v2
+2026-05-31,SE,delinquency_pf,6.153549,%,BCB SCR.data v2
+2026-05-31,SE,delinquency_pj,4.757224,%,BCB SCR.data v2
+2026-05-31,SE,delinquency_revolving,28.50942,%,BCB SCR.data v2
+2026-05-31,SE,delinquency_vehicle,7.542291,%,BCB SCR.data v2
+2026-05-31,SE,problem_assets_pf,9.171806,%,BCB SCR.data v2
+2026-05-31,SE,problem_assets_pj,8.073749,%,BCB SCR.data v2
+2026-05-31,SP,credit_balance_pf,1241038.480758,R$ mi,BCB SCR.data v2
+2026-05-31,SP,credit_balance_pj,1022059.743664,R$ mi,BCB SCR.data v2
+2026-05-31,SP,delinquency_card,10.240722,%,BCB SCR.data v2
+2026-05-31,SP,delinquency_personal,6.121432,%,BCB SCR.data v2
+2026-05-31,SP,delinquency_pf,5.212182,%,BCB SCR.data v2
+2026-05-31,SP,delinquency_pj,2.301343,%,BCB SCR.data v2
+2026-05-31,SP,delinquency_revolving,19.096964,%,BCB SCR.data v2
+2026-05-31,SP,delinquency_vehicle,5.981871,%,BCB SCR.data v2
+2026-05-31,SP,problem_assets_pf,8.271669,%,BCB SCR.data v2
+2026-05-31,SP,problem_assets_pj,6.795705,%,BCB SCR.data v2
+2026-05-31,TO,credit_balance_pf,43491.848997,R$ mi,BCB SCR.data v2
+2026-05-31,TO,credit_balance_pj,16709.802409,R$ mi,BCB SCR.data v2
+2026-05-31,TO,delinquency_card,11.975636,%,BCB SCR.data v2
+2026-05-31,TO,delinquency_personal,7.301883,%,BCB SCR.data v2
+2026-05-31,TO,delinquency_pf,9.691673,%,BCB SCR.data v2
+2026-05-31,TO,delinquency_pj,4.351781,%,BCB SCR.data v2
+2026-05-31,TO,delinquency_revolving,16.076116,%,BCB SCR.data v2
+2026-05-31,TO,delinquency_vehicle,6.175156,%,BCB SCR.data v2
+2026-05-31,TO,problem_assets_pf,14.112956,%,BCB SCR.data v2
+2026-05-31,TO,problem_assets_pj,6.657893,%,BCB SCR.data v2
 2026-06-30,AC,credit_balance_pf,15052.996283,R$ mi,BCB SCR.data v2
 2026-06-30,AC,credit_balance_pj,4767.445634,R$ mi,BCB SCR.data v2
 2026-06-30,AC,delinquency_card,11.387685,%,BCB SCR.data v2
@@ -45359,813 +45359,813 @@ date,uf,key,value,unit,source
 2026-06-30,TO,delinquency_vehicle,6.128786,%,BCB SCR.data v2
 2026-06-30,TO,problem_assets_pf,14.27389,%,BCB SCR.data v2
 2026-06-30,TO,problem_assets_pj,6.762363,%,BCB SCR.data v2
-2026-07-31,AC,credit_balance_pf,15172.256209,R$ mi,BCB SCR.data v2
-2026-07-31,AC,credit_balance_pj,4818.104525,R$ mi,BCB SCR.data v2
-2026-07-31,AC,delinquency_card,10.899408,%,BCB SCR.data v2
-2026-07-31,AC,delinquency_personal,5.286447,%,BCB SCR.data v2
-2026-07-31,AC,delinquency_pf,6.995929,%,BCB SCR.data v2
-2026-07-31,AC,delinquency_pj,4.984311,%,BCB SCR.data v2
-2026-07-31,AC,delinquency_revolving,16.285495,%,BCB SCR.data v2
-2026-07-31,AC,delinquency_vehicle,5.364761,%,BCB SCR.data v2
-2026-07-31,AC,problem_assets_pf,10.41775,%,BCB SCR.data v2
-2026-07-31,AC,problem_assets_pj,6.934046,%,BCB SCR.data v2
-2026-07-31,AL,credit_balance_pf,44151.170042,R$ mi,BCB SCR.data v2
-2026-07-31,AL,credit_balance_pj,16611.53006,R$ mi,BCB SCR.data v2
-2026-07-31,AL,delinquency_card,12.333166,%,BCB SCR.data v2
-2026-07-31,AL,delinquency_personal,5.590156,%,BCB SCR.data v2
-2026-07-31,AL,delinquency_pf,6.750695,%,BCB SCR.data v2
-2026-07-31,AL,delinquency_pj,3.546448,%,BCB SCR.data v2
-2026-07-31,AL,delinquency_revolving,30.751337,%,BCB SCR.data v2
-2026-07-31,AL,delinquency_vehicle,10.081645,%,BCB SCR.data v2
-2026-07-31,AL,problem_assets_pf,10.01444,%,BCB SCR.data v2
-2026-07-31,AL,problem_assets_pj,6.61523,%,BCB SCR.data v2
-2026-07-31,AM,credit_balance_pf,46431.699739,R$ mi,BCB SCR.data v2
-2026-07-31,AM,credit_balance_pj,33825.806499,R$ mi,BCB SCR.data v2
-2026-07-31,AM,delinquency_card,12.544138,%,BCB SCR.data v2
-2026-07-31,AM,delinquency_personal,6.787333,%,BCB SCR.data v2
-2026-07-31,AM,delinquency_pf,7.26363,%,BCB SCR.data v2
-2026-07-31,AM,delinquency_pj,4.188628,%,BCB SCR.data v2
-2026-07-31,AM,delinquency_revolving,21.029712,%,BCB SCR.data v2
-2026-07-31,AM,delinquency_vehicle,8.140291,%,BCB SCR.data v2
-2026-07-31,AM,problem_assets_pf,10.879431,%,BCB SCR.data v2
-2026-07-31,AM,problem_assets_pj,5.983053,%,BCB SCR.data v2
-2026-07-31,AP,credit_balance_pf,13485.599721,R$ mi,BCB SCR.data v2
-2026-07-31,AP,credit_balance_pj,6290.622508,R$ mi,BCB SCR.data v2
-2026-07-31,AP,delinquency_card,15.483932,%,BCB SCR.data v2
-2026-07-31,AP,delinquency_personal,5.429842,%,BCB SCR.data v2
-2026-07-31,AP,delinquency_pf,6.946363,%,BCB SCR.data v2
-2026-07-31,AP,delinquency_pj,4.26757,%,BCB SCR.data v2
-2026-07-31,AP,delinquency_revolving,20.25049,%,BCB SCR.data v2
-2026-07-31,AP,delinquency_vehicle,6.463319,%,BCB SCR.data v2
-2026-07-31,AP,problem_assets_pf,10.689333,%,BCB SCR.data v2
-2026-07-31,AP,problem_assets_pj,7.269519,%,BCB SCR.data v2
-2026-07-31,BA,credit_balance_pf,195403.667113,R$ mi,BCB SCR.data v2
-2026-07-31,BA,credit_balance_pj,104198.442974,R$ mi,BCB SCR.data v2
-2026-07-31,BA,delinquency_card,12.277794,%,BCB SCR.data v2
-2026-07-31,BA,delinquency_personal,6.499752,%,BCB SCR.data v2
-2026-07-31,BA,delinquency_pf,7.224825,%,BCB SCR.data v2
-2026-07-31,BA,delinquency_pj,3.2745,%,BCB SCR.data v2
-2026-07-31,BA,delinquency_revolving,23.462802,%,BCB SCR.data v2
-2026-07-31,BA,delinquency_vehicle,7.367588,%,BCB SCR.data v2
-2026-07-31,BA,problem_assets_pf,10.868614,%,BCB SCR.data v2
-2026-07-31,BA,problem_assets_pj,6.47369,%,BCB SCR.data v2
-2026-07-31,CE,credit_balance_pf,117881.531559,R$ mi,BCB SCR.data v2
-2026-07-31,CE,credit_balance_pj,58635.738485,R$ mi,BCB SCR.data v2
-2026-07-31,CE,delinquency_card,10.587959,%,BCB SCR.data v2
-2026-07-31,CE,delinquency_personal,5.436949,%,BCB SCR.data v2
-2026-07-31,CE,delinquency_pf,5.906329,%,BCB SCR.data v2
-2026-07-31,CE,delinquency_pj,3.55538,%,BCB SCR.data v2
-2026-07-31,CE,delinquency_revolving,26.484176,%,BCB SCR.data v2
-2026-07-31,CE,delinquency_vehicle,6.588209,%,BCB SCR.data v2
-2026-07-31,CE,problem_assets_pf,9.041197,%,BCB SCR.data v2
-2026-07-31,CE,problem_assets_pj,7.67338,%,BCB SCR.data v2
-2026-07-31,DF,credit_balance_pf,108198.832058,R$ mi,BCB SCR.data v2
-2026-07-31,DF,credit_balance_pj,71871.81639,R$ mi,BCB SCR.data v2
-2026-07-31,DF,delinquency_card,8.293447,%,BCB SCR.data v2
-2026-07-31,DF,delinquency_personal,4.348568,%,BCB SCR.data v2
-2026-07-31,DF,delinquency_pf,4.329187,%,BCB SCR.data v2
-2026-07-31,DF,delinquency_pj,1.937051,%,BCB SCR.data v2
-2026-07-31,DF,delinquency_revolving,20.578165,%,BCB SCR.data v2
-2026-07-31,DF,delinquency_vehicle,5.284546,%,BCB SCR.data v2
-2026-07-31,DF,problem_assets_pf,7.463842,%,BCB SCR.data v2
-2026-07-31,DF,problem_assets_pj,3.733058,%,BCB SCR.data v2
-2026-07-31,ES,credit_balance_pf,79189.490867,R$ mi,BCB SCR.data v2
-2026-07-31,ES,credit_balance_pj,53398.059734,R$ mi,BCB SCR.data v2
-2026-07-31,ES,delinquency_card,8.209896,%,BCB SCR.data v2
-2026-07-31,ES,delinquency_personal,5.554136,%,BCB SCR.data v2
-2026-07-31,ES,delinquency_pf,4.611338,%,BCB SCR.data v2
-2026-07-31,ES,delinquency_pj,3.313752,%,BCB SCR.data v2
-2026-07-31,ES,delinquency_revolving,19.97053,%,BCB SCR.data v2
-2026-07-31,ES,delinquency_vehicle,5.064756,%,BCB SCR.data v2
-2026-07-31,ES,problem_assets_pf,7.573795,%,BCB SCR.data v2
-2026-07-31,ES,problem_assets_pj,8.947695,%,BCB SCR.data v2
-2026-07-31,GO,credit_balance_pf,258322.882024,R$ mi,BCB SCR.data v2
-2026-07-31,GO,credit_balance_pj,90176.846936,R$ mi,BCB SCR.data v2
-2026-07-31,GO,delinquency_card,11.122479,%,BCB SCR.data v2
-2026-07-31,GO,delinquency_personal,7.47873,%,BCB SCR.data v2
-2026-07-31,GO,delinquency_pf,7.914675,%,BCB SCR.data v2
-2026-07-31,GO,delinquency_pj,4.706612,%,BCB SCR.data v2
-2026-07-31,GO,delinquency_revolving,17.087864,%,BCB SCR.data v2
-2026-07-31,GO,delinquency_vehicle,6.824782,%,BCB SCR.data v2
-2026-07-31,GO,problem_assets_pf,12.71163,%,BCB SCR.data v2
-2026-07-31,GO,problem_assets_pj,9.140274,%,BCB SCR.data v2
-2026-07-31,MA,credit_balance_pf,90115.354596,R$ mi,BCB SCR.data v2
-2026-07-31,MA,credit_balance_pj,24721.922338,R$ mi,BCB SCR.data v2
-2026-07-31,MA,delinquency_card,10.951762,%,BCB SCR.data v2
-2026-07-31,MA,delinquency_personal,5.718324,%,BCB SCR.data v2
-2026-07-31,MA,delinquency_pf,9.7553,%,BCB SCR.data v2
-2026-07-31,MA,delinquency_pj,7.170794,%,BCB SCR.data v2
-2026-07-31,MA,delinquency_revolving,16.775073,%,BCB SCR.data v2
-2026-07-31,MA,delinquency_vehicle,7.076908,%,BCB SCR.data v2
-2026-07-31,MA,problem_assets_pf,14.116786,%,BCB SCR.data v2
-2026-07-31,MA,problem_assets_pj,10.543683,%,BCB SCR.data v2
-2026-07-31,MG,credit_balance_pf,448622.186515,R$ mi,BCB SCR.data v2
-2026-07-31,MG,credit_balance_pj,226378.516616,R$ mi,BCB SCR.data v2
-2026-07-31,MG,delinquency_card,8.706726,%,BCB SCR.data v2
-2026-07-31,MG,delinquency_personal,6.012391,%,BCB SCR.data v2
-2026-07-31,MG,delinquency_pf,5.426173,%,BCB SCR.data v2
-2026-07-31,MG,delinquency_pj,3.356774,%,BCB SCR.data v2
-2026-07-31,MG,delinquency_revolving,17.120206,%,BCB SCR.data v2
-2026-07-31,MG,delinquency_vehicle,6.014013,%,BCB SCR.data v2
-2026-07-31,MG,problem_assets_pf,9.095942,%,BCB SCR.data v2
-2026-07-31,MG,problem_assets_pj,6.124637,%,BCB SCR.data v2
-2026-07-31,MS,credit_balance_pf,103799.917607,R$ mi,BCB SCR.data v2
-2026-07-31,MS,credit_balance_pj,39172.133702,R$ mi,BCB SCR.data v2
-2026-07-31,MS,delinquency_card,11.193269,%,BCB SCR.data v2
-2026-07-31,MS,delinquency_personal,6.278454,%,BCB SCR.data v2
-2026-07-31,MS,delinquency_pf,8.464181,%,BCB SCR.data v2
-2026-07-31,MS,delinquency_pj,4.783434,%,BCB SCR.data v2
-2026-07-31,MS,delinquency_revolving,14.112425,%,BCB SCR.data v2
-2026-07-31,MS,delinquency_vehicle,6.739221,%,BCB SCR.data v2
-2026-07-31,MS,problem_assets_pf,13.106223,%,BCB SCR.data v2
-2026-07-31,MS,problem_assets_pj,9.977237,%,BCB SCR.data v2
-2026-07-31,MT,credit_balance_pf,180134.935709,R$ mi,BCB SCR.data v2
-2026-07-31,MT,credit_balance_pj,83958.872526,R$ mi,BCB SCR.data v2
-2026-07-31,MT,delinquency_card,10.165666,%,BCB SCR.data v2
-2026-07-31,MT,delinquency_personal,7.084913,%,BCB SCR.data v2
-2026-07-31,MT,delinquency_pf,6.906357,%,BCB SCR.data v2
-2026-07-31,MT,delinquency_pj,4.217997,%,BCB SCR.data v2
-2026-07-31,MT,delinquency_revolving,12.90722,%,BCB SCR.data v2
-2026-07-31,MT,delinquency_vehicle,5.854333,%,BCB SCR.data v2
-2026-07-31,MT,problem_assets_pf,11.670755,%,BCB SCR.data v2
-2026-07-31,MT,problem_assets_pj,7.491182,%,BCB SCR.data v2
-2026-07-31,PA,credit_balance_pf,113936.012754,R$ mi,BCB SCR.data v2
-2026-07-31,PA,credit_balance_pj,54831.972344,R$ mi,BCB SCR.data v2
-2026-07-31,PA,delinquency_card,11.470336,%,BCB SCR.data v2
-2026-07-31,PA,delinquency_personal,5.756032,%,BCB SCR.data v2
-2026-07-31,PA,delinquency_pf,7.448904,%,BCB SCR.data v2
-2026-07-31,PA,delinquency_pj,4.293197,%,BCB SCR.data v2
-2026-07-31,PA,delinquency_revolving,20.347886,%,BCB SCR.data v2
-2026-07-31,PA,delinquency_vehicle,8.398475,%,BCB SCR.data v2
-2026-07-31,PA,problem_assets_pf,11.021536,%,BCB SCR.data v2
-2026-07-31,PA,problem_assets_pj,7.212408,%,BCB SCR.data v2
-2026-07-31,PB,credit_balance_pf,63909.754254,R$ mi,BCB SCR.data v2
-2026-07-31,PB,credit_balance_pj,14725.346198,R$ mi,BCB SCR.data v2
-2026-07-31,PB,delinquency_card,10.908008,%,BCB SCR.data v2
-2026-07-31,PB,delinquency_personal,5.044725,%,BCB SCR.data v2
-2026-07-31,PB,delinquency_pf,5.195136,%,BCB SCR.data v2
-2026-07-31,PB,delinquency_pj,8.249362,%,BCB SCR.data v2
-2026-07-31,PB,delinquency_revolving,25.881464,%,BCB SCR.data v2
-2026-07-31,PB,delinquency_vehicle,6.189922,%,BCB SCR.data v2
-2026-07-31,PB,problem_assets_pf,9.171825,%,BCB SCR.data v2
-2026-07-31,PB,problem_assets_pj,10.481384,%,BCB SCR.data v2
-2026-07-31,PE,credit_balance_pf,123727.660402,R$ mi,BCB SCR.data v2
-2026-07-31,PE,credit_balance_pj,50956.354012,R$ mi,BCB SCR.data v2
-2026-07-31,PE,delinquency_card,11.811982,%,BCB SCR.data v2
-2026-07-31,PE,delinquency_personal,5.890723,%,BCB SCR.data v2
-2026-07-31,PE,delinquency_pf,6.3773,%,BCB SCR.data v2
-2026-07-31,PE,delinquency_pj,3.486957,%,BCB SCR.data v2
-2026-07-31,PE,delinquency_revolving,25.088371,%,BCB SCR.data v2
-2026-07-31,PE,delinquency_vehicle,7.372512,%,BCB SCR.data v2
-2026-07-31,PE,problem_assets_pf,9.731433,%,BCB SCR.data v2
-2026-07-31,PE,problem_assets_pj,6.534061,%,BCB SCR.data v2
-2026-07-31,PI,credit_balance_pf,41262.758026,R$ mi,BCB SCR.data v2
-2026-07-31,PI,credit_balance_pj,28522.643648,R$ mi,BCB SCR.data v2
-2026-07-31,PI,delinquency_card,11.208407,%,BCB SCR.data v2
-2026-07-31,PI,delinquency_personal,5.384912,%,BCB SCR.data v2
-2026-07-31,PI,delinquency_pf,6.575535,%,BCB SCR.data v2
-2026-07-31,PI,delinquency_pj,2.658317,%,BCB SCR.data v2
-2026-07-31,PI,delinquency_revolving,21.421339,%,BCB SCR.data v2
-2026-07-31,PI,delinquency_vehicle,7.285436,%,BCB SCR.data v2
-2026-07-31,PI,problem_assets_pf,10.548149,%,BCB SCR.data v2
-2026-07-31,PI,problem_assets_pj,3.584783,%,BCB SCR.data v2
-2026-07-31,PR,credit_balance_pf,355458.504442,R$ mi,BCB SCR.data v2
-2026-07-31,PR,credit_balance_pj,211947.420381,R$ mi,BCB SCR.data v2
-2026-07-31,PR,delinquency_card,9.057566,%,BCB SCR.data v2
-2026-07-31,PR,delinquency_personal,5.742369,%,BCB SCR.data v2
-2026-07-31,PR,delinquency_pf,5.105979,%,BCB SCR.data v2
-2026-07-31,PR,delinquency_pj,3.61445,%,BCB SCR.data v2
-2026-07-31,PR,delinquency_revolving,17.918493,%,BCB SCR.data v2
-2026-07-31,PR,delinquency_vehicle,6.111164,%,BCB SCR.data v2
-2026-07-31,PR,problem_assets_pf,8.458265,%,BCB SCR.data v2
-2026-07-31,PR,problem_assets_pj,6.609889,%,BCB SCR.data v2
-2026-07-31,RJ,credit_balance_pf,294770.149635,R$ mi,BCB SCR.data v2
-2026-07-31,RJ,credit_balance_pj,278795.633384,R$ mi,BCB SCR.data v2
-2026-07-31,RJ,delinquency_card,10.739235,%,BCB SCR.data v2
-2026-07-31,RJ,delinquency_personal,6.538078,%,BCB SCR.data v2
-2026-07-31,RJ,delinquency_pf,6.771019,%,BCB SCR.data v2
-2026-07-31,RJ,delinquency_pj,2.029167,%,BCB SCR.data v2
-2026-07-31,RJ,delinquency_revolving,20.534355,%,BCB SCR.data v2
-2026-07-31,RJ,delinquency_vehicle,10.68169,%,BCB SCR.data v2
-2026-07-31,RJ,problem_assets_pf,10.003087,%,BCB SCR.data v2
-2026-07-31,RJ,problem_assets_pj,7.265117,%,BCB SCR.data v2
-2026-07-31,RN,credit_balance_pf,54023.562441,R$ mi,BCB SCR.data v2
-2026-07-31,RN,credit_balance_pj,18849.336909,R$ mi,BCB SCR.data v2
-2026-07-31,RN,delinquency_card,11.732708,%,BCB SCR.data v2
-2026-07-31,RN,delinquency_personal,5.337519,%,BCB SCR.data v2
-2026-07-31,RN,delinquency_pf,5.778591,%,BCB SCR.data v2
-2026-07-31,RN,delinquency_pj,4.204304,%,BCB SCR.data v2
-2026-07-31,RN,delinquency_revolving,28.745069,%,BCB SCR.data v2
-2026-07-31,RN,delinquency_vehicle,6.100924,%,BCB SCR.data v2
-2026-07-31,RN,problem_assets_pf,9.848853,%,BCB SCR.data v2
-2026-07-31,RN,problem_assets_pj,5.929471,%,BCB SCR.data v2
-2026-07-31,RO,credit_balance_pf,52513.377372,R$ mi,BCB SCR.data v2
-2026-07-31,RO,credit_balance_pj,12072.279542,R$ mi,BCB SCR.data v2
-2026-07-31,RO,delinquency_card,9.771985,%,BCB SCR.data v2
-2026-07-31,RO,delinquency_personal,6.567119,%,BCB SCR.data v2
-2026-07-31,RO,delinquency_pf,7.090041,%,BCB SCR.data v2
-2026-07-31,RO,delinquency_pj,6.278181,%,BCB SCR.data v2
-2026-07-31,RO,delinquency_revolving,11.501072,%,BCB SCR.data v2
-2026-07-31,RO,delinquency_vehicle,6.11249,%,BCB SCR.data v2
-2026-07-31,RO,problem_assets_pf,10.936464,%,BCB SCR.data v2
-2026-07-31,RO,problem_assets_pj,9.927927,%,BCB SCR.data v2
-2026-07-31,RR,credit_balance_pf,13198.661295,R$ mi,BCB SCR.data v2
-2026-07-31,RR,credit_balance_pj,3692.361225,R$ mi,BCB SCR.data v2
-2026-07-31,RR,delinquency_card,11.896605,%,BCB SCR.data v2
-2026-07-31,RR,delinquency_personal,7.358634,%,BCB SCR.data v2
-2026-07-31,RR,delinquency_pf,7.056467,%,BCB SCR.data v2
-2026-07-31,RR,delinquency_pj,4.50774,%,BCB SCR.data v2
-2026-07-31,RR,delinquency_revolving,14.049938,%,BCB SCR.data v2
-2026-07-31,RR,delinquency_vehicle,7.435452,%,BCB SCR.data v2
-2026-07-31,RR,problem_assets_pf,10.273351,%,BCB SCR.data v2
-2026-07-31,RR,problem_assets_pj,6.678165,%,BCB SCR.data v2
-2026-07-31,RS,credit_balance_pf,346072.376351,R$ mi,BCB SCR.data v2
-2026-07-31,RS,credit_balance_pj,189705.992401,R$ mi,BCB SCR.data v2
-2026-07-31,RS,delinquency_card,9.309274,%,BCB SCR.data v2
-2026-07-31,RS,delinquency_personal,6.34892,%,BCB SCR.data v2
-2026-07-31,RS,delinquency_pf,5.553395,%,BCB SCR.data v2
-2026-07-31,RS,delinquency_pj,3.726533,%,BCB SCR.data v2
-2026-07-31,RS,delinquency_revolving,15.425381,%,BCB SCR.data v2
-2026-07-31,RS,delinquency_vehicle,7.032797,%,BCB SCR.data v2
-2026-07-31,RS,problem_assets_pf,9.243354,%,BCB SCR.data v2
-2026-07-31,RS,problem_assets_pj,6.380908,%,BCB SCR.data v2
-2026-07-31,SC,credit_balance_pf,232276.667878,R$ mi,BCB SCR.data v2
-2026-07-31,SC,credit_balance_pj,184831.571019,R$ mi,BCB SCR.data v2
-2026-07-31,SC,delinquency_card,7.726469,%,BCB SCR.data v2
-2026-07-31,SC,delinquency_personal,5.929976,%,BCB SCR.data v2
-2026-07-31,SC,delinquency_pf,4.430127,%,BCB SCR.data v2
-2026-07-31,SC,delinquency_pj,2.895483,%,BCB SCR.data v2
-2026-07-31,SC,delinquency_revolving,11.642567,%,BCB SCR.data v2
-2026-07-31,SC,delinquency_vehicle,6.064785,%,BCB SCR.data v2
-2026-07-31,SC,problem_assets_pf,7.190794,%,BCB SCR.data v2
-2026-07-31,SC,problem_assets_pj,5.33445,%,BCB SCR.data v2
-2026-07-31,SE,credit_balance_pf,37844.422917,R$ mi,BCB SCR.data v2
-2026-07-31,SE,credit_balance_pj,10463.298324,R$ mi,BCB SCR.data v2
-2026-07-31,SE,delinquency_card,11.215825,%,BCB SCR.data v2
-2026-07-31,SE,delinquency_personal,6.10731,%,BCB SCR.data v2
-2026-07-31,SE,delinquency_pf,6.04236,%,BCB SCR.data v2
-2026-07-31,SE,delinquency_pj,4.412685,%,BCB SCR.data v2
-2026-07-31,SE,delinquency_revolving,25.878475,%,BCB SCR.data v2
-2026-07-31,SE,delinquency_vehicle,7.695267,%,BCB SCR.data v2
-2026-07-31,SE,problem_assets_pf,9.148238,%,BCB SCR.data v2
-2026-07-31,SE,problem_assets_pj,7.523906,%,BCB SCR.data v2
-2026-07-31,SP,credit_balance_pf,1254906.006886,R$ mi,BCB SCR.data v2
-2026-07-31,SP,credit_balance_pj,1031491.115722,R$ mi,BCB SCR.data v2
-2026-07-31,SP,delinquency_card,9.732641,%,BCB SCR.data v2
-2026-07-31,SP,delinquency_personal,6.403092,%,BCB SCR.data v2
-2026-07-31,SP,delinquency_pf,5.144993,%,BCB SCR.data v2
-2026-07-31,SP,delinquency_pj,2.319215,%,BCB SCR.data v2
-2026-07-31,SP,delinquency_revolving,17.025291,%,BCB SCR.data v2
-2026-07-31,SP,delinquency_vehicle,6.11855,%,BCB SCR.data v2
-2026-07-31,SP,problem_assets_pf,8.357151,%,BCB SCR.data v2
-2026-07-31,SP,problem_assets_pj,6.900651,%,BCB SCR.data v2
-2026-07-31,TO,credit_balance_pf,43584.263969,R$ mi,BCB SCR.data v2
-2026-07-31,TO,credit_balance_pj,16436.689015,R$ mi,BCB SCR.data v2
-2026-07-31,TO,delinquency_card,10.454131,%,BCB SCR.data v2
-2026-07-31,TO,delinquency_personal,7.58915,%,BCB SCR.data v2
-2026-07-31,TO,delinquency_pf,9.865021,%,BCB SCR.data v2
-2026-07-31,TO,delinquency_pj,4.537338,%,BCB SCR.data v2
-2026-07-31,TO,delinquency_revolving,13.334847,%,BCB SCR.data v2
-2026-07-31,TO,delinquency_vehicle,6.061728,%,BCB SCR.data v2
-2026-07-31,TO,problem_assets_pf,15.119989,%,BCB SCR.data v2
-2026-07-31,TO,problem_assets_pj,6.977789,%,BCB SCR.data v2
-2026-08-31,AC,credit_balance_pf,15314.132177,R$ mi,BCB SCR.data v2
-2026-08-31,AC,credit_balance_pj,4836.954242,R$ mi,BCB SCR.data v2
-2026-08-31,AC,delinquency_card,12.668704,%,BCB SCR.data v2
-2026-08-31,AC,delinquency_personal,5.407221,%,BCB SCR.data v2
-2026-08-31,AC,delinquency_pf,7.294651,%,BCB SCR.data v2
-2026-08-31,AC,delinquency_pj,5.02655,%,BCB SCR.data v2
-2026-08-31,AC,delinquency_revolving,19.557397,%,BCB SCR.data v2
-2026-08-31,AC,delinquency_vehicle,5.243381,%,BCB SCR.data v2
-2026-08-31,AC,problem_assets_pf,10.501164,%,BCB SCR.data v2
-2026-08-31,AC,problem_assets_pj,7.037177,%,BCB SCR.data v2
-2026-08-31,AL,credit_balance_pf,44685.089841,R$ mi,BCB SCR.data v2
-2026-08-31,AL,credit_balance_pj,16598.414542,R$ mi,BCB SCR.data v2
-2026-08-31,AL,delinquency_card,13.240617,%,BCB SCR.data v2
-2026-08-31,AL,delinquency_personal,5.799596,%,BCB SCR.data v2
-2026-08-31,AL,delinquency_pf,7.074871,%,BCB SCR.data v2
-2026-08-31,AL,delinquency_pj,3.72102,%,BCB SCR.data v2
-2026-08-31,AL,delinquency_revolving,33.144879,%,BCB SCR.data v2
-2026-08-31,AL,delinquency_vehicle,9.937866,%,BCB SCR.data v2
-2026-08-31,AL,problem_assets_pf,10.162849,%,BCB SCR.data v2
-2026-08-31,AL,problem_assets_pj,6.734374,%,BCB SCR.data v2
-2026-08-31,AM,credit_balance_pf,46981.804018,R$ mi,BCB SCR.data v2
-2026-08-31,AM,credit_balance_pj,34355.381556,R$ mi,BCB SCR.data v2
-2026-08-31,AM,delinquency_card,13.125439,%,BCB SCR.data v2
-2026-08-31,AM,delinquency_personal,6.844688,%,BCB SCR.data v2
-2026-08-31,AM,delinquency_pf,7.342696,%,BCB SCR.data v2
-2026-08-31,AM,delinquency_pj,4.311947,%,BCB SCR.data v2
-2026-08-31,AM,delinquency_revolving,22.385182,%,BCB SCR.data v2
-2026-08-31,AM,delinquency_vehicle,8.064662,%,BCB SCR.data v2
-2026-08-31,AM,problem_assets_pf,10.877063,%,BCB SCR.data v2
-2026-08-31,AM,problem_assets_pj,6.085558,%,BCB SCR.data v2
-2026-08-31,AP,credit_balance_pf,13636.617399,R$ mi,BCB SCR.data v2
-2026-08-31,AP,credit_balance_pj,6297.776803,R$ mi,BCB SCR.data v2
-2026-08-31,AP,delinquency_card,16.756061,%,BCB SCR.data v2
-2026-08-31,AP,delinquency_personal,5.465868,%,BCB SCR.data v2
-2026-08-31,AP,delinquency_pf,7.13171,%,BCB SCR.data v2
-2026-08-31,AP,delinquency_pj,4.683743,%,BCB SCR.data v2
-2026-08-31,AP,delinquency_revolving,25.028332,%,BCB SCR.data v2
-2026-08-31,AP,delinquency_vehicle,6.348738,%,BCB SCR.data v2
-2026-08-31,AP,problem_assets_pf,10.515163,%,BCB SCR.data v2
-2026-08-31,AP,problem_assets_pj,7.329456,%,BCB SCR.data v2
-2026-08-31,BA,credit_balance_pf,197346.498789,R$ mi,BCB SCR.data v2
-2026-08-31,BA,credit_balance_pj,106193.33505,R$ mi,BCB SCR.data v2
-2026-08-31,BA,delinquency_card,12.926235,%,BCB SCR.data v2
-2026-08-31,BA,delinquency_personal,6.658678,%,BCB SCR.data v2
-2026-08-31,BA,delinquency_pf,7.443815,%,BCB SCR.data v2
-2026-08-31,BA,delinquency_pj,3.303766,%,BCB SCR.data v2
-2026-08-31,BA,delinquency_revolving,25.635328,%,BCB SCR.data v2
-2026-08-31,BA,delinquency_vehicle,7.236796,%,BCB SCR.data v2
-2026-08-31,BA,problem_assets_pf,10.891177,%,BCB SCR.data v2
-2026-08-31,BA,problem_assets_pj,6.527176,%,BCB SCR.data v2
-2026-08-31,CE,credit_balance_pf,119430.35093,R$ mi,BCB SCR.data v2
-2026-08-31,CE,credit_balance_pj,59396.595014,R$ mi,BCB SCR.data v2
-2026-08-31,CE,delinquency_card,11.358929,%,BCB SCR.data v2
-2026-08-31,CE,delinquency_personal,5.63917,%,BCB SCR.data v2
-2026-08-31,CE,delinquency_pf,6.098113,%,BCB SCR.data v2
-2026-08-31,CE,delinquency_pj,3.572209,%,BCB SCR.data v2
-2026-08-31,CE,delinquency_revolving,29.075996,%,BCB SCR.data v2
-2026-08-31,CE,delinquency_vehicle,6.509932,%,BCB SCR.data v2
-2026-08-31,CE,problem_assets_pf,9.123725,%,BCB SCR.data v2
-2026-08-31,CE,problem_assets_pj,7.709394,%,BCB SCR.data v2
-2026-08-31,DF,credit_balance_pf,109401.886832,R$ mi,BCB SCR.data v2
-2026-08-31,DF,credit_balance_pj,71616.501483,R$ mi,BCB SCR.data v2
-2026-08-31,DF,delinquency_card,8.881651,%,BCB SCR.data v2
-2026-08-31,DF,delinquency_personal,4.448177,%,BCB SCR.data v2
-2026-08-31,DF,delinquency_pf,4.488593,%,BCB SCR.data v2
-2026-08-31,DF,delinquency_pj,1.98608,%,BCB SCR.data v2
-2026-08-31,DF,delinquency_revolving,22.780563,%,BCB SCR.data v2
-2026-08-31,DF,delinquency_vehicle,5.254769,%,BCB SCR.data v2
-2026-08-31,DF,problem_assets_pf,7.586741,%,BCB SCR.data v2
-2026-08-31,DF,problem_assets_pj,3.779168,%,BCB SCR.data v2
-2026-08-31,ES,credit_balance_pf,80014.865268,R$ mi,BCB SCR.data v2
-2026-08-31,ES,credit_balance_pj,54109.084674,R$ mi,BCB SCR.data v2
-2026-08-31,ES,delinquency_card,8.707233,%,BCB SCR.data v2
-2026-08-31,ES,delinquency_personal,5.706586,%,BCB SCR.data v2
-2026-08-31,ES,delinquency_pf,4.7431,%,BCB SCR.data v2
-2026-08-31,ES,delinquency_pj,3.614408,%,BCB SCR.data v2
-2026-08-31,ES,delinquency_revolving,20.944221,%,BCB SCR.data v2
-2026-08-31,ES,delinquency_vehicle,5.004345,%,BCB SCR.data v2
-2026-08-31,ES,problem_assets_pf,7.668336,%,BCB SCR.data v2
-2026-08-31,ES,problem_assets_pj,9.02587,%,BCB SCR.data v2
-2026-08-31,GO,credit_balance_pf,260128.598853,R$ mi,BCB SCR.data v2
-2026-08-31,GO,credit_balance_pj,89921.401321,R$ mi,BCB SCR.data v2
-2026-08-31,GO,delinquency_card,11.908796,%,BCB SCR.data v2
-2026-08-31,GO,delinquency_personal,7.670786,%,BCB SCR.data v2
-2026-08-31,GO,delinquency_pf,8.286044,%,BCB SCR.data v2
-2026-08-31,GO,delinquency_pj,4.8139,%,BCB SCR.data v2
-2026-08-31,GO,delinquency_revolving,18.818182,%,BCB SCR.data v2
-2026-08-31,GO,delinquency_vehicle,6.748378,%,BCB SCR.data v2
-2026-08-31,GO,problem_assets_pf,12.94847,%,BCB SCR.data v2
-2026-08-31,GO,problem_assets_pj,9.167066,%,BCB SCR.data v2
-2026-08-31,MA,credit_balance_pf,90871.199554,R$ mi,BCB SCR.data v2
-2026-08-31,MA,credit_balance_pj,24772.714706,R$ mi,BCB SCR.data v2
-2026-08-31,MA,delinquency_card,12.21317,%,BCB SCR.data v2
-2026-08-31,MA,delinquency_personal,5.894494,%,BCB SCR.data v2
-2026-08-31,MA,delinquency_pf,10.27957,%,BCB SCR.data v2
-2026-08-31,MA,delinquency_pj,7.270214,%,BCB SCR.data v2
-2026-08-31,MA,delinquency_revolving,20.698241,%,BCB SCR.data v2
-2026-08-31,MA,delinquency_vehicle,7.118292,%,BCB SCR.data v2
-2026-08-31,MA,problem_assets_pf,14.417028,%,BCB SCR.data v2
-2026-08-31,MA,problem_assets_pj,10.827657,%,BCB SCR.data v2
-2026-08-31,MG,credit_balance_pf,451810.006016,R$ mi,BCB SCR.data v2
-2026-08-31,MG,credit_balance_pj,228401.907997,R$ mi,BCB SCR.data v2
-2026-08-31,MG,delinquency_card,9.109332,%,BCB SCR.data v2
-2026-08-31,MG,delinquency_personal,6.221656,%,BCB SCR.data v2
-2026-08-31,MG,delinquency_pf,5.620903,%,BCB SCR.data v2
-2026-08-31,MG,delinquency_pj,3.506936,%,BCB SCR.data v2
-2026-08-31,MG,delinquency_revolving,18.744071,%,BCB SCR.data v2
-2026-08-31,MG,delinquency_vehicle,5.948002,%,BCB SCR.data v2
-2026-08-31,MG,problem_assets_pf,9.253433,%,BCB SCR.data v2
-2026-08-31,MG,problem_assets_pj,6.378377,%,BCB SCR.data v2
-2026-08-31,MS,credit_balance_pf,104556.969234,R$ mi,BCB SCR.data v2
-2026-08-31,MS,credit_balance_pj,39674.554919,R$ mi,BCB SCR.data v2
-2026-08-31,MS,delinquency_card,11.878283,%,BCB SCR.data v2
-2026-08-31,MS,delinquency_personal,6.474889,%,BCB SCR.data v2
-2026-08-31,MS,delinquency_pf,9.228694,%,BCB SCR.data v2
-2026-08-31,MS,delinquency_pj,4.916095,%,BCB SCR.data v2
-2026-08-31,MS,delinquency_revolving,15.850247,%,BCB SCR.data v2
-2026-08-31,MS,delinquency_vehicle,6.688161,%,BCB SCR.data v2
-2026-08-31,MS,problem_assets_pf,13.634867,%,BCB SCR.data v2
-2026-08-31,MS,problem_assets_pj,10.378268,%,BCB SCR.data v2
-2026-08-31,MT,credit_balance_pf,182514.762102,R$ mi,BCB SCR.data v2
-2026-08-31,MT,credit_balance_pj,84392.000965,R$ mi,BCB SCR.data v2
-2026-08-31,MT,delinquency_card,11.026263,%,BCB SCR.data v2
-2026-08-31,MT,delinquency_personal,7.184936,%,BCB SCR.data v2
-2026-08-31,MT,delinquency_pf,7.467486,%,BCB SCR.data v2
-2026-08-31,MT,delinquency_pj,4.341749,%,BCB SCR.data v2
-2026-08-31,MT,delinquency_revolving,14.736529,%,BCB SCR.data v2
-2026-08-31,MT,delinquency_vehicle,5.797953,%,BCB SCR.data v2
-2026-08-31,MT,problem_assets_pf,12.04521,%,BCB SCR.data v2
-2026-08-31,MT,problem_assets_pj,7.511152,%,BCB SCR.data v2
-2026-08-31,PA,credit_balance_pf,114970.683752,R$ mi,BCB SCR.data v2
-2026-08-31,PA,credit_balance_pj,55463.334044,R$ mi,BCB SCR.data v2
-2026-08-31,PA,delinquency_card,12.405126,%,BCB SCR.data v2
-2026-08-31,PA,delinquency_personal,5.961303,%,BCB SCR.data v2
-2026-08-31,PA,delinquency_pf,7.73214,%,BCB SCR.data v2
-2026-08-31,PA,delinquency_pj,4.394043,%,BCB SCR.data v2
-2026-08-31,PA,delinquency_revolving,22.577889,%,BCB SCR.data v2
-2026-08-31,PA,delinquency_vehicle,8.417766,%,BCB SCR.data v2
-2026-08-31,PA,problem_assets_pf,11.241257,%,BCB SCR.data v2
-2026-08-31,PA,problem_assets_pj,7.25918,%,BCB SCR.data v2
-2026-08-31,PB,credit_balance_pf,64612.044544,R$ mi,BCB SCR.data v2
-2026-08-31,PB,credit_balance_pj,14811.857822,R$ mi,BCB SCR.data v2
-2026-08-31,PB,delinquency_card,11.033772,%,BCB SCR.data v2
-2026-08-31,PB,delinquency_personal,5.260137,%,BCB SCR.data v2
-2026-08-31,PB,delinquency_pf,5.252439,%,BCB SCR.data v2
-2026-08-31,PB,delinquency_pj,8.193601,%,BCB SCR.data v2
-2026-08-31,PB,delinquency_revolving,27.947372,%,BCB SCR.data v2
-2026-08-31,PB,delinquency_vehicle,6.055388,%,BCB SCR.data v2
-2026-08-31,PB,problem_assets_pf,9.160518,%,BCB SCR.data v2
-2026-08-31,PB,problem_assets_pj,10.548243,%,BCB SCR.data v2
-2026-08-31,PE,credit_balance_pf,125349.96556,R$ mi,BCB SCR.data v2
-2026-08-31,PE,credit_balance_pj,51249.518935,R$ mi,BCB SCR.data v2
-2026-08-31,PE,delinquency_card,12.462634,%,BCB SCR.data v2
-2026-08-31,PE,delinquency_personal,6.116262,%,BCB SCR.data v2
-2026-08-31,PE,delinquency_pf,6.558697,%,BCB SCR.data v2
-2026-08-31,PE,delinquency_pj,3.589075,%,BCB SCR.data v2
-2026-08-31,PE,delinquency_revolving,27.191278,%,BCB SCR.data v2
-2026-08-31,PE,delinquency_vehicle,7.203402,%,BCB SCR.data v2
-2026-08-31,PE,problem_assets_pf,9.750176,%,BCB SCR.data v2
-2026-08-31,PE,problem_assets_pj,6.57604,%,BCB SCR.data v2
-2026-08-31,PI,credit_balance_pf,41717.701637,R$ mi,BCB SCR.data v2
-2026-08-31,PI,credit_balance_pj,26994.021247,R$ mi,BCB SCR.data v2
-2026-08-31,PI,delinquency_card,12.476343,%,BCB SCR.data v2
-2026-08-31,PI,delinquency_personal,5.563296,%,BCB SCR.data v2
-2026-08-31,PI,delinquency_pf,6.96891,%,BCB SCR.data v2
-2026-08-31,PI,delinquency_pj,2.844702,%,BCB SCR.data v2
-2026-08-31,PI,delinquency_revolving,24.888878,%,BCB SCR.data v2
-2026-08-31,PI,delinquency_vehicle,7.231656,%,BCB SCR.data v2
-2026-08-31,PI,problem_assets_pf,10.608309,%,BCB SCR.data v2
-2026-08-31,PI,problem_assets_pj,3.83314,%,BCB SCR.data v2
-2026-08-31,PR,credit_balance_pf,359888.175741,R$ mi,BCB SCR.data v2
-2026-08-31,PR,credit_balance_pj,214563.321239,R$ mi,BCB SCR.data v2
-2026-08-31,PR,delinquency_card,9.629062,%,BCB SCR.data v2
-2026-08-31,PR,delinquency_personal,5.960219,%,BCB SCR.data v2
-2026-08-31,PR,delinquency_pf,5.419478,%,BCB SCR.data v2
-2026-08-31,PR,delinquency_pj,3.602138,%,BCB SCR.data v2
-2026-08-31,PR,delinquency_revolving,19.429774,%,BCB SCR.data v2
-2026-08-31,PR,delinquency_vehicle,6.06031,%,BCB SCR.data v2
-2026-08-31,PR,problem_assets_pf,8.612182,%,BCB SCR.data v2
-2026-08-31,PR,problem_assets_pj,6.638469,%,BCB SCR.data v2
-2026-08-31,RJ,credit_balance_pf,296993.646421,R$ mi,BCB SCR.data v2
-2026-08-31,RJ,credit_balance_pj,281733.216835,R$ mi,BCB SCR.data v2
-2026-08-31,RJ,delinquency_card,11.060624,%,BCB SCR.data v2
-2026-08-31,RJ,delinquency_personal,6.646584,%,BCB SCR.data v2
-2026-08-31,RJ,delinquency_pf,6.844977,%,BCB SCR.data v2
-2026-08-31,RJ,delinquency_pj,2.096619,%,BCB SCR.data v2
-2026-08-31,RJ,delinquency_revolving,22.224566,%,BCB SCR.data v2
-2026-08-31,RJ,delinquency_vehicle,10.573454,%,BCB SCR.data v2
-2026-08-31,RJ,problem_assets_pf,9.999309,%,BCB SCR.data v2
-2026-08-31,RJ,problem_assets_pj,7.087736,%,BCB SCR.data v2
-2026-08-31,RN,credit_balance_pf,54670.749795,R$ mi,BCB SCR.data v2
-2026-08-31,RN,credit_balance_pj,18872.337693,R$ mi,BCB SCR.data v2
-2026-08-31,RN,delinquency_card,12.858441,%,BCB SCR.data v2
-2026-08-31,RN,delinquency_personal,5.539654,%,BCB SCR.data v2
-2026-08-31,RN,delinquency_pf,6.043545,%,BCB SCR.data v2
-2026-08-31,RN,delinquency_pj,4.248222,%,BCB SCR.data v2
-2026-08-31,RN,delinquency_revolving,31.662322,%,BCB SCR.data v2
-2026-08-31,RN,delinquency_vehicle,6.052754,%,BCB SCR.data v2
-2026-08-31,RN,problem_assets_pf,9.884644,%,BCB SCR.data v2
-2026-08-31,RN,problem_assets_pj,5.928892,%,BCB SCR.data v2
-2026-08-31,RO,credit_balance_pf,52859.448506,R$ mi,BCB SCR.data v2
-2026-08-31,RO,credit_balance_pj,12084.861519,R$ mi,BCB SCR.data v2
-2026-08-31,RO,delinquency_card,10.512895,%,BCB SCR.data v2
-2026-08-31,RO,delinquency_personal,6.942083,%,BCB SCR.data v2
-2026-08-31,RO,delinquency_pf,7.311275,%,BCB SCR.data v2
-2026-08-31,RO,delinquency_pj,6.345023,%,BCB SCR.data v2
-2026-08-31,RO,delinquency_revolving,13.464101,%,BCB SCR.data v2
-2026-08-31,RO,delinquency_vehicle,6.000905,%,BCB SCR.data v2
-2026-08-31,RO,problem_assets_pf,11.000197,%,BCB SCR.data v2
-2026-08-31,RO,problem_assets_pj,10.378905,%,BCB SCR.data v2
-2026-08-31,RR,credit_balance_pf,13343.006412,R$ mi,BCB SCR.data v2
-2026-08-31,RR,credit_balance_pj,3686.492385,R$ mi,BCB SCR.data v2
-2026-08-31,RR,delinquency_card,14.343953,%,BCB SCR.data v2
-2026-08-31,RR,delinquency_personal,7.583078,%,BCB SCR.data v2
-2026-08-31,RR,delinquency_pf,7.453877,%,BCB SCR.data v2
-2026-08-31,RR,delinquency_pj,4.527409,%,BCB SCR.data v2
-2026-08-31,RR,delinquency_revolving,19.635945,%,BCB SCR.data v2
-2026-08-31,RR,delinquency_vehicle,7.488765,%,BCB SCR.data v2
-2026-08-31,RR,problem_assets_pf,10.287544,%,BCB SCR.data v2
-2026-08-31,RR,problem_assets_pj,6.770752,%,BCB SCR.data v2
-2026-08-31,RS,credit_balance_pf,350513.549773,R$ mi,BCB SCR.data v2
-2026-08-31,RS,credit_balance_pj,190230.324633,R$ mi,BCB SCR.data v2
-2026-08-31,RS,delinquency_card,9.854567,%,BCB SCR.data v2
-2026-08-31,RS,delinquency_personal,6.530932,%,BCB SCR.data v2
-2026-08-31,RS,delinquency_pf,5.830167,%,BCB SCR.data v2
-2026-08-31,RS,delinquency_pj,3.826459,%,BCB SCR.data v2
-2026-08-31,RS,delinquency_revolving,16.950689,%,BCB SCR.data v2
-2026-08-31,RS,delinquency_vehicle,7.026628,%,BCB SCR.data v2
-2026-08-31,RS,problem_assets_pf,9.410574,%,BCB SCR.data v2
-2026-08-31,RS,problem_assets_pj,6.525794,%,BCB SCR.data v2
-2026-08-31,SC,credit_balance_pf,235365.679784,R$ mi,BCB SCR.data v2
-2026-08-31,SC,credit_balance_pj,185606.038233,R$ mi,BCB SCR.data v2
-2026-08-31,SC,delinquency_card,8.296029,%,BCB SCR.data v2
-2026-08-31,SC,delinquency_personal,6.121304,%,BCB SCR.data v2
-2026-08-31,SC,delinquency_pf,4.5643,%,BCB SCR.data v2
-2026-08-31,SC,delinquency_pj,2.914745,%,BCB SCR.data v2
-2026-08-31,SC,delinquency_revolving,12.90867,%,BCB SCR.data v2
-2026-08-31,SC,delinquency_vehicle,6.039542,%,BCB SCR.data v2
-2026-08-31,SC,problem_assets_pf,7.267207,%,BCB SCR.data v2
-2026-08-31,SC,problem_assets_pj,5.535351,%,BCB SCR.data v2
-2026-08-31,SE,credit_balance_pf,38705.747784,R$ mi,BCB SCR.data v2
-2026-08-31,SE,credit_balance_pj,10755.734302,R$ mi,BCB SCR.data v2
-2026-08-31,SE,delinquency_card,12.197815,%,BCB SCR.data v2
-2026-08-31,SE,delinquency_personal,6.247368,%,BCB SCR.data v2
-2026-08-31,SE,delinquency_pf,6.351755,%,BCB SCR.data v2
-2026-08-31,SE,delinquency_pj,4.277712,%,BCB SCR.data v2
-2026-08-31,SE,delinquency_revolving,28.449602,%,BCB SCR.data v2
-2026-08-31,SE,delinquency_vehicle,7.581376,%,BCB SCR.data v2
-2026-08-31,SE,problem_assets_pf,9.359935,%,BCB SCR.data v2
-2026-08-31,SE,problem_assets_pj,8.371505,%,BCB SCR.data v2
-2026-08-31,SP,credit_balance_pf,1267047.989239,R$ mi,BCB SCR.data v2
-2026-08-31,SP,credit_balance_pj,1039165.017554,R$ mi,BCB SCR.data v2
-2026-08-31,SP,delinquency_card,10.087477,%,BCB SCR.data v2
-2026-08-31,SP,delinquency_personal,6.595695,%,BCB SCR.data v2
-2026-08-31,SP,delinquency_pf,5.262494,%,BCB SCR.data v2
-2026-08-31,SP,delinquency_pj,2.389915,%,BCB SCR.data v2
-2026-08-31,SP,delinquency_revolving,18.395336,%,BCB SCR.data v2
-2026-08-31,SP,delinquency_vehicle,6.054245,%,BCB SCR.data v2
-2026-08-31,SP,problem_assets_pf,8.413887,%,BCB SCR.data v2
-2026-08-31,SP,problem_assets_pj,6.918601,%,BCB SCR.data v2
-2026-08-31,TO,credit_balance_pf,43892.56707,R$ mi,BCB SCR.data v2
-2026-08-31,TO,credit_balance_pj,16516.082841,R$ mi,BCB SCR.data v2
-2026-08-31,TO,delinquency_card,11.873352,%,BCB SCR.data v2
-2026-08-31,TO,delinquency_personal,7.854308,%,BCB SCR.data v2
-2026-08-31,TO,delinquency_pf,11.081891,%,BCB SCR.data v2
-2026-08-31,TO,delinquency_pj,4.460215,%,BCB SCR.data v2
-2026-08-31,TO,delinquency_revolving,15.4998,%,BCB SCR.data v2
-2026-08-31,TO,delinquency_vehicle,6.182054,%,BCB SCR.data v2
-2026-08-31,TO,problem_assets_pf,16.020425,%,BCB SCR.data v2
-2026-08-31,TO,problem_assets_pj,6.913314,%,BCB SCR.data v2
-2026-09-30,AC,credit_balance_pf,15329.6073,R$ mi,BCB SCR.data v2
-2026-09-30,AC,credit_balance_pj,4775.496005,R$ mi,BCB SCR.data v2
-2026-09-30,AC,delinquency_card,12.903365,%,BCB SCR.data v2
-2026-09-30,AC,delinquency_personal,5.502622,%,BCB SCR.data v2
-2026-09-30,AC,delinquency_pf,7.375439,%,BCB SCR.data v2
-2026-09-30,AC,delinquency_pj,5.145064,%,BCB SCR.data v2
-2026-09-30,AC,delinquency_revolving,20.662317,%,BCB SCR.data v2
-2026-09-30,AC,delinquency_vehicle,5.258339,%,BCB SCR.data v2
-2026-09-30,AC,problem_assets_pf,10.479614,%,BCB SCR.data v2
-2026-09-30,AC,problem_assets_pj,7.020289,%,BCB SCR.data v2
-2026-09-30,AL,credit_balance_pf,44710.774559,R$ mi,BCB SCR.data v2
-2026-09-30,AL,credit_balance_pj,16734.237095,R$ mi,BCB SCR.data v2
-2026-09-30,AL,delinquency_card,13.127122,%,BCB SCR.data v2
-2026-09-30,AL,delinquency_personal,5.901747,%,BCB SCR.data v2
-2026-09-30,AL,delinquency_pf,7.143696,%,BCB SCR.data v2
-2026-09-30,AL,delinquency_pj,3.735153,%,BCB SCR.data v2
-2026-09-30,AL,delinquency_revolving,33.786009,%,BCB SCR.data v2
-2026-09-30,AL,delinquency_vehicle,9.907937,%,BCB SCR.data v2
-2026-09-30,AL,problem_assets_pf,10.047201,%,BCB SCR.data v2
-2026-09-30,AL,problem_assets_pj,6.864026,%,BCB SCR.data v2
-2026-09-30,AM,credit_balance_pf,47345.645223,R$ mi,BCB SCR.data v2
-2026-09-30,AM,credit_balance_pj,34742.943827,R$ mi,BCB SCR.data v2
-2026-09-30,AM,delinquency_card,13.38761,%,BCB SCR.data v2
-2026-09-30,AM,delinquency_personal,6.870742,%,BCB SCR.data v2
-2026-09-30,AM,delinquency_pf,7.411062,%,BCB SCR.data v2
-2026-09-30,AM,delinquency_pj,4.125647,%,BCB SCR.data v2
-2026-09-30,AM,delinquency_revolving,21.792868,%,BCB SCR.data v2
-2026-09-30,AM,delinquency_vehicle,8.096146,%,BCB SCR.data v2
-2026-09-30,AM,problem_assets_pf,10.894646,%,BCB SCR.data v2
-2026-09-30,AM,problem_assets_pj,6.020194,%,BCB SCR.data v2
-2026-09-30,AP,credit_balance_pf,13741.428151,R$ mi,BCB SCR.data v2
-2026-09-30,AP,credit_balance_pj,6282.594553,R$ mi,BCB SCR.data v2
-2026-09-30,AP,delinquency_card,16.942404,%,BCB SCR.data v2
-2026-09-30,AP,delinquency_personal,5.55837,%,BCB SCR.data v2
-2026-09-30,AP,delinquency_pf,7.163447,%,BCB SCR.data v2
-2026-09-30,AP,delinquency_pj,4.71946,%,BCB SCR.data v2
-2026-09-30,AP,delinquency_revolving,25.320974,%,BCB SCR.data v2
-2026-09-30,AP,delinquency_vehicle,6.176745,%,BCB SCR.data v2
-2026-09-30,AP,problem_assets_pf,10.464146,%,BCB SCR.data v2
-2026-09-30,AP,problem_assets_pj,7.445931,%,BCB SCR.data v2
-2026-09-30,BA,credit_balance_pf,197769.720412,R$ mi,BCB SCR.data v2
-2026-09-30,BA,credit_balance_pj,106335.099569,R$ mi,BCB SCR.data v2
-2026-09-30,BA,delinquency_card,13.138726,%,BCB SCR.data v2
-2026-09-30,BA,delinquency_personal,6.741424,%,BCB SCR.data v2
-2026-09-30,BA,delinquency_pf,7.552674,%,BCB SCR.data v2
-2026-09-30,BA,delinquency_pj,3.500374,%,BCB SCR.data v2
-2026-09-30,BA,delinquency_revolving,25.739902,%,BCB SCR.data v2
-2026-09-30,BA,delinquency_vehicle,7.304053,%,BCB SCR.data v2
-2026-09-30,BA,problem_assets_pf,10.862927,%,BCB SCR.data v2
-2026-09-30,BA,problem_assets_pj,6.442183,%,BCB SCR.data v2
-2026-09-30,CE,credit_balance_pf,120144.136163,R$ mi,BCB SCR.data v2
-2026-09-30,CE,credit_balance_pj,59912.024748,R$ mi,BCB SCR.data v2
-2026-09-30,CE,delinquency_card,11.539544,%,BCB SCR.data v2
-2026-09-30,CE,delinquency_personal,5.685945,%,BCB SCR.data v2
-2026-09-30,CE,delinquency_pf,6.197348,%,BCB SCR.data v2
-2026-09-30,CE,delinquency_pj,3.659119,%,BCB SCR.data v2
-2026-09-30,CE,delinquency_revolving,29.092667,%,BCB SCR.data v2
-2026-09-30,CE,delinquency_vehicle,6.566414,%,BCB SCR.data v2
-2026-09-30,CE,problem_assets_pf,9.125306,%,BCB SCR.data v2
-2026-09-30,CE,problem_assets_pj,7.597673,%,BCB SCR.data v2
-2026-09-30,DF,credit_balance_pf,109722.062077,R$ mi,BCB SCR.data v2
-2026-09-30,DF,credit_balance_pj,72278.749525,R$ mi,BCB SCR.data v2
-2026-09-30,DF,delinquency_card,9.12783,%,BCB SCR.data v2
-2026-09-30,DF,delinquency_personal,4.508838,%,BCB SCR.data v2
-2026-09-30,DF,delinquency_pf,4.62543,%,BCB SCR.data v2
-2026-09-30,DF,delinquency_pj,1.897213,%,BCB SCR.data v2
-2026-09-30,DF,delinquency_revolving,23.187059,%,BCB SCR.data v2
-2026-09-30,DF,delinquency_vehicle,5.2814,%,BCB SCR.data v2
-2026-09-30,DF,problem_assets_pf,7.593761,%,BCB SCR.data v2
-2026-09-30,DF,problem_assets_pj,3.901419,%,BCB SCR.data v2
-2026-09-30,ES,credit_balance_pf,80558.8752,R$ mi,BCB SCR.data v2
-2026-09-30,ES,credit_balance_pj,54268.645981,R$ mi,BCB SCR.data v2
-2026-09-30,ES,delinquency_card,8.968416,%,BCB SCR.data v2
-2026-09-30,ES,delinquency_personal,5.732635,%,BCB SCR.data v2
-2026-09-30,ES,delinquency_pf,4.746276,%,BCB SCR.data v2
-2026-09-30,ES,delinquency_pj,3.551819,%,BCB SCR.data v2
-2026-09-30,ES,delinquency_revolving,20.527818,%,BCB SCR.data v2
-2026-09-30,ES,delinquency_vehicle,4.991076,%,BCB SCR.data v2
-2026-09-30,ES,problem_assets_pf,7.628436,%,BCB SCR.data v2
-2026-09-30,ES,problem_assets_pj,8.969309,%,BCB SCR.data v2
-2026-09-30,GO,credit_balance_pf,259228.999177,R$ mi,BCB SCR.data v2
-2026-09-30,GO,credit_balance_pj,90662.361632,R$ mi,BCB SCR.data v2
-2026-09-30,GO,delinquency_card,12.222576,%,BCB SCR.data v2
-2026-09-30,GO,delinquency_personal,7.661519,%,BCB SCR.data v2
-2026-09-30,GO,delinquency_pf,8.042563,%,BCB SCR.data v2
-2026-09-30,GO,delinquency_pj,5.137893,%,BCB SCR.data v2
-2026-09-30,GO,delinquency_revolving,19.24035,%,BCB SCR.data v2
-2026-09-30,GO,delinquency_vehicle,6.756266,%,BCB SCR.data v2
-2026-09-30,GO,problem_assets_pf,12.557101,%,BCB SCR.data v2
-2026-09-30,GO,problem_assets_pj,9.088854,%,BCB SCR.data v2
-2026-09-30,MA,credit_balance_pf,89923.228252,R$ mi,BCB SCR.data v2
-2026-09-30,MA,credit_balance_pj,26142.800233,R$ mi,BCB SCR.data v2
-2026-09-30,MA,delinquency_card,12.623829,%,BCB SCR.data v2
-2026-09-30,MA,delinquency_personal,5.904512,%,BCB SCR.data v2
-2026-09-30,MA,delinquency_pf,9.760279,%,BCB SCR.data v2
-2026-09-30,MA,delinquency_pj,6.645799,%,BCB SCR.data v2
-2026-09-30,MA,delinquency_revolving,21.376348,%,BCB SCR.data v2
-2026-09-30,MA,delinquency_vehicle,7.269279,%,BCB SCR.data v2
-2026-09-30,MA,problem_assets_pf,13.702325,%,BCB SCR.data v2
-2026-09-30,MA,problem_assets_pj,10.032683,%,BCB SCR.data v2
-2026-09-30,MG,credit_balance_pf,451970.325639,R$ mi,BCB SCR.data v2
-2026-09-30,MG,credit_balance_pj,231374.287954,R$ mi,BCB SCR.data v2
-2026-09-30,MG,delinquency_card,9.340566,%,BCB SCR.data v2
-2026-09-30,MG,delinquency_personal,6.911135,%,BCB SCR.data v2
-2026-09-30,MG,delinquency_pf,5.729574,%,BCB SCR.data v2
-2026-09-30,MG,delinquency_pj,3.368332,%,BCB SCR.data v2
-2026-09-30,MG,delinquency_revolving,18.967198,%,BCB SCR.data v2
-2026-09-30,MG,delinquency_vehicle,6.200985,%,BCB SCR.data v2
-2026-09-30,MG,problem_assets_pf,9.163887,%,BCB SCR.data v2
-2026-09-30,MG,problem_assets_pj,6.190679,%,BCB SCR.data v2
-2026-09-30,MS,credit_balance_pf,103711.216529,R$ mi,BCB SCR.data v2
-2026-09-30,MS,credit_balance_pj,40059.830855,R$ mi,BCB SCR.data v2
-2026-09-30,MS,delinquency_card,12.249257,%,BCB SCR.data v2
-2026-09-30,MS,delinquency_personal,6.453298,%,BCB SCR.data v2
-2026-09-30,MS,delinquency_pf,8.591758,%,BCB SCR.data v2
-2026-09-30,MS,delinquency_pj,4.77621,%,BCB SCR.data v2
-2026-09-30,MS,delinquency_revolving,16.298844,%,BCB SCR.data v2
-2026-09-30,MS,delinquency_vehicle,6.742992,%,BCB SCR.data v2
-2026-09-30,MS,problem_assets_pf,13.066289,%,BCB SCR.data v2
-2026-09-30,MS,problem_assets_pj,10.362075,%,BCB SCR.data v2
-2026-09-30,MT,credit_balance_pf,181876.188372,R$ mi,BCB SCR.data v2
-2026-09-30,MT,credit_balance_pj,84209.804697,R$ mi,BCB SCR.data v2
-2026-09-30,MT,delinquency_card,11.380328,%,BCB SCR.data v2
-2026-09-30,MT,delinquency_personal,7.34652,%,BCB SCR.data v2
-2026-09-30,MT,delinquency_pf,7.116782,%,BCB SCR.data v2
-2026-09-30,MT,delinquency_pj,4.327228,%,BCB SCR.data v2
-2026-09-30,MT,delinquency_revolving,15.327653,%,BCB SCR.data v2
-2026-09-30,MT,delinquency_vehicle,5.824555,%,BCB SCR.data v2
-2026-09-30,MT,problem_assets_pf,11.699788,%,BCB SCR.data v2
-2026-09-30,MT,problem_assets_pj,7.401037,%,BCB SCR.data v2
-2026-09-30,PA,credit_balance_pf,115150.664132,R$ mi,BCB SCR.data v2
-2026-09-30,PA,credit_balance_pj,55172.277612,R$ mi,BCB SCR.data v2
-2026-09-30,PA,delinquency_card,12.785861,%,BCB SCR.data v2
-2026-09-30,PA,delinquency_personal,6.043098,%,BCB SCR.data v2
-2026-09-30,PA,delinquency_pf,7.746976,%,BCB SCR.data v2
-2026-09-30,PA,delinquency_pj,4.625668,%,BCB SCR.data v2
-2026-09-30,PA,delinquency_revolving,22.883563,%,BCB SCR.data v2
-2026-09-30,PA,delinquency_vehicle,8.519861,%,BCB SCR.data v2
-2026-09-30,PA,problem_assets_pf,11.186412,%,BCB SCR.data v2
-2026-09-30,PA,problem_assets_pj,7.57126,%,BCB SCR.data v2
-2026-09-30,PB,credit_balance_pf,64967.055181,R$ mi,BCB SCR.data v2
-2026-09-30,PB,credit_balance_pj,14845.803044,R$ mi,BCB SCR.data v2
-2026-09-30,PB,delinquency_card,11.16705,%,BCB SCR.data v2
-2026-09-30,PB,delinquency_personal,5.361023,%,BCB SCR.data v2
-2026-09-30,PB,delinquency_pf,5.322559,%,BCB SCR.data v2
-2026-09-30,PB,delinquency_pj,8.115352,%,BCB SCR.data v2
-2026-09-30,PB,delinquency_revolving,27.420329,%,BCB SCR.data v2
-2026-09-30,PB,delinquency_vehicle,5.979097,%,BCB SCR.data v2
-2026-09-30,PB,problem_assets_pf,9.124692,%,BCB SCR.data v2
-2026-09-30,PB,problem_assets_pj,10.525543,%,BCB SCR.data v2
-2026-09-30,PE,credit_balance_pf,126088.941976,R$ mi,BCB SCR.data v2
-2026-09-30,PE,credit_balance_pj,51895.202209,R$ mi,BCB SCR.data v2
-2026-09-30,PE,delinquency_card,12.610724,%,BCB SCR.data v2
-2026-09-30,PE,delinquency_personal,6.167052,%,BCB SCR.data v2
-2026-09-30,PE,delinquency_pf,6.578576,%,BCB SCR.data v2
-2026-09-30,PE,delinquency_pj,3.492154,%,BCB SCR.data v2
-2026-09-30,PE,delinquency_revolving,26.934785,%,BCB SCR.data v2
-2026-09-30,PE,delinquency_vehicle,7.156274,%,BCB SCR.data v2
-2026-09-30,PE,problem_assets_pf,9.702891,%,BCB SCR.data v2
-2026-09-30,PE,problem_assets_pj,6.430637,%,BCB SCR.data v2
-2026-09-30,PI,credit_balance_pf,41741.106853,R$ mi,BCB SCR.data v2
-2026-09-30,PI,credit_balance_pj,26779.663654,R$ mi,BCB SCR.data v2
-2026-09-30,PI,delinquency_card,12.809213,%,BCB SCR.data v2
-2026-09-30,PI,delinquency_personal,5.601012,%,BCB SCR.data v2
-2026-09-30,PI,delinquency_pf,7.088599,%,BCB SCR.data v2
-2026-09-30,PI,delinquency_pj,2.705391,%,BCB SCR.data v2
-2026-09-30,PI,delinquency_revolving,25.700483,%,BCB SCR.data v2
-2026-09-30,PI,delinquency_vehicle,7.333168,%,BCB SCR.data v2
-2026-09-30,PI,problem_assets_pf,10.513081,%,BCB SCR.data v2
-2026-09-30,PI,problem_assets_pj,3.74573,%,BCB SCR.data v2
-2026-09-30,PR,credit_balance_pf,360363.325014,R$ mi,BCB SCR.data v2
-2026-09-30,PR,credit_balance_pj,216191.992972,R$ mi,BCB SCR.data v2
-2026-09-30,PR,delinquency_card,9.906633,%,BCB SCR.data v2
-2026-09-30,PR,delinquency_personal,5.995553,%,BCB SCR.data v2
-2026-09-30,PR,delinquency_pf,5.279163,%,BCB SCR.data v2
-2026-09-30,PR,delinquency_pj,3.654002,%,BCB SCR.data v2
-2026-09-30,PR,delinquency_revolving,19.827986,%,BCB SCR.data v2
-2026-09-30,PR,delinquency_vehicle,6.205131,%,BCB SCR.data v2
-2026-09-30,PR,problem_assets_pf,8.443728,%,BCB SCR.data v2
-2026-09-30,PR,problem_assets_pj,6.622802,%,BCB SCR.data v2
-2026-09-30,RJ,credit_balance_pf,298055.07537,R$ mi,BCB SCR.data v2
-2026-09-30,RJ,credit_balance_pj,282945.019482,R$ mi,BCB SCR.data v2
-2026-09-30,RJ,delinquency_card,11.227007,%,BCB SCR.data v2
-2026-09-30,RJ,delinquency_personal,6.636676,%,BCB SCR.data v2
-2026-09-30,RJ,delinquency_pf,6.927985,%,BCB SCR.data v2
-2026-09-30,RJ,delinquency_pj,2.105992,%,BCB SCR.data v2
-2026-09-30,RJ,delinquency_revolving,22.221942,%,BCB SCR.data v2
-2026-09-30,RJ,delinquency_vehicle,10.577835,%,BCB SCR.data v2
-2026-09-30,RJ,problem_assets_pf,9.983986,%,BCB SCR.data v2
-2026-09-30,RJ,problem_assets_pj,6.514738,%,BCB SCR.data v2
-2026-09-30,RN,credit_balance_pf,54904.753555,R$ mi,BCB SCR.data v2
-2026-09-30,RN,credit_balance_pj,18898.035819,R$ mi,BCB SCR.data v2
-2026-09-30,RN,delinquency_card,13.065748,%,BCB SCR.data v2
-2026-09-30,RN,delinquency_personal,5.587711,%,BCB SCR.data v2
-2026-09-30,RN,delinquency_pf,6.184736,%,BCB SCR.data v2
-2026-09-30,RN,delinquency_pj,4.164872,%,BCB SCR.data v2
-2026-09-30,RN,delinquency_revolving,31.285431,%,BCB SCR.data v2
-2026-09-30,RN,delinquency_vehicle,6.036481,%,BCB SCR.data v2
-2026-09-30,RN,problem_assets_pf,9.893851,%,BCB SCR.data v2
-2026-09-30,RN,problem_assets_pj,6.011156,%,BCB SCR.data v2
-2026-09-30,RO,credit_balance_pf,52748.143386,R$ mi,BCB SCR.data v2
-2026-09-30,RO,credit_balance_pj,12457.290891,R$ mi,BCB SCR.data v2
-2026-09-30,RO,delinquency_card,10.91088,%,BCB SCR.data v2
-2026-09-30,RO,delinquency_personal,7.021465,%,BCB SCR.data v2
-2026-09-30,RO,delinquency_pf,7.125777,%,BCB SCR.data v2
-2026-09-30,RO,delinquency_pj,6.177713,%,BCB SCR.data v2
-2026-09-30,RO,delinquency_revolving,13.697907,%,BCB SCR.data v2
-2026-09-30,RO,delinquency_vehicle,6.077415,%,BCB SCR.data v2
-2026-09-30,RO,problem_assets_pf,10.855906,%,BCB SCR.data v2
-2026-09-30,RO,problem_assets_pj,9.565146,%,BCB SCR.data v2
-2026-09-30,RR,credit_balance_pf,13426.906963,R$ mi,BCB SCR.data v2
-2026-09-30,RR,credit_balance_pj,3693.619873,R$ mi,BCB SCR.data v2
-2026-09-30,RR,delinquency_card,14.733082,%,BCB SCR.data v2
-2026-09-30,RR,delinquency_personal,7.716922,%,BCB SCR.data v2
-2026-09-30,RR,delinquency_pf,7.453478,%,BCB SCR.data v2
-2026-09-30,RR,delinquency_pj,4.08394,%,BCB SCR.data v2
-2026-09-30,RR,delinquency_revolving,20.674786,%,BCB SCR.data v2
-2026-09-30,RR,delinquency_vehicle,7.627571,%,BCB SCR.data v2
-2026-09-30,RR,problem_assets_pf,10.254741,%,BCB SCR.data v2
-2026-09-30,RR,problem_assets_pj,6.321147,%,BCB SCR.data v2
-2026-09-30,RS,credit_balance_pf,351462.029217,R$ mi,BCB SCR.data v2
-2026-09-30,RS,credit_balance_pj,190645.780405,R$ mi,BCB SCR.data v2
-2026-09-30,RS,delinquency_card,10.09469,%,BCB SCR.data v2
-2026-09-30,RS,delinquency_personal,6.592885,%,BCB SCR.data v2
-2026-09-30,RS,delinquency_pf,5.79748,%,BCB SCR.data v2
-2026-09-30,RS,delinquency_pj,3.87573,%,BCB SCR.data v2
-2026-09-30,RS,delinquency_revolving,17.171797,%,BCB SCR.data v2
-2026-09-30,RS,delinquency_vehicle,7.664361,%,BCB SCR.data v2
-2026-09-30,RS,problem_assets_pf,9.26584,%,BCB SCR.data v2
-2026-09-30,RS,problem_assets_pj,6.575793,%,BCB SCR.data v2
-2026-09-30,SC,credit_balance_pf,236794.563853,R$ mi,BCB SCR.data v2
-2026-09-30,SC,credit_balance_pj,187752.010355,R$ mi,BCB SCR.data v2
-2026-09-30,SC,delinquency_card,8.581502,%,BCB SCR.data v2
-2026-09-30,SC,delinquency_personal,6.174921,%,BCB SCR.data v2
-2026-09-30,SC,delinquency_pf,4.610129,%,BCB SCR.data v2
-2026-09-30,SC,delinquency_pj,2.955607,%,BCB SCR.data v2
-2026-09-30,SC,delinquency_revolving,13.318811,%,BCB SCR.data v2
-2026-09-30,SC,delinquency_vehicle,6.206416,%,BCB SCR.data v2
-2026-09-30,SC,problem_assets_pf,7.266797,%,BCB SCR.data v2
-2026-09-30,SC,problem_assets_pj,5.645521,%,BCB SCR.data v2
-2026-09-30,SE,credit_balance_pf,37830.299871,R$ mi,BCB SCR.data v2
-2026-09-30,SE,credit_balance_pj,10569.318585,R$ mi,BCB SCR.data v2
-2026-09-30,SE,delinquency_card,11.433064,%,BCB SCR.data v2
-2026-09-30,SE,delinquency_personal,6.308423,%,BCB SCR.data v2
-2026-09-30,SE,delinquency_pf,6.156763,%,BCB SCR.data v2
-2026-09-30,SE,delinquency_pj,4.793709,%,BCB SCR.data v2
-2026-09-30,SE,delinquency_revolving,28.170406,%,BCB SCR.data v2
-2026-09-30,SE,delinquency_vehicle,7.524211,%,BCB SCR.data v2
-2026-09-30,SE,problem_assets_pf,9.103613,%,BCB SCR.data v2
-2026-09-30,SE,problem_assets_pj,8.164745,%,BCB SCR.data v2
-2026-09-30,SP,credit_balance_pf,1272084.333575,R$ mi,BCB SCR.data v2
-2026-09-30,SP,credit_balance_pj,1053717.704687,R$ mi,BCB SCR.data v2
-2026-09-30,SP,delinquency_card,10.322502,%,BCB SCR.data v2
-2026-09-30,SP,delinquency_personal,6.611749,%,BCB SCR.data v2
-2026-09-30,SP,delinquency_pf,5.351654,%,BCB SCR.data v2
-2026-09-30,SP,delinquency_pj,2.344952,%,BCB SCR.data v2
-2026-09-30,SP,delinquency_revolving,18.621199,%,BCB SCR.data v2
-2026-09-30,SP,delinquency_vehicle,6.44644,%,BCB SCR.data v2
-2026-09-30,SP,problem_assets_pf,8.420286,%,BCB SCR.data v2
-2026-09-30,SP,problem_assets_pj,6.440154,%,BCB SCR.data v2
-2026-09-30,TO,credit_balance_pf,43625.0414,R$ mi,BCB SCR.data v2
-2026-09-30,TO,credit_balance_pj,16722.62523,R$ mi,BCB SCR.data v2
-2026-09-30,TO,delinquency_card,12.363779,%,BCB SCR.data v2
-2026-09-30,TO,delinquency_personal,7.774313,%,BCB SCR.data v2
-2026-09-30,TO,delinquency_pf,10.841602,%,BCB SCR.data v2
-2026-09-30,TO,delinquency_pj,4.245362,%,BCB SCR.data v2
-2026-09-30,TO,delinquency_revolving,16.668274,%,BCB SCR.data v2
-2026-09-30,TO,delinquency_vehicle,6.273663,%,BCB SCR.data v2
-2026-09-30,TO,problem_assets_pf,15.531559,%,BCB SCR.data v2
-2026-09-30,TO,problem_assets_pj,6.605155,%,BCB SCR.data v2
+2026-07-31,AC,credit_balance_pf,15168.066925,R$ mi,BCB SCR.data v2
+2026-07-31,AC,credit_balance_pj,4818.261668,R$ mi,BCB SCR.data v2
+2026-07-31,AC,delinquency_card,10.894901,%,BCB SCR.data v2
+2026-07-31,AC,delinquency_personal,5.276099,%,BCB SCR.data v2
+2026-07-31,AC,delinquency_pf,6.992424,%,BCB SCR.data v2
+2026-07-31,AC,delinquency_pj,4.983722,%,BCB SCR.data v2
+2026-07-31,AC,delinquency_revolving,16.291508,%,BCB SCR.data v2
+2026-07-31,AC,delinquency_vehicle,5.365562,%,BCB SCR.data v2
+2026-07-31,AC,problem_assets_pf,10.415032,%,BCB SCR.data v2
+2026-07-31,AC,problem_assets_pj,6.933345,%,BCB SCR.data v2
+2026-07-31,AL,credit_balance_pf,44147.291305,R$ mi,BCB SCR.data v2
+2026-07-31,AL,credit_balance_pj,16611.878242,R$ mi,BCB SCR.data v2
+2026-07-31,AL,delinquency_card,12.333795,%,BCB SCR.data v2
+2026-07-31,AL,delinquency_personal,5.587908,%,BCB SCR.data v2
+2026-07-31,AL,delinquency_pf,6.750161,%,BCB SCR.data v2
+2026-07-31,AL,delinquency_pj,3.545603,%,BCB SCR.data v2
+2026-07-31,AL,delinquency_revolving,30.763565,%,BCB SCR.data v2
+2026-07-31,AL,delinquency_vehicle,10.082057,%,BCB SCR.data v2
+2026-07-31,AL,problem_assets_pf,10.013515,%,BCB SCR.data v2
+2026-07-31,AL,problem_assets_pj,6.614319,%,BCB SCR.data v2
+2026-07-31,AM,credit_balance_pf,46419.050674,R$ mi,BCB SCR.data v2
+2026-07-31,AM,credit_balance_pj,33825.632565,R$ mi,BCB SCR.data v2
+2026-07-31,AM,delinquency_card,12.536423,%,BCB SCR.data v2
+2026-07-31,AM,delinquency_personal,6.746259,%,BCB SCR.data v2
+2026-07-31,AM,delinquency_pf,7.246733,%,BCB SCR.data v2
+2026-07-31,AM,delinquency_pj,4.188641,%,BCB SCR.data v2
+2026-07-31,AM,delinquency_revolving,21.04088,%,BCB SCR.data v2
+2026-07-31,AM,delinquency_vehicle,8.141724,%,BCB SCR.data v2
+2026-07-31,AM,problem_assets_pf,10.860566,%,BCB SCR.data v2
+2026-07-31,AM,problem_assets_pj,5.983075,%,BCB SCR.data v2
+2026-07-31,AP,credit_balance_pf,13481.624698,R$ mi,BCB SCR.data v2
+2026-07-31,AP,credit_balance_pj,6291.618846,R$ mi,BCB SCR.data v2
+2026-07-31,AP,delinquency_card,15.233195,%,BCB SCR.data v2
+2026-07-31,AP,delinquency_personal,5.427017,%,BCB SCR.data v2
+2026-07-31,AP,delinquency_pf,6.90598,%,BCB SCR.data v2
+2026-07-31,AP,delinquency_pj,4.266794,%,BCB SCR.data v2
+2026-07-31,AP,delinquency_revolving,20.255696,%,BCB SCR.data v2
+2026-07-31,AP,delinquency_vehicle,6.466075,%,BCB SCR.data v2
+2026-07-31,AP,problem_assets_pf,10.64959,%,BCB SCR.data v2
+2026-07-31,AP,problem_assets_pj,7.268267,%,BCB SCR.data v2
+2026-07-31,BA,credit_balance_pf,195351.29508,R$ mi,BCB SCR.data v2
+2026-07-31,BA,credit_balance_pj,104204.428737,R$ mi,BCB SCR.data v2
+2026-07-31,BA,delinquency_card,12.227825,%,BCB SCR.data v2
+2026-07-31,BA,delinquency_personal,6.496113,%,BCB SCR.data v2
+2026-07-31,BA,delinquency_pf,7.210192,%,BCB SCR.data v2
+2026-07-31,BA,delinquency_pj,3.27544,%,BCB SCR.data v2
+2026-07-31,BA,delinquency_revolving,23.46388,%,BCB SCR.data v2
+2026-07-31,BA,delinquency_vehicle,7.366853,%,BCB SCR.data v2
+2026-07-31,BA,problem_assets_pf,10.643441,%,BCB SCR.data v2
+2026-07-31,BA,problem_assets_pj,6.47446,%,BCB SCR.data v2
+2026-07-31,CE,credit_balance_pf,117889.530953,R$ mi,BCB SCR.data v2
+2026-07-31,CE,credit_balance_pj,58634.578242,R$ mi,BCB SCR.data v2
+2026-07-31,CE,delinquency_card,10.586448,%,BCB SCR.data v2
+2026-07-31,CE,delinquency_personal,5.434127,%,BCB SCR.data v2
+2026-07-31,CE,delinquency_pf,5.905175,%,BCB SCR.data v2
+2026-07-31,CE,delinquency_pj,3.554984,%,BCB SCR.data v2
+2026-07-31,CE,delinquency_revolving,26.480313,%,BCB SCR.data v2
+2026-07-31,CE,delinquency_vehicle,6.586361,%,BCB SCR.data v2
+2026-07-31,CE,problem_assets_pf,9.039586,%,BCB SCR.data v2
+2026-07-31,CE,problem_assets_pj,7.672642,%,BCB SCR.data v2
+2026-07-31,DF,credit_balance_pf,108219.593855,R$ mi,BCB SCR.data v2
+2026-07-31,DF,credit_balance_pj,71908.16026,R$ mi,BCB SCR.data v2
+2026-07-31,DF,delinquency_card,8.282428,%,BCB SCR.data v2
+2026-07-31,DF,delinquency_personal,4.340085,%,BCB SCR.data v2
+2026-07-31,DF,delinquency_pf,4.32322,%,BCB SCR.data v2
+2026-07-31,DF,delinquency_pj,1.936243,%,BCB SCR.data v2
+2026-07-31,DF,delinquency_revolving,20.543343,%,BCB SCR.data v2
+2026-07-31,DF,delinquency_vehicle,5.284374,%,BCB SCR.data v2
+2026-07-31,DF,problem_assets_pf,7.45284,%,BCB SCR.data v2
+2026-07-31,DF,problem_assets_pj,3.73047,%,BCB SCR.data v2
+2026-07-31,ES,credit_balance_pf,79192.013249,R$ mi,BCB SCR.data v2
+2026-07-31,ES,credit_balance_pj,53368.229721,R$ mi,BCB SCR.data v2
+2026-07-31,ES,delinquency_card,8.206214,%,BCB SCR.data v2
+2026-07-31,ES,delinquency_personal,5.554207,%,BCB SCR.data v2
+2026-07-31,ES,delinquency_pf,4.610718,%,BCB SCR.data v2
+2026-07-31,ES,delinquency_pj,3.315648,%,BCB SCR.data v2
+2026-07-31,ES,delinquency_revolving,19.977987,%,BCB SCR.data v2
+2026-07-31,ES,delinquency_vehicle,5.063004,%,BCB SCR.data v2
+2026-07-31,ES,problem_assets_pf,7.573479,%,BCB SCR.data v2
+2026-07-31,ES,problem_assets_pj,8.953355,%,BCB SCR.data v2
+2026-07-31,GO,credit_balance_pf,258249.624227,R$ mi,BCB SCR.data v2
+2026-07-31,GO,credit_balance_pj,90176.439871,R$ mi,BCB SCR.data v2
+2026-07-31,GO,delinquency_card,11.120087,%,BCB SCR.data v2
+2026-07-31,GO,delinquency_personal,7.475717,%,BCB SCR.data v2
+2026-07-31,GO,delinquency_pf,7.917049,%,BCB SCR.data v2
+2026-07-31,GO,delinquency_pj,4.708644,%,BCB SCR.data v2
+2026-07-31,GO,delinquency_revolving,17.089914,%,BCB SCR.data v2
+2026-07-31,GO,delinquency_vehicle,6.827503,%,BCB SCR.data v2
+2026-07-31,GO,problem_assets_pf,12.715169,%,BCB SCR.data v2
+2026-07-31,GO,problem_assets_pj,9.142448,%,BCB SCR.data v2
+2026-07-31,MA,credit_balance_pf,90143.208422,R$ mi,BCB SCR.data v2
+2026-07-31,MA,credit_balance_pj,24721.170563,R$ mi,BCB SCR.data v2
+2026-07-31,MA,delinquency_card,10.884431,%,BCB SCR.data v2
+2026-07-31,MA,delinquency_personal,5.703292,%,BCB SCR.data v2
+2026-07-31,MA,delinquency_pf,9.736533,%,BCB SCR.data v2
+2026-07-31,MA,delinquency_pj,7.159798,%,BCB SCR.data v2
+2026-07-31,MA,delinquency_revolving,16.783162,%,BCB SCR.data v2
+2026-07-31,MA,delinquency_vehicle,7.072337,%,BCB SCR.data v2
+2026-07-31,MA,problem_assets_pf,14.097998,%,BCB SCR.data v2
+2026-07-31,MA,problem_assets_pj,10.532632,%,BCB SCR.data v2
+2026-07-31,MG,credit_balance_pf,448525.127137,R$ mi,BCB SCR.data v2
+2026-07-31,MG,credit_balance_pj,226382.274529,R$ mi,BCB SCR.data v2
+2026-07-31,MG,delinquency_card,8.681448,%,BCB SCR.data v2
+2026-07-31,MG,delinquency_personal,6.012378,%,BCB SCR.data v2
+2026-07-31,MG,delinquency_pf,5.42241,%,BCB SCR.data v2
+2026-07-31,MG,delinquency_pj,3.356156,%,BCB SCR.data v2
+2026-07-31,MG,delinquency_revolving,17.120595,%,BCB SCR.data v2
+2026-07-31,MG,delinquency_vehicle,6.014342,%,BCB SCR.data v2
+2026-07-31,MG,problem_assets_pf,9.083774,%,BCB SCR.data v2
+2026-07-31,MG,problem_assets_pj,6.124096,%,BCB SCR.data v2
+2026-07-31,MS,credit_balance_pf,103804.335703,R$ mi,BCB SCR.data v2
+2026-07-31,MS,credit_balance_pj,39182.867606,R$ mi,BCB SCR.data v2
+2026-07-31,MS,delinquency_card,10.981735,%,BCB SCR.data v2
+2026-07-31,MS,delinquency_personal,6.273876,%,BCB SCR.data v2
+2026-07-31,MS,delinquency_pf,8.442305,%,BCB SCR.data v2
+2026-07-31,MS,delinquency_pj,4.782138,%,BCB SCR.data v2
+2026-07-31,MS,delinquency_revolving,14.112867,%,BCB SCR.data v2
+2026-07-31,MS,delinquency_vehicle,6.740589,%,BCB SCR.data v2
+2026-07-31,MS,problem_assets_pf,13.084808,%,BCB SCR.data v2
+2026-07-31,MS,problem_assets_pj,9.974518,%,BCB SCR.data v2
+2026-07-31,MT,credit_balance_pf,180086.528181,R$ mi,BCB SCR.data v2
+2026-07-31,MT,credit_balance_pj,83958.397817,R$ mi,BCB SCR.data v2
+2026-07-31,MT,delinquency_card,10.125852,%,BCB SCR.data v2
+2026-07-31,MT,delinquency_personal,6.866717,%,BCB SCR.data v2
+2026-07-31,MT,delinquency_pf,6.870346,%,BCB SCR.data v2
+2026-07-31,MT,delinquency_pj,4.218009,%,BCB SCR.data v2
+2026-07-31,MT,delinquency_revolving,12.904624,%,BCB SCR.data v2
+2026-07-31,MT,delinquency_vehicle,5.85329,%,BCB SCR.data v2
+2026-07-31,MT,problem_assets_pf,11.635368,%,BCB SCR.data v2
+2026-07-31,MT,problem_assets_pj,7.491529,%,BCB SCR.data v2
+2026-07-31,PA,credit_balance_pf,113897.811099,R$ mi,BCB SCR.data v2
+2026-07-31,PA,credit_balance_pj,54828.021067,R$ mi,BCB SCR.data v2
+2026-07-31,PA,delinquency_card,11.431954,%,BCB SCR.data v2
+2026-07-31,PA,delinquency_personal,5.752524,%,BCB SCR.data v2
+2026-07-31,PA,delinquency_pf,7.441508,%,BCB SCR.data v2
+2026-07-31,PA,delinquency_pj,4.293766,%,BCB SCR.data v2
+2026-07-31,PA,delinquency_revolving,20.349399,%,BCB SCR.data v2
+2026-07-31,PA,delinquency_vehicle,8.393904,%,BCB SCR.data v2
+2026-07-31,PA,problem_assets_pf,11.013037,%,BCB SCR.data v2
+2026-07-31,PA,problem_assets_pj,7.213214,%,BCB SCR.data v2
+2026-07-31,PB,credit_balance_pf,63906.651263,R$ mi,BCB SCR.data v2
+2026-07-31,PB,credit_balance_pj,14724.72763,R$ mi,BCB SCR.data v2
+2026-07-31,PB,delinquency_card,10.348417,%,BCB SCR.data v2
+2026-07-31,PB,delinquency_personal,5.028047,%,BCB SCR.data v2
+2026-07-31,PB,delinquency_pf,5.080454,%,BCB SCR.data v2
+2026-07-31,PB,delinquency_pj,8.249594,%,BCB SCR.data v2
+2026-07-31,PB,delinquency_revolving,25.8894,%,BCB SCR.data v2
+2026-07-31,PB,delinquency_vehicle,6.184148,%,BCB SCR.data v2
+2026-07-31,PB,problem_assets_pf,9.060455,%,BCB SCR.data v2
+2026-07-31,PB,problem_assets_pj,10.481117,%,BCB SCR.data v2
+2026-07-31,PE,credit_balance_pf,123728.700205,R$ mi,BCB SCR.data v2
+2026-07-31,PE,credit_balance_pj,50956.469301,R$ mi,BCB SCR.data v2
+2026-07-31,PE,delinquency_card,11.775035,%,BCB SCR.data v2
+2026-07-31,PE,delinquency_personal,5.888826,%,BCB SCR.data v2
+2026-07-31,PE,delinquency_pf,6.367653,%,BCB SCR.data v2
+2026-07-31,PE,delinquency_pj,3.487156,%,BCB SCR.data v2
+2026-07-31,PE,delinquency_revolving,25.089668,%,BCB SCR.data v2
+2026-07-31,PE,delinquency_vehicle,7.371083,%,BCB SCR.data v2
+2026-07-31,PE,problem_assets_pf,9.715685,%,BCB SCR.data v2
+2026-07-31,PE,problem_assets_pj,6.534267,%,BCB SCR.data v2
+2026-07-31,PI,credit_balance_pf,41259.562797,R$ mi,BCB SCR.data v2
+2026-07-31,PI,credit_balance_pj,28522.488676,R$ mi,BCB SCR.data v2
+2026-07-31,PI,delinquency_card,11.193194,%,BCB SCR.data v2
+2026-07-31,PI,delinquency_personal,5.381066,%,BCB SCR.data v2
+2026-07-31,PI,delinquency_pf,6.570604,%,BCB SCR.data v2
+2026-07-31,PI,delinquency_pj,2.657951,%,BCB SCR.data v2
+2026-07-31,PI,delinquency_revolving,21.425626,%,BCB SCR.data v2
+2026-07-31,PI,delinquency_vehicle,7.287862,%,BCB SCR.data v2
+2026-07-31,PI,problem_assets_pf,10.543477,%,BCB SCR.data v2
+2026-07-31,PI,problem_assets_pj,3.58439,%,BCB SCR.data v2
+2026-07-31,PR,credit_balance_pf,355520.353016,R$ mi,BCB SCR.data v2
+2026-07-31,PR,credit_balance_pj,211977.31053,R$ mi,BCB SCR.data v2
+2026-07-31,PR,delinquency_card,9.053968,%,BCB SCR.data v2
+2026-07-31,PR,delinquency_personal,5.74205,%,BCB SCR.data v2
+2026-07-31,PR,delinquency_pf,5.105183,%,BCB SCR.data v2
+2026-07-31,PR,delinquency_pj,3.613916,%,BCB SCR.data v2
+2026-07-31,PR,delinquency_revolving,17.92014,%,BCB SCR.data v2
+2026-07-31,PR,delinquency_vehicle,6.111766,%,BCB SCR.data v2
+2026-07-31,PR,problem_assets_pf,8.456413,%,BCB SCR.data v2
+2026-07-31,PR,problem_assets_pj,6.608927,%,BCB SCR.data v2
+2026-07-31,RJ,credit_balance_pf,294756.960238,R$ mi,BCB SCR.data v2
+2026-07-31,RJ,credit_balance_pj,278796.521886,R$ mi,BCB SCR.data v2
+2026-07-31,RJ,delinquency_card,10.727788,%,BCB SCR.data v2
+2026-07-31,RJ,delinquency_personal,6.534483,%,BCB SCR.data v2
+2026-07-31,RJ,delinquency_pf,6.767258,%,BCB SCR.data v2
+2026-07-31,RJ,delinquency_pj,2.029186,%,BCB SCR.data v2
+2026-07-31,RJ,delinquency_revolving,20.535742,%,BCB SCR.data v2
+2026-07-31,RJ,delinquency_vehicle,10.683031,%,BCB SCR.data v2
+2026-07-31,RJ,problem_assets_pf,9.998692,%,BCB SCR.data v2
+2026-07-31,RJ,problem_assets_pj,7.26509,%,BCB SCR.data v2
+2026-07-31,RN,credit_balance_pf,54018.086643,R$ mi,BCB SCR.data v2
+2026-07-31,RN,credit_balance_pj,18848.786652,R$ mi,BCB SCR.data v2
+2026-07-31,RN,delinquency_card,11.724707,%,BCB SCR.data v2
+2026-07-31,RN,delinquency_personal,5.33579,%,BCB SCR.data v2
+2026-07-31,RN,delinquency_pf,5.77667,%,BCB SCR.data v2
+2026-07-31,RN,delinquency_pj,4.20415,%,BCB SCR.data v2
+2026-07-31,RN,delinquency_revolving,28.75475,%,BCB SCR.data v2
+2026-07-31,RN,delinquency_vehicle,6.101974,%,BCB SCR.data v2
+2026-07-31,RN,problem_assets_pf,9.846224,%,BCB SCR.data v2
+2026-07-31,RN,problem_assets_pj,5.929366,%,BCB SCR.data v2
+2026-07-31,RO,credit_balance_pf,52509.86238,R$ mi,BCB SCR.data v2
+2026-07-31,RO,credit_balance_pj,12072.277006,R$ mi,BCB SCR.data v2
+2026-07-31,RO,delinquency_card,9.514182,%,BCB SCR.data v2
+2026-07-31,RO,delinquency_personal,6.562925,%,BCB SCR.data v2
+2026-07-31,RO,delinquency_pf,7.064078,%,BCB SCR.data v2
+2026-07-31,RO,delinquency_pj,6.278353,%,BCB SCR.data v2
+2026-07-31,RO,delinquency_revolving,11.560826,%,BCB SCR.data v2
+2026-07-31,RO,delinquency_vehicle,6.111126,%,BCB SCR.data v2
+2026-07-31,RO,problem_assets_pf,10.927533,%,BCB SCR.data v2
+2026-07-31,RO,problem_assets_pj,9.928429,%,BCB SCR.data v2
+2026-07-31,RR,credit_balance_pf,13198.252331,R$ mi,BCB SCR.data v2
+2026-07-31,RR,credit_balance_pj,3692.354076,R$ mi,BCB SCR.data v2
+2026-07-31,RR,delinquency_card,11.881507,%,BCB SCR.data v2
+2026-07-31,RR,delinquency_personal,7.329846,%,BCB SCR.data v2
+2026-07-31,RR,delinquency_pf,7.040353,%,BCB SCR.data v2
+2026-07-31,RR,delinquency_pj,4.507371,%,BCB SCR.data v2
+2026-07-31,RR,delinquency_revolving,14.045189,%,BCB SCR.data v2
+2026-07-31,RR,delinquency_vehicle,7.431377,%,BCB SCR.data v2
+2026-07-31,RR,problem_assets_pf,10.25483,%,BCB SCR.data v2
+2026-07-31,RR,problem_assets_pj,6.6778,%,BCB SCR.data v2
+2026-07-31,RS,credit_balance_pf,346047.866686,R$ mi,BCB SCR.data v2
+2026-07-31,RS,credit_balance_pj,189653.343423,R$ mi,BCB SCR.data v2
+2026-07-31,RS,delinquency_card,9.306456,%,BCB SCR.data v2
+2026-07-31,RS,delinquency_personal,6.347995,%,BCB SCR.data v2
+2026-07-31,RS,delinquency_pf,5.553152,%,BCB SCR.data v2
+2026-07-31,RS,delinquency_pj,3.727511,%,BCB SCR.data v2
+2026-07-31,RS,delinquency_revolving,15.425985,%,BCB SCR.data v2
+2026-07-31,RS,delinquency_vehicle,7.03256,%,BCB SCR.data v2
+2026-07-31,RS,problem_assets_pf,9.242954,%,BCB SCR.data v2
+2026-07-31,RS,problem_assets_pj,6.382236,%,BCB SCR.data v2
+2026-07-31,SC,credit_balance_pf,232314.455336,R$ mi,BCB SCR.data v2
+2026-07-31,SC,credit_balance_pj,184835.631248,R$ mi,BCB SCR.data v2
+2026-07-31,SC,delinquency_card,7.645859,%,BCB SCR.data v2
+2026-07-31,SC,delinquency_personal,5.93155,%,BCB SCR.data v2
+2026-07-31,SC,delinquency_pf,4.421176,%,BCB SCR.data v2
+2026-07-31,SC,delinquency_pj,2.895485,%,BCB SCR.data v2
+2026-07-31,SC,delinquency_revolving,11.642948,%,BCB SCR.data v2
+2026-07-31,SC,delinquency_vehicle,6.067433,%,BCB SCR.data v2
+2026-07-31,SC,problem_assets_pf,7.182944,%,BCB SCR.data v2
+2026-07-31,SC,problem_assets_pj,5.334728,%,BCB SCR.data v2
+2026-07-31,SE,credit_balance_pf,37839.294557,R$ mi,BCB SCR.data v2
+2026-07-31,SE,credit_balance_pj,10463.420107,R$ mi,BCB SCR.data v2
+2026-07-31,SE,delinquency_card,11.218563,%,BCB SCR.data v2
+2026-07-31,SE,delinquency_personal,6.110312,%,BCB SCR.data v2
+2026-07-31,SE,delinquency_pf,6.044256,%,BCB SCR.data v2
+2026-07-31,SE,delinquency_pj,4.413476,%,BCB SCR.data v2
+2026-07-31,SE,delinquency_revolving,25.883633,%,BCB SCR.data v2
+2026-07-31,SE,delinquency_vehicle,7.706449,%,BCB SCR.data v2
+2026-07-31,SE,problem_assets_pf,9.144597,%,BCB SCR.data v2
+2026-07-31,SE,problem_assets_pj,7.524674,%,BCB SCR.data v2
+2026-07-31,SP,credit_balance_pf,1254895.999097,R$ mi,BCB SCR.data v2
+2026-07-31,SP,credit_balance_pj,1031481.05436,R$ mi,BCB SCR.data v2
+2026-07-31,SP,delinquency_card,9.693669,%,BCB SCR.data v2
+2026-07-31,SP,delinquency_personal,6.401694,%,BCB SCR.data v2
+2026-07-31,SP,delinquency_pf,5.137361,%,BCB SCR.data v2
+2026-07-31,SP,delinquency_pj,2.319481,%,BCB SCR.data v2
+2026-07-31,SP,delinquency_revolving,17.021736,%,BCB SCR.data v2
+2026-07-31,SP,delinquency_vehicle,6.118089,%,BCB SCR.data v2
+2026-07-31,SP,problem_assets_pf,8.346614,%,BCB SCR.data v2
+2026-07-31,SP,problem_assets_pj,6.900983,%,BCB SCR.data v2
+2026-07-31,TO,credit_balance_pf,43540.828685,R$ mi,BCB SCR.data v2
+2026-07-31,TO,credit_balance_pj,16442.889129,R$ mi,BCB SCR.data v2
+2026-07-31,TO,delinquency_card,10.449117,%,BCB SCR.data v2
+2026-07-31,TO,delinquency_personal,7.589775,%,BCB SCR.data v2
+2026-07-31,TO,delinquency_pf,9.874431,%,BCB SCR.data v2
+2026-07-31,TO,delinquency_pj,4.523171,%,BCB SCR.data v2
+2026-07-31,TO,delinquency_revolving,13.3434,%,BCB SCR.data v2
+2026-07-31,TO,delinquency_vehicle,6.06267,%,BCB SCR.data v2
+2026-07-31,TO,problem_assets_pf,15.133059,%,BCB SCR.data v2
+2026-07-31,TO,problem_assets_pj,6.962162,%,BCB SCR.data v2
+2026-08-31,AC,credit_balance_pf,15312.242252,R$ mi,BCB SCR.data v2
+2026-08-31,AC,credit_balance_pj,4837.121629,R$ mi,BCB SCR.data v2
+2026-08-31,AC,delinquency_card,12.666504,%,BCB SCR.data v2
+2026-08-31,AC,delinquency_personal,5.406141,%,BCB SCR.data v2
+2026-08-31,AC,delinquency_pf,7.294117,%,BCB SCR.data v2
+2026-08-31,AC,delinquency_pj,5.026334,%,BCB SCR.data v2
+2026-08-31,AC,delinquency_revolving,19.558672,%,BCB SCR.data v2
+2026-08-31,AC,delinquency_vehicle,5.244928,%,BCB SCR.data v2
+2026-08-31,AC,problem_assets_pf,10.500783,%,BCB SCR.data v2
+2026-08-31,AC,problem_assets_pj,7.03686,%,BCB SCR.data v2
+2026-08-31,AL,credit_balance_pf,44680.958495,R$ mi,BCB SCR.data v2
+2026-08-31,AL,credit_balance_pj,16598.818122,R$ mi,BCB SCR.data v2
+2026-08-31,AL,delinquency_card,13.244011,%,BCB SCR.data v2
+2026-08-31,AL,delinquency_personal,5.798583,%,BCB SCR.data v2
+2026-08-31,AL,delinquency_pf,7.075307,%,BCB SCR.data v2
+2026-08-31,AL,delinquency_pj,3.720525,%,BCB SCR.data v2
+2026-08-31,AL,delinquency_revolving,33.154661,%,BCB SCR.data v2
+2026-08-31,AL,delinquency_vehicle,9.940803,%,BCB SCR.data v2
+2026-08-31,AL,problem_assets_pf,10.164568,%,BCB SCR.data v2
+2026-08-31,AL,problem_assets_pj,6.733805,%,BCB SCR.data v2
+2026-08-31,AM,credit_balance_pf,46971.344389,R$ mi,BCB SCR.data v2
+2026-08-31,AM,credit_balance_pj,34355.212249,R$ mi,BCB SCR.data v2
+2026-08-31,AM,delinquency_card,13.125283,%,BCB SCR.data v2
+2026-08-31,AM,delinquency_personal,6.843695,%,BCB SCR.data v2
+2026-08-31,AM,delinquency_pf,7.342471,%,BCB SCR.data v2
+2026-08-31,AM,delinquency_pj,4.311961,%,BCB SCR.data v2
+2026-08-31,AM,delinquency_revolving,22.393408,%,BCB SCR.data v2
+2026-08-31,AM,delinquency_vehicle,8.06451,%,BCB SCR.data v2
+2026-08-31,AM,problem_assets_pf,10.87673,%,BCB SCR.data v2
+2026-08-31,AM,problem_assets_pj,6.08558,%,BCB SCR.data v2
+2026-08-31,AP,credit_balance_pf,13638.190761,R$ mi,BCB SCR.data v2
+2026-08-31,AP,credit_balance_pj,6298.711517,R$ mi,BCB SCR.data v2
+2026-08-31,AP,delinquency_card,16.757358,%,BCB SCR.data v2
+2026-08-31,AP,delinquency_personal,5.466264,%,BCB SCR.data v2
+2026-08-31,AP,delinquency_pf,7.132401,%,BCB SCR.data v2
+2026-08-31,AP,delinquency_pj,4.682947,%,BCB SCR.data v2
+2026-08-31,AP,delinquency_revolving,25.034094,%,BCB SCR.data v2
+2026-08-31,AP,delinquency_vehicle,6.350875,%,BCB SCR.data v2
+2026-08-31,AP,problem_assets_pf,10.516037,%,BCB SCR.data v2
+2026-08-31,AP,problem_assets_pj,7.328268,%,BCB SCR.data v2
+2026-08-31,BA,credit_balance_pf,197330.327944,R$ mi,BCB SCR.data v2
+2026-08-31,BA,credit_balance_pj,106198.975762,R$ mi,BCB SCR.data v2
+2026-08-31,BA,delinquency_card,12.924583,%,BCB SCR.data v2
+2026-08-31,BA,delinquency_personal,6.657076,%,BCB SCR.data v2
+2026-08-31,BA,delinquency_pf,7.441211,%,BCB SCR.data v2
+2026-08-31,BA,delinquency_pj,3.304714,%,BCB SCR.data v2
+2026-08-31,BA,delinquency_revolving,25.636102,%,BCB SCR.data v2
+2026-08-31,BA,delinquency_vehicle,7.236001,%,BCB SCR.data v2
+2026-08-31,BA,problem_assets_pf,10.888175,%,BCB SCR.data v2
+2026-08-31,BA,problem_assets_pj,6.527969,%,BCB SCR.data v2
+2026-08-31,CE,credit_balance_pf,119437.977433,R$ mi,BCB SCR.data v2
+2026-08-31,CE,credit_balance_pj,59395.465633,R$ mi,BCB SCR.data v2
+2026-08-31,CE,delinquency_card,11.359572,%,BCB SCR.data v2
+2026-08-31,CE,delinquency_personal,5.63909,%,BCB SCR.data v2
+2026-08-31,CE,delinquency_pf,6.09833,%,BCB SCR.data v2
+2026-08-31,CE,delinquency_pj,3.571747,%,BCB SCR.data v2
+2026-08-31,CE,delinquency_revolving,29.076654,%,BCB SCR.data v2
+2026-08-31,CE,delinquency_vehicle,6.507586,%,BCB SCR.data v2
+2026-08-31,CE,problem_assets_pf,9.123914,%,BCB SCR.data v2
+2026-08-31,CE,problem_assets_pj,7.70856,%,BCB SCR.data v2
+2026-08-31,DF,credit_balance_pf,109426.49416,R$ mi,BCB SCR.data v2
+2026-08-31,DF,credit_balance_pj,71655.719235,R$ mi,BCB SCR.data v2
+2026-08-31,DF,delinquency_card,8.878146,%,BCB SCR.data v2
+2026-08-31,DF,delinquency_personal,4.444102,%,BCB SCR.data v2
+2026-08-31,DF,delinquency_pf,4.485455,%,BCB SCR.data v2
+2026-08-31,DF,delinquency_pj,1.985479,%,BCB SCR.data v2
+2026-08-31,DF,delinquency_revolving,22.751456,%,BCB SCR.data v2
+2026-08-31,DF,delinquency_vehicle,5.255834,%,BCB SCR.data v2
+2026-08-31,DF,problem_assets_pf,7.582132,%,BCB SCR.data v2
+2026-08-31,DF,problem_assets_pj,3.776752,%,BCB SCR.data v2
+2026-08-31,ES,credit_balance_pf,80019.110745,R$ mi,BCB SCR.data v2
+2026-08-31,ES,credit_balance_pj,54081.380077,R$ mi,BCB SCR.data v2
+2026-08-31,ES,delinquency_card,8.708822,%,BCB SCR.data v2
+2026-08-31,ES,delinquency_personal,5.707534,%,BCB SCR.data v2
+2026-08-31,ES,delinquency_pf,4.743613,%,BCB SCR.data v2
+2026-08-31,ES,delinquency_pj,3.616308,%,BCB SCR.data v2
+2026-08-31,ES,delinquency_revolving,20.956012,%,BCB SCR.data v2
+2026-08-31,ES,delinquency_vehicle,5.0021,%,BCB SCR.data v2
+2026-08-31,ES,problem_assets_pf,7.669604,%,BCB SCR.data v2
+2026-08-31,ES,problem_assets_pj,9.031114,%,BCB SCR.data v2
+2026-08-31,GO,credit_balance_pf,260062.106238,R$ mi,BCB SCR.data v2
+2026-08-31,GO,credit_balance_pj,89922.964946,R$ mi,BCB SCR.data v2
+2026-08-31,GO,delinquency_card,11.90879,%,BCB SCR.data v2
+2026-08-31,GO,delinquency_personal,7.671372,%,BCB SCR.data v2
+2026-08-31,GO,delinquency_pf,8.289318,%,BCB SCR.data v2
+2026-08-31,GO,delinquency_pj,4.816055,%,BCB SCR.data v2
+2026-08-31,GO,delinquency_revolving,18.82402,%,BCB SCR.data v2
+2026-08-31,GO,delinquency_vehicle,6.751361,%,BCB SCR.data v2
+2026-08-31,GO,problem_assets_pf,12.953478,%,BCB SCR.data v2
+2026-08-31,GO,problem_assets_pj,9.169153,%,BCB SCR.data v2
+2026-08-31,MA,credit_balance_pf,90907.901534,R$ mi,BCB SCR.data v2
+2026-08-31,MA,credit_balance_pj,24771.954728,R$ mi,BCB SCR.data v2
+2026-08-31,MA,delinquency_card,12.211306,%,BCB SCR.data v2
+2026-08-31,MA,delinquency_personal,5.893602,%,BCB SCR.data v2
+2026-08-31,MA,delinquency_pf,10.274613,%,BCB SCR.data v2
+2026-08-31,MA,delinquency_pj,7.259255,%,BCB SCR.data v2
+2026-08-31,MA,delinquency_revolving,20.702394,%,BCB SCR.data v2
+2026-08-31,MA,delinquency_vehicle,7.113702,%,BCB SCR.data v2
+2026-08-31,MA,problem_assets_pf,14.409907,%,BCB SCR.data v2
+2026-08-31,MA,problem_assets_pj,10.816603,%,BCB SCR.data v2
+2026-08-31,MG,credit_balance_pf,451765.100351,R$ mi,BCB SCR.data v2
+2026-08-31,MG,credit_balance_pj,228400.94637,R$ mi,BCB SCR.data v2
+2026-08-31,MG,delinquency_card,9.108468,%,BCB SCR.data v2
+2026-08-31,MG,delinquency_personal,6.221113,%,BCB SCR.data v2
+2026-08-31,MG,delinquency_pf,5.620223,%,BCB SCR.data v2
+2026-08-31,MG,delinquency_pj,3.506396,%,BCB SCR.data v2
+2026-08-31,MG,delinquency_revolving,18.745366,%,BCB SCR.data v2
+2026-08-31,MG,delinquency_vehicle,5.948276,%,BCB SCR.data v2
+2026-08-31,MG,problem_assets_pf,9.253169,%,BCB SCR.data v2
+2026-08-31,MG,problem_assets_pj,6.377971,%,BCB SCR.data v2
+2026-08-31,MS,credit_balance_pf,104571.549233,R$ mi,BCB SCR.data v2
+2026-08-31,MS,credit_balance_pj,39685.026772,R$ mi,BCB SCR.data v2
+2026-08-31,MS,delinquency_card,11.880802,%,BCB SCR.data v2
+2026-08-31,MS,delinquency_personal,6.474666,%,BCB SCR.data v2
+2026-08-31,MS,delinquency_pf,9.230436,%,BCB SCR.data v2
+2026-08-31,MS,delinquency_pj,4.914812,%,BCB SCR.data v2
+2026-08-31,MS,delinquency_revolving,15.851026,%,BCB SCR.data v2
+2026-08-31,MS,delinquency_vehicle,6.689513,%,BCB SCR.data v2
+2026-08-31,MS,problem_assets_pf,13.636935,%,BCB SCR.data v2
+2026-08-31,MS,problem_assets_pj,10.375543,%,BCB SCR.data v2
+2026-08-31,MT,credit_balance_pf,182509.862602,R$ mi,BCB SCR.data v2
+2026-08-31,MT,credit_balance_pj,84392.572176,R$ mi,BCB SCR.data v2
+2026-08-31,MT,delinquency_card,11.02405,%,BCB SCR.data v2
+2026-08-31,MT,delinquency_personal,7.184879,%,BCB SCR.data v2
+2026-08-31,MT,delinquency_pf,7.464278,%,BCB SCR.data v2
+2026-08-31,MT,delinquency_pj,4.341708,%,BCB SCR.data v2
+2026-08-31,MT,delinquency_revolving,14.725229,%,BCB SCR.data v2
+2026-08-31,MT,delinquency_vehicle,5.797014,%,BCB SCR.data v2
+2026-08-31,MT,problem_assets_pf,12.038417,%,BCB SCR.data v2
+2026-08-31,MT,problem_assets_pj,7.511404,%,BCB SCR.data v2
+2026-08-31,PA,credit_balance_pf,114930.293751,R$ mi,BCB SCR.data v2
+2026-08-31,PA,credit_balance_pj,55459.472701,R$ mi,BCB SCR.data v2
+2026-08-31,PA,delinquency_card,12.403839,%,BCB SCR.data v2
+2026-08-31,PA,delinquency_personal,5.95993,%,BCB SCR.data v2
+2026-08-31,PA,delinquency_pf,7.731492,%,BCB SCR.data v2
+2026-08-31,PA,delinquency_pj,4.394574,%,BCB SCR.data v2
+2026-08-31,PA,delinquency_revolving,22.577775,%,BCB SCR.data v2
+2026-08-31,PA,delinquency_vehicle,8.414989,%,BCB SCR.data v2
+2026-08-31,PA,problem_assets_pf,11.239705,%,BCB SCR.data v2
+2026-08-31,PA,problem_assets_pj,7.259935,%,BCB SCR.data v2
+2026-08-31,PB,credit_balance_pf,64617.301194,R$ mi,BCB SCR.data v2
+2026-08-31,PB,credit_balance_pj,14811.293307,R$ mi,BCB SCR.data v2
+2026-08-31,PB,delinquency_card,11.032914,%,BCB SCR.data v2
+2026-08-31,PB,delinquency_personal,5.257404,%,BCB SCR.data v2
+2026-08-31,PB,delinquency_pf,5.251177,%,BCB SCR.data v2
+2026-08-31,PB,delinquency_pj,8.194191,%,BCB SCR.data v2
+2026-08-31,PB,delinquency_revolving,27.953856,%,BCB SCR.data v2
+2026-08-31,PB,delinquency_vehicle,6.050234,%,BCB SCR.data v2
+2026-08-31,PB,problem_assets_pf,9.160177,%,BCB SCR.data v2
+2026-08-31,PB,problem_assets_pj,10.548192,%,BCB SCR.data v2
+2026-08-31,PE,credit_balance_pf,125358.938743,R$ mi,BCB SCR.data v2
+2026-08-31,PE,credit_balance_pj,51249.563749,R$ mi,BCB SCR.data v2
+2026-08-31,PE,delinquency_card,12.462383,%,BCB SCR.data v2
+2026-08-31,PE,delinquency_personal,6.115957,%,BCB SCR.data v2
+2026-08-31,PE,delinquency_pf,6.55863,%,BCB SCR.data v2
+2026-08-31,PE,delinquency_pj,3.589184,%,BCB SCR.data v2
+2026-08-31,PE,delinquency_revolving,27.1917,%,BCB SCR.data v2
+2026-08-31,PE,delinquency_vehicle,7.203054,%,BCB SCR.data v2
+2026-08-31,PE,problem_assets_pf,9.75,%,BCB SCR.data v2
+2026-08-31,PE,problem_assets_pj,6.57615,%,BCB SCR.data v2
+2026-08-31,PI,credit_balance_pf,41716.177802,R$ mi,BCB SCR.data v2
+2026-08-31,PI,credit_balance_pj,26993.961853,R$ mi,BCB SCR.data v2
+2026-08-31,PI,delinquency_card,12.478449,%,BCB SCR.data v2
+2026-08-31,PI,delinquency_personal,5.562263,%,BCB SCR.data v2
+2026-08-31,PI,delinquency_pf,6.967927,%,BCB SCR.data v2
+2026-08-31,PI,delinquency_pj,2.844646,%,BCB SCR.data v2
+2026-08-31,PI,delinquency_revolving,24.893354,%,BCB SCR.data v2
+2026-08-31,PI,delinquency_vehicle,7.231322,%,BCB SCR.data v2
+2026-08-31,PI,problem_assets_pf,10.607206,%,BCB SCR.data v2
+2026-08-31,PI,problem_assets_pj,3.833089,%,BCB SCR.data v2
+2026-08-31,PR,credit_balance_pf,359957.244372,R$ mi,BCB SCR.data v2
+2026-08-31,PR,credit_balance_pj,214594.86545,R$ mi,BCB SCR.data v2
+2026-08-31,PR,delinquency_card,9.629241,%,BCB SCR.data v2
+2026-08-31,PR,delinquency_personal,5.960818,%,BCB SCR.data v2
+2026-08-31,PR,delinquency_pf,5.420468,%,BCB SCR.data v2
+2026-08-31,PR,delinquency_pj,3.601509,%,BCB SCR.data v2
+2026-08-31,PR,delinquency_revolving,19.432617,%,BCB SCR.data v2
+2026-08-31,PR,delinquency_vehicle,6.061397,%,BCB SCR.data v2
+2026-08-31,PR,problem_assets_pf,8.612876,%,BCB SCR.data v2
+2026-08-31,PR,problem_assets_pj,6.637388,%,BCB SCR.data v2
+2026-08-31,RJ,credit_balance_pf,296992.888084,R$ mi,BCB SCR.data v2
+2026-08-31,RJ,credit_balance_pj,281734.057209,R$ mi,BCB SCR.data v2
+2026-08-31,RJ,delinquency_card,11.06079,%,BCB SCR.data v2
+2026-08-31,RJ,delinquency_personal,6.646498,%,BCB SCR.data v2
+2026-08-31,RJ,delinquency_pf,6.845277,%,BCB SCR.data v2
+2026-08-31,RJ,delinquency_pj,2.096617,%,BCB SCR.data v2
+2026-08-31,RJ,delinquency_revolving,22.225994,%,BCB SCR.data v2
+2026-08-31,RJ,delinquency_vehicle,10.575312,%,BCB SCR.data v2
+2026-08-31,RJ,problem_assets_pf,9.999579,%,BCB SCR.data v2
+2026-08-31,RJ,problem_assets_pj,7.087691,%,BCB SCR.data v2
+2026-08-31,RN,credit_balance_pf,54669.521766,R$ mi,BCB SCR.data v2
+2026-08-31,RN,credit_balance_pj,18871.794183,R$ mi,BCB SCR.data v2
+2026-08-31,RN,delinquency_card,12.859831,%,BCB SCR.data v2
+2026-08-31,RN,delinquency_personal,5.538848,%,BCB SCR.data v2
+2026-08-31,RN,delinquency_pf,6.043533,%,BCB SCR.data v2
+2026-08-31,RN,delinquency_pj,4.248068,%,BCB SCR.data v2
+2026-08-31,RN,delinquency_revolving,31.666452,%,BCB SCR.data v2
+2026-08-31,RN,delinquency_vehicle,6.052934,%,BCB SCR.data v2
+2026-08-31,RN,problem_assets_pf,9.883515,%,BCB SCR.data v2
+2026-08-31,RN,problem_assets_pj,5.928786,%,BCB SCR.data v2
+2026-08-31,RO,credit_balance_pf,52856.884088,R$ mi,BCB SCR.data v2
+2026-08-31,RO,credit_balance_pj,12084.853191,R$ mi,BCB SCR.data v2
+2026-08-31,RO,delinquency_card,10.513288,%,BCB SCR.data v2
+2026-08-31,RO,delinquency_personal,6.942314,%,BCB SCR.data v2
+2026-08-31,RO,delinquency_pf,7.310796,%,BCB SCR.data v2
+2026-08-31,RO,delinquency_pj,6.345045,%,BCB SCR.data v2
+2026-08-31,RO,delinquency_revolving,13.524231,%,BCB SCR.data v2
+2026-08-31,RO,delinquency_vehicle,5.999994,%,BCB SCR.data v2
+2026-08-31,RO,problem_assets_pf,10.999797,%,BCB SCR.data v2
+2026-08-31,RO,problem_assets_pj,10.379251,%,BCB SCR.data v2
+2026-08-31,RR,credit_balance_pf,13342.202255,R$ mi,BCB SCR.data v2
+2026-08-31,RR,credit_balance_pj,3686.484266,R$ mi,BCB SCR.data v2
+2026-08-31,RR,delinquency_card,14.336419,%,BCB SCR.data v2
+2026-08-31,RR,delinquency_personal,7.582467,%,BCB SCR.data v2
+2026-08-31,RR,delinquency_pf,7.451579,%,BCB SCR.data v2
+2026-08-31,RR,delinquency_pj,4.527041,%,BCB SCR.data v2
+2026-08-31,RR,delinquency_revolving,19.631952,%,BCB SCR.data v2
+2026-08-31,RR,delinquency_vehicle,7.48559,%,BCB SCR.data v2
+2026-08-31,RR,problem_assets_pf,10.284553,%,BCB SCR.data v2
+2026-08-31,RR,problem_assets_pj,6.770388,%,BCB SCR.data v2
+2026-08-31,RS,credit_balance_pf,350487.740465,R$ mi,BCB SCR.data v2
+2026-08-31,RS,credit_balance_pj,190177.177844,R$ mi,BCB SCR.data v2
+2026-08-31,RS,delinquency_card,9.853965,%,BCB SCR.data v2
+2026-08-31,RS,delinquency_personal,6.53099,%,BCB SCR.data v2
+2026-08-31,RS,delinquency_pf,5.8303,%,BCB SCR.data v2
+2026-08-31,RS,delinquency_pj,3.827463,%,BCB SCR.data v2
+2026-08-31,RS,delinquency_revolving,16.951913,%,BCB SCR.data v2
+2026-08-31,RS,delinquency_vehicle,7.026153,%,BCB SCR.data v2
+2026-08-31,RS,problem_assets_pf,9.410784,%,BCB SCR.data v2
+2026-08-31,RS,problem_assets_pj,6.527045,%,BCB SCR.data v2
+2026-08-31,SC,credit_balance_pf,235418.485216,R$ mi,BCB SCR.data v2
+2026-08-31,SC,credit_balance_pj,185612.564409,R$ mi,BCB SCR.data v2
+2026-08-31,SC,delinquency_card,8.300815,%,BCB SCR.data v2
+2026-08-31,SC,delinquency_personal,6.123927,%,BCB SCR.data v2
+2026-08-31,SC,delinquency_pf,4.566614,%,BCB SCR.data v2
+2026-08-31,SC,delinquency_pj,2.9147,%,BCB SCR.data v2
+2026-08-31,SC,delinquency_revolving,12.908325,%,BCB SCR.data v2
+2026-08-31,SC,delinquency_vehicle,6.04186,%,BCB SCR.data v2
+2026-08-31,SC,problem_assets_pf,7.269568,%,BCB SCR.data v2
+2026-08-31,SC,problem_assets_pj,5.537081,%,BCB SCR.data v2
+2026-08-31,SE,credit_balance_pf,38701.239917,R$ mi,BCB SCR.data v2
+2026-08-31,SE,credit_balance_pj,10755.857564,R$ mi,BCB SCR.data v2
+2026-08-31,SE,delinquency_card,12.201381,%,BCB SCR.data v2
+2026-08-31,SE,delinquency_personal,6.253126,%,BCB SCR.data v2
+2026-08-31,SE,delinquency_pf,6.354701,%,BCB SCR.data v2
+2026-08-31,SE,delinquency_pj,4.278448,%,BCB SCR.data v2
+2026-08-31,SE,delinquency_revolving,28.455668,%,BCB SCR.data v2
+2026-08-31,SE,delinquency_vehicle,7.592492,%,BCB SCR.data v2
+2026-08-31,SE,problem_assets_pf,9.36261,%,BCB SCR.data v2
+2026-08-31,SE,problem_assets_pj,8.372207,%,BCB SCR.data v2
+2026-08-31,SP,credit_balance_pf,1267090.716542,R$ mi,BCB SCR.data v2
+2026-08-31,SP,credit_balance_pj,1039149.749696,R$ mi,BCB SCR.data v2
+2026-08-31,SP,delinquency_card,10.087569,%,BCB SCR.data v2
+2026-08-31,SP,delinquency_personal,6.596413,%,BCB SCR.data v2
+2026-08-31,SP,delinquency_pf,5.26261,%,BCB SCR.data v2
+2026-08-31,SP,delinquency_pj,2.390209,%,BCB SCR.data v2
+2026-08-31,SP,delinquency_revolving,18.391476,%,BCB SCR.data v2
+2026-08-31,SP,delinquency_vehicle,6.053557,%,BCB SCR.data v2
+2026-08-31,SP,problem_assets_pf,8.414448,%,BCB SCR.data v2
+2026-08-31,SP,problem_assets_pj,6.918943,%,BCB SCR.data v2
+2026-08-31,TO,credit_balance_pf,43851.28975,R$ mi,BCB SCR.data v2
+2026-08-31,TO,credit_balance_pj,16521.148471,R$ mi,BCB SCR.data v2
+2026-08-31,TO,delinquency_card,11.874524,%,BCB SCR.data v2
+2026-08-31,TO,delinquency_personal,7.856818,%,BCB SCR.data v2
+2026-08-31,TO,delinquency_pf,11.093157,%,BCB SCR.data v2
+2026-08-31,TO,delinquency_pj,4.444517,%,BCB SCR.data v2
+2026-08-31,TO,delinquency_revolving,15.505338,%,BCB SCR.data v2
+2026-08-31,TO,delinquency_vehicle,6.182581,%,BCB SCR.data v2
+2026-08-31,TO,problem_assets_pf,16.035624,%,BCB SCR.data v2
+2026-08-31,TO,problem_assets_pj,6.897136,%,BCB SCR.data v2
+2026-09-30,AC,credit_balance_pf,15330.924848,R$ mi,BCB SCR.data v2
+2026-09-30,AC,credit_balance_pj,4775.622704,R$ mi,BCB SCR.data v2
+2026-09-30,AC,delinquency_card,12.90315,%,BCB SCR.data v2
+2026-09-30,AC,delinquency_personal,5.505439,%,BCB SCR.data v2
+2026-09-30,AC,delinquency_pf,7.375528,%,BCB SCR.data v2
+2026-09-30,AC,delinquency_pj,5.144816,%,BCB SCR.data v2
+2026-09-30,AC,delinquency_revolving,20.666685,%,BCB SCR.data v2
+2026-09-30,AC,delinquency_vehicle,5.259883,%,BCB SCR.data v2
+2026-09-30,AC,problem_assets_pf,10.47903,%,BCB SCR.data v2
+2026-09-30,AC,problem_assets_pj,7.019393,%,BCB SCR.data v2
+2026-09-30,AL,credit_balance_pf,44707.088075,R$ mi,BCB SCR.data v2
+2026-09-30,AL,credit_balance_pj,16734.458475,R$ mi,BCB SCR.data v2
+2026-09-30,AL,delinquency_card,13.129586,%,BCB SCR.data v2
+2026-09-30,AL,delinquency_personal,5.901079,%,BCB SCR.data v2
+2026-09-30,AL,delinquency_pf,7.145104,%,BCB SCR.data v2
+2026-09-30,AL,delinquency_pj,3.734696,%,BCB SCR.data v2
+2026-09-30,AL,delinquency_revolving,33.792856,%,BCB SCR.data v2
+2026-09-30,AL,delinquency_vehicle,9.907585,%,BCB SCR.data v2
+2026-09-30,AL,problem_assets_pf,10.048905,%,BCB SCR.data v2
+2026-09-30,AL,problem_assets_pj,6.863527,%,BCB SCR.data v2
+2026-09-30,AM,credit_balance_pf,47336.111966,R$ mi,BCB SCR.data v2
+2026-09-30,AM,credit_balance_pj,34901.357166,R$ mi,BCB SCR.data v2
+2026-09-30,AM,delinquency_card,13.388987,%,BCB SCR.data v2
+2026-09-30,AM,delinquency_personal,6.870433,%,BCB SCR.data v2
+2026-09-30,AM,delinquency_pf,7.409978,%,BCB SCR.data v2
+2026-09-30,AM,delinquency_pj,4.106916,%,BCB SCR.data v2
+2026-09-30,AM,delinquency_revolving,21.802088,%,BCB SCR.data v2
+2026-09-30,AM,delinquency_vehicle,8.093564,%,BCB SCR.data v2
+2026-09-30,AM,problem_assets_pf,10.893319,%,BCB SCR.data v2
+2026-09-30,AM,problem_assets_pj,5.992864,%,BCB SCR.data v2
+2026-09-30,AP,credit_balance_pf,13743.572123,R$ mi,BCB SCR.data v2
+2026-09-30,AP,credit_balance_pj,6283.415828,R$ mi,BCB SCR.data v2
+2026-09-30,AP,delinquency_card,16.942143,%,BCB SCR.data v2
+2026-09-30,AP,delinquency_personal,5.558737,%,BCB SCR.data v2
+2026-09-30,AP,delinquency_pf,7.163696,%,BCB SCR.data v2
+2026-09-30,AP,delinquency_pj,4.718844,%,BCB SCR.data v2
+2026-09-30,AP,delinquency_revolving,25.320638,%,BCB SCR.data v2
+2026-09-30,AP,delinquency_vehicle,6.179178,%,BCB SCR.data v2
+2026-09-30,AP,problem_assets_pf,10.463809,%,BCB SCR.data v2
+2026-09-30,AP,problem_assets_pj,7.444868,%,BCB SCR.data v2
+2026-09-30,BA,credit_balance_pf,197800.073464,R$ mi,BCB SCR.data v2
+2026-09-30,BA,credit_balance_pj,106363.000082,R$ mi,BCB SCR.data v2
+2026-09-30,BA,delinquency_card,13.135662,%,BCB SCR.data v2
+2026-09-30,BA,delinquency_personal,6.737275,%,BCB SCR.data v2
+2026-09-30,BA,delinquency_pf,7.548613,%,BCB SCR.data v2
+2026-09-30,BA,delinquency_pj,3.500343,%,BCB SCR.data v2
+2026-09-30,BA,delinquency_revolving,25.739079,%,BCB SCR.data v2
+2026-09-30,BA,delinquency_vehicle,7.301306,%,BCB SCR.data v2
+2026-09-30,BA,problem_assets_pf,10.858567,%,BCB SCR.data v2
+2026-09-30,BA,problem_assets_pj,6.441855,%,BCB SCR.data v2
+2026-09-30,CE,credit_balance_pf,120153.300582,R$ mi,BCB SCR.data v2
+2026-09-30,CE,credit_balance_pj,59911.223123,R$ mi,BCB SCR.data v2
+2026-09-30,CE,delinquency_card,11.539616,%,BCB SCR.data v2
+2026-09-30,CE,delinquency_personal,5.685769,%,BCB SCR.data v2
+2026-09-30,CE,delinquency_pf,6.197227,%,BCB SCR.data v2
+2026-09-30,CE,delinquency_pj,3.658592,%,BCB SCR.data v2
+2026-09-30,CE,delinquency_revolving,29.094071,%,BCB SCR.data v2
+2026-09-30,CE,delinquency_vehicle,6.564908,%,BCB SCR.data v2
+2026-09-30,CE,problem_assets_pf,9.125374,%,BCB SCR.data v2
+2026-09-30,CE,problem_assets_pj,7.59679,%,BCB SCR.data v2
+2026-09-30,DF,credit_balance_pf,109729.985196,R$ mi,BCB SCR.data v2
+2026-09-30,DF,credit_balance_pj,72320.065329,R$ mi,BCB SCR.data v2
+2026-09-30,DF,delinquency_card,9.125139,%,BCB SCR.data v2
+2026-09-30,DF,delinquency_personal,4.505549,%,BCB SCR.data v2
+2026-09-30,DF,delinquency_pf,4.622862,%,BCB SCR.data v2
+2026-09-30,DF,delinquency_pj,1.89605,%,BCB SCR.data v2
+2026-09-30,DF,delinquency_revolving,23.162433,%,BCB SCR.data v2
+2026-09-30,DF,delinquency_vehicle,5.281394,%,BCB SCR.data v2
+2026-09-30,DF,problem_assets_pf,7.591399,%,BCB SCR.data v2
+2026-09-30,DF,problem_assets_pj,3.899102,%,BCB SCR.data v2
+2026-09-30,ES,credit_balance_pf,80562.632956,R$ mi,BCB SCR.data v2
+2026-09-30,ES,credit_balance_pj,54271.819666,R$ mi,BCB SCR.data v2
+2026-09-30,ES,delinquency_card,8.969626,%,BCB SCR.data v2
+2026-09-30,ES,delinquency_personal,5.733765,%,BCB SCR.data v2
+2026-09-30,ES,delinquency_pf,4.746882,%,BCB SCR.data v2
+2026-09-30,ES,delinquency_pj,3.551734,%,BCB SCR.data v2
+2026-09-30,ES,delinquency_revolving,20.536149,%,BCB SCR.data v2
+2026-09-30,ES,delinquency_vehicle,4.989942,%,BCB SCR.data v2
+2026-09-30,ES,problem_assets_pf,7.629027,%,BCB SCR.data v2
+2026-09-30,ES,problem_assets_pj,8.96929,%,BCB SCR.data v2
+2026-09-30,GO,credit_balance_pf,259188.961335,R$ mi,BCB SCR.data v2
+2026-09-30,GO,credit_balance_pj,90662.904531,R$ mi,BCB SCR.data v2
+2026-09-30,GO,delinquency_card,12.222552,%,BCB SCR.data v2
+2026-09-30,GO,delinquency_personal,7.661986,%,BCB SCR.data v2
+2026-09-30,GO,delinquency_pf,8.04521,%,BCB SCR.data v2
+2026-09-30,GO,delinquency_pj,5.140656,%,BCB SCR.data v2
+2026-09-30,GO,delinquency_revolving,19.245009,%,BCB SCR.data v2
+2026-09-30,GO,delinquency_vehicle,6.759576,%,BCB SCR.data v2
+2026-09-30,GO,problem_assets_pf,12.560976,%,BCB SCR.data v2
+2026-09-30,GO,problem_assets_pj,9.091647,%,BCB SCR.data v2
+2026-09-30,MA,credit_balance_pf,89959.833013,R$ mi,BCB SCR.data v2
+2026-09-30,MA,credit_balance_pj,26143.06449,R$ mi,BCB SCR.data v2
+2026-09-30,MA,delinquency_card,12.622677,%,BCB SCR.data v2
+2026-09-30,MA,delinquency_personal,5.903131,%,BCB SCR.data v2
+2026-09-30,MA,delinquency_pf,9.754906,%,BCB SCR.data v2
+2026-09-30,MA,delinquency_pj,6.645619,%,BCB SCR.data v2
+2026-09-30,MA,delinquency_revolving,21.376424,%,BCB SCR.data v2
+2026-09-30,MA,delinquency_vehicle,7.264047,%,BCB SCR.data v2
+2026-09-30,MA,problem_assets_pf,13.694801,%,BCB SCR.data v2
+2026-09-30,MA,problem_assets_pj,10.032248,%,BCB SCR.data v2
+2026-09-30,MG,credit_balance_pf,451928.978071,R$ mi,BCB SCR.data v2
+2026-09-30,MG,credit_balance_pj,231358.013122,R$ mi,BCB SCR.data v2
+2026-09-30,MG,delinquency_card,9.339414,%,BCB SCR.data v2
+2026-09-30,MG,delinquency_personal,6.910731,%,BCB SCR.data v2
+2026-09-30,MG,delinquency_pf,5.727577,%,BCB SCR.data v2
+2026-09-30,MG,delinquency_pj,3.368368,%,BCB SCR.data v2
+2026-09-30,MG,delinquency_revolving,18.9679,%,BCB SCR.data v2
+2026-09-30,MG,delinquency_vehicle,6.202098,%,BCB SCR.data v2
+2026-09-30,MG,problem_assets_pf,9.162373,%,BCB SCR.data v2
+2026-09-30,MG,problem_assets_pj,6.1909,%,BCB SCR.data v2
+2026-09-30,MS,credit_balance_pf,103712.705161,R$ mi,BCB SCR.data v2
+2026-09-30,MS,credit_balance_pj,40041.393771,R$ mi,BCB SCR.data v2
+2026-09-30,MS,delinquency_card,12.251393,%,BCB SCR.data v2
+2026-09-30,MS,delinquency_personal,6.454171,%,BCB SCR.data v2
+2026-09-30,MS,delinquency_pf,8.595839,%,BCB SCR.data v2
+2026-09-30,MS,delinquency_pj,4.778471,%,BCB SCR.data v2
+2026-09-30,MS,delinquency_revolving,16.298654,%,BCB SCR.data v2
+2026-09-30,MS,delinquency_vehicle,6.743039,%,BCB SCR.data v2
+2026-09-30,MS,problem_assets_pf,13.071401,%,BCB SCR.data v2
+2026-09-30,MS,problem_assets_pj,10.366881,%,BCB SCR.data v2
+2026-09-30,MT,credit_balance_pf,181836.683885,R$ mi,BCB SCR.data v2
+2026-09-30,MT,credit_balance_pj,84210.186697,R$ mi,BCB SCR.data v2
+2026-09-30,MT,delinquency_card,11.377282,%,BCB SCR.data v2
+2026-09-30,MT,delinquency_personal,7.346465,%,BCB SCR.data v2
+2026-09-30,MT,delinquency_pf,7.115578,%,BCB SCR.data v2
+2026-09-30,MT,delinquency_pj,4.327201,%,BCB SCR.data v2
+2026-09-30,MT,delinquency_revolving,15.317123,%,BCB SCR.data v2
+2026-09-30,MT,delinquency_vehicle,5.824079,%,BCB SCR.data v2
+2026-09-30,MT,problem_assets_pf,11.695942,%,BCB SCR.data v2
+2026-09-30,MT,problem_assets_pj,7.400988,%,BCB SCR.data v2
+2026-09-30,PA,credit_balance_pf,115117.868194,R$ mi,BCB SCR.data v2
+2026-09-30,PA,credit_balance_pj,55169.790364,R$ mi,BCB SCR.data v2
+2026-09-30,PA,delinquency_card,12.785339,%,BCB SCR.data v2
+2026-09-30,PA,delinquency_personal,6.041309,%,BCB SCR.data v2
+2026-09-30,PA,delinquency_pf,7.745929,%,BCB SCR.data v2
+2026-09-30,PA,delinquency_pj,4.626001,%,BCB SCR.data v2
+2026-09-30,PA,delinquency_revolving,22.88483,%,BCB SCR.data v2
+2026-09-30,PA,delinquency_vehicle,8.517051,%,BCB SCR.data v2
+2026-09-30,PA,problem_assets_pf,11.185217,%,BCB SCR.data v2
+2026-09-30,PA,problem_assets_pj,7.571736,%,BCB SCR.data v2
+2026-09-30,PB,credit_balance_pf,64972.420457,R$ mi,BCB SCR.data v2
+2026-09-30,PB,credit_balance_pj,14845.701838,R$ mi,BCB SCR.data v2
+2026-09-30,PB,delinquency_card,11.165522,%,BCB SCR.data v2
+2026-09-30,PB,delinquency_personal,5.359221,%,BCB SCR.data v2
+2026-09-30,PB,delinquency_pf,5.321377,%,BCB SCR.data v2
+2026-09-30,PB,delinquency_pj,8.115445,%,BCB SCR.data v2
+2026-09-30,PB,delinquency_revolving,27.421432,%,BCB SCR.data v2
+2026-09-30,PB,delinquency_vehicle,5.973478,%,BCB SCR.data v2
+2026-09-30,PB,problem_assets_pf,9.124503,%,BCB SCR.data v2
+2026-09-30,PB,problem_assets_pj,10.525405,%,BCB SCR.data v2
+2026-09-30,PE,credit_balance_pf,126105.256024,R$ mi,BCB SCR.data v2
+2026-09-30,PE,credit_balance_pj,51903.469335,R$ mi,BCB SCR.data v2
+2026-09-30,PE,delinquency_card,12.610349,%,BCB SCR.data v2
+2026-09-30,PE,delinquency_personal,6.166697,%,BCB SCR.data v2
+2026-09-30,PE,delinquency_pf,6.578619,%,BCB SCR.data v2
+2026-09-30,PE,delinquency_pj,3.492088,%,BCB SCR.data v2
+2026-09-30,PE,delinquency_revolving,26.93569,%,BCB SCR.data v2
+2026-09-30,PE,delinquency_vehicle,7.156164,%,BCB SCR.data v2
+2026-09-30,PE,problem_assets_pf,9.703199,%,BCB SCR.data v2
+2026-09-30,PE,problem_assets_pj,6.431514,%,BCB SCR.data v2
+2026-09-30,PI,credit_balance_pf,41742.592813,R$ mi,BCB SCR.data v2
+2026-09-30,PI,credit_balance_pj,26779.657858,R$ mi,BCB SCR.data v2
+2026-09-30,PI,delinquency_card,12.812807,%,BCB SCR.data v2
+2026-09-30,PI,delinquency_personal,5.602278,%,BCB SCR.data v2
+2026-09-30,PI,delinquency_pf,7.090103,%,BCB SCR.data v2
+2026-09-30,PI,delinquency_pj,2.705332,%,BCB SCR.data v2
+2026-09-30,PI,delinquency_revolving,25.707907,%,BCB SCR.data v2
+2026-09-30,PI,delinquency_vehicle,7.336115,%,BCB SCR.data v2
+2026-09-30,PI,problem_assets_pf,10.514363,%,BCB SCR.data v2
+2026-09-30,PI,problem_assets_pj,3.745675,%,BCB SCR.data v2
+2026-09-30,PR,credit_balance_pf,360430.002333,R$ mi,BCB SCR.data v2
+2026-09-30,PR,credit_balance_pj,216241.232285,R$ mi,BCB SCR.data v2
+2026-09-30,PR,delinquency_card,9.906774,%,BCB SCR.data v2
+2026-09-30,PR,delinquency_personal,5.995863,%,BCB SCR.data v2
+2026-09-30,PR,delinquency_pf,5.281591,%,BCB SCR.data v2
+2026-09-30,PR,delinquency_pj,3.653041,%,BCB SCR.data v2
+2026-09-30,PR,delinquency_revolving,19.82937,%,BCB SCR.data v2
+2026-09-30,PR,delinquency_vehicle,6.205981,%,BCB SCR.data v2
+2026-09-30,PR,problem_assets_pf,8.445806,%,BCB SCR.data v2
+2026-09-30,PR,problem_assets_pj,6.620954,%,BCB SCR.data v2
+2026-09-30,RJ,credit_balance_pf,298055.523844,R$ mi,BCB SCR.data v2
+2026-09-30,RJ,credit_balance_pj,283385.499591,R$ mi,BCB SCR.data v2
+2026-09-30,RJ,delinquency_card,11.227292,%,BCB SCR.data v2
+2026-09-30,RJ,delinquency_personal,6.636604,%,BCB SCR.data v2
+2026-09-30,RJ,delinquency_pf,6.928141,%,BCB SCR.data v2
+2026-09-30,RJ,delinquency_pj,2.102874,%,BCB SCR.data v2
+2026-09-30,RJ,delinquency_revolving,22.223114,%,BCB SCR.data v2
+2026-09-30,RJ,delinquency_vehicle,10.577986,%,BCB SCR.data v2
+2026-09-30,RJ,problem_assets_pf,9.984399,%,BCB SCR.data v2
+2026-09-30,RJ,problem_assets_pj,6.505337,%,BCB SCR.data v2
+2026-09-30,RN,credit_balance_pf,54901.87596,R$ mi,BCB SCR.data v2
+2026-09-30,RN,credit_balance_pj,18897.732387,R$ mi,BCB SCR.data v2
+2026-09-30,RN,delinquency_card,13.065998,%,BCB SCR.data v2
+2026-09-30,RN,delinquency_personal,5.586662,%,BCB SCR.data v2
+2026-09-30,RN,delinquency_pf,6.184153,%,BCB SCR.data v2
+2026-09-30,RN,delinquency_pj,4.164424,%,BCB SCR.data v2
+2026-09-30,RN,delinquency_revolving,31.285176,%,BCB SCR.data v2
+2026-09-30,RN,delinquency_vehicle,6.0363,%,BCB SCR.data v2
+2026-09-30,RN,problem_assets_pf,9.892823,%,BCB SCR.data v2
+2026-09-30,RN,problem_assets_pj,6.008997,%,BCB SCR.data v2
+2026-09-30,RO,credit_balance_pf,52740.855838,R$ mi,BCB SCR.data v2
+2026-09-30,RO,credit_balance_pj,12457.107743,R$ mi,BCB SCR.data v2
+2026-09-30,RO,delinquency_card,10.910193,%,BCB SCR.data v2
+2026-09-30,RO,delinquency_personal,7.020548,%,BCB SCR.data v2
+2026-09-30,RO,delinquency_pf,7.125706,%,BCB SCR.data v2
+2026-09-30,RO,delinquency_pj,6.177819,%,BCB SCR.data v2
+2026-09-30,RO,delinquency_revolving,13.703927,%,BCB SCR.data v2
+2026-09-30,RO,delinquency_vehicle,6.075924,%,BCB SCR.data v2
+2026-09-30,RO,problem_assets_pf,10.856185,%,BCB SCR.data v2
+2026-09-30,RO,problem_assets_pj,9.565306,%,BCB SCR.data v2
+2026-09-30,RR,credit_balance_pf,13427.384459,R$ mi,BCB SCR.data v2
+2026-09-30,RR,credit_balance_pj,3693.608086,R$ mi,BCB SCR.data v2
+2026-09-30,RR,delinquency_card,14.723855,%,BCB SCR.data v2
+2026-09-30,RR,delinquency_personal,7.716491,%,BCB SCR.data v2
+2026-09-30,RR,delinquency_pf,7.451354,%,BCB SCR.data v2
+2026-09-30,RR,delinquency_pj,4.083576,%,BCB SCR.data v2
+2026-09-30,RR,delinquency_revolving,20.680263,%,BCB SCR.data v2
+2026-09-30,RR,delinquency_vehicle,7.62771,%,BCB SCR.data v2
+2026-09-30,RR,problem_assets_pf,10.252515,%,BCB SCR.data v2
+2026-09-30,RR,problem_assets_pj,6.320789,%,BCB SCR.data v2
+2026-09-30,RS,credit_balance_pf,351450.608411,R$ mi,BCB SCR.data v2
+2026-09-30,RS,credit_balance_pj,190602.898986,R$ mi,BCB SCR.data v2
+2026-09-30,RS,delinquency_card,10.093954,%,BCB SCR.data v2
+2026-09-30,RS,delinquency_personal,6.593161,%,BCB SCR.data v2
+2026-09-30,RS,delinquency_pf,5.797614,%,BCB SCR.data v2
+2026-09-30,RS,delinquency_pj,3.876615,%,BCB SCR.data v2
+2026-09-30,RS,delinquency_revolving,17.172146,%,BCB SCR.data v2
+2026-09-30,RS,delinquency_vehicle,7.663704,%,BCB SCR.data v2
+2026-09-30,RS,problem_assets_pf,9.265809,%,BCB SCR.data v2
+2026-09-30,RS,problem_assets_pj,6.576926,%,BCB SCR.data v2
+2026-09-30,SC,credit_balance_pf,236827.587486,R$ mi,BCB SCR.data v2
+2026-09-30,SC,credit_balance_pj,187762.182358,R$ mi,BCB SCR.data v2
+2026-09-30,SC,delinquency_card,8.58586,%,BCB SCR.data v2
+2026-09-30,SC,delinquency_personal,6.177473,%,BCB SCR.data v2
+2026-09-30,SC,delinquency_pf,4.612475,%,BCB SCR.data v2
+2026-09-30,SC,delinquency_pj,2.955463,%,BCB SCR.data v2
+2026-09-30,SC,delinquency_revolving,13.32063,%,BCB SCR.data v2
+2026-09-30,SC,delinquency_vehicle,6.209009,%,BCB SCR.data v2
+2026-09-30,SC,problem_assets_pf,7.269256,%,BCB SCR.data v2
+2026-09-30,SC,problem_assets_pj,5.647006,%,BCB SCR.data v2
+2026-09-30,SE,credit_balance_pf,37830.368362,R$ mi,BCB SCR.data v2
+2026-09-30,SE,credit_balance_pj,10569.242403,R$ mi,BCB SCR.data v2
+2026-09-30,SE,delinquency_card,11.434156,%,BCB SCR.data v2
+2026-09-30,SE,delinquency_personal,6.308981,%,BCB SCR.data v2
+2026-09-30,SE,delinquency_pf,6.157385,%,BCB SCR.data v2
+2026-09-30,SE,delinquency_pj,4.79439,%,BCB SCR.data v2
+2026-09-30,SE,delinquency_revolving,28.176056,%,BCB SCR.data v2
+2026-09-30,SE,delinquency_vehicle,7.532874,%,BCB SCR.data v2
+2026-09-30,SE,problem_assets_pf,9.103665,%,BCB SCR.data v2
+2026-09-30,SE,problem_assets_pj,8.165451,%,BCB SCR.data v2
+2026-09-30,SP,credit_balance_pf,1272182.75259,R$ mi,BCB SCR.data v2
+2026-09-30,SP,credit_balance_pj,1053705.896316,R$ mi,BCB SCR.data v2
+2026-09-30,SP,delinquency_card,10.323256,%,BCB SCR.data v2
+2026-09-30,SP,delinquency_personal,6.612957,%,BCB SCR.data v2
+2026-09-30,SP,delinquency_pf,5.351713,%,BCB SCR.data v2
+2026-09-30,SP,delinquency_pj,2.345009,%,BCB SCR.data v2
+2026-09-30,SP,delinquency_revolving,18.620072,%,BCB SCR.data v2
+2026-09-30,SP,delinquency_vehicle,6.446105,%,BCB SCR.data v2
+2026-09-30,SP,problem_assets_pf,8.420613,%,BCB SCR.data v2
+2026-09-30,SP,problem_assets_pj,6.440113,%,BCB SCR.data v2
+2026-09-30,TO,credit_balance_pf,43582.687841,R$ mi,BCB SCR.data v2
+2026-09-30,TO,credit_balance_pj,16730.545032,R$ mi,BCB SCR.data v2
+2026-09-30,TO,delinquency_card,12.361141,%,BCB SCR.data v2
+2026-09-30,TO,delinquency_personal,7.773859,%,BCB SCR.data v2
+2026-09-30,TO,delinquency_pf,10.850941,%,BCB SCR.data v2
+2026-09-30,TO,delinquency_pj,4.228727,%,BCB SCR.data v2
+2026-09-30,TO,delinquency_revolving,16.664474,%,BCB SCR.data v2
+2026-09-30,TO,delinquency_vehicle,6.27208,%,BCB SCR.data v2
+2026-09-30,TO,problem_assets_pf,15.545465,%,BCB SCR.data v2
+2026-09-30,TO,problem_assets_pj,6.587447,%,BCB SCR.data v2
