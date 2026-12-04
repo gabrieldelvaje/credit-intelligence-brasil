@@ -345,9 +345,9 @@
       "policy rate"
     ],
     "first_reference": "2011-01-01",
-    "latest_reference": "2026-12-03",
+    "latest_reference": "2026-12-04",
     "latest_value": 13.75,
-    "rows": 5816
+    "rows": 5817
   },
   {
     "key": "ipca",
