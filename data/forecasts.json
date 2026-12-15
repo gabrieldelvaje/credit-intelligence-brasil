@@ -2,7 +2,7 @@
   "delinquency_pf": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-14T01:04:01+00:00",
+    "generated_at_utc": "2026-12-15T06:47:00+00:00",
     "observed_through": "2026-10-01",
     "points": [
       {
@@ -48,7 +48,7 @@
   "delinquency_pj": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-14T01:04:10+00:00",
+    "generated_at_utc": "2026-12-15T06:47:00+00:00",
     "observed_through": "2026-10-01",
     "points": [
       {
@@ -94,7 +94,7 @@
   "delinquency_card": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-14T01:04:20+00:00",
+    "generated_at_utc": "2026-12-15T06:47:01+00:00",
     "observed_through": "2026-10-01",
     "points": [
       {
@@ -140,7 +140,7 @@
   "delinquency_revolving": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-14T01:04:30+00:00",
+    "generated_at_utc": "2026-12-15T06:47:01+00:00",
     "observed_through": "2026-10-01",
     "points": [
       {
@@ -186,7 +186,7 @@
   "delinquency_personal": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-14T01:04:35+00:00",
+    "generated_at_utc": "2026-12-15T06:47:02+00:00",
     "observed_through": "2026-10-01",
     "points": [
       {
@@ -232,7 +232,7 @@
   "delinquency_vehicle": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-14T01:04:36+00:00",
+    "generated_at_utc": "2026-12-15T06:47:02+00:00",
     "observed_through": "2026-10-01",
     "points": [
       {
