@@ -20,9 +20,9 @@
       "individual delinquency"
     ],
     "first_reference": "2011-03-01",
-    "latest_reference": "2026-10-01",
-    "latest_value": 6.13,
-    "rows": 188
+    "latest_reference": "2026-11-01",
+    "latest_value": 6.26,
+    "rows": 189
   },
   {
     "key": "delinquency_pj",
@@ -44,9 +44,9 @@
       "business delinquency"
     ],
     "first_reference": "2011-03-01",
-    "latest_reference": "2026-10-01",
-    "latest_value": 3.32,
-    "rows": 188
+    "latest_reference": "2026-11-01",
+    "latest_value": 3.35,
+    "rows": 189
   },
   {
     "key": "delinquency_card",
@@ -88,9 +88,9 @@
       "revolving delinquency"
     ],
     "first_reference": "2011-03-01",
-    "latest_reference": "2026-10-01",
-    "latest_value": 65.85,
-    "rows": 188
+    "latest_reference": "2026-11-01",
+    "latest_value": 65.41,
+    "rows": 189
   },
   {
     "key": "delinquency_personal",
@@ -109,9 +109,9 @@
       "personal loan delinquency"
     ],
     "first_reference": "2011-03-01",
-    "latest_reference": "2026-10-01",
-    "latest_value": 6.41,
-    "rows": 188
+    "latest_reference": "2026-11-01",
+    "latest_value": 6.55,
+    "rows": 189
   },
   {
     "key": "delinquency_vehicle",
@@ -132,9 +132,9 @@
       "auto loans"
     ],
     "first_reference": "2011-03-01",
-    "latest_reference": "2026-10-01",
-    "latest_value": 6.63,
-    "rows": 188
+    "latest_reference": "2026-11-01",
+    "latest_value": 6.67,
+    "rows": 189
   },
   {
     "key": "household_debt",
@@ -153,9 +153,9 @@
       "debt to income"
     ],
     "first_reference": "2005-01-01",
-    "latest_reference": "2026-09-01",
-    "latest_value": 50.02,
-    "rows": 261
+    "latest_reference": "2026-10-01",
+    "latest_value": 50.14,
+    "rows": 262
   },
   {
     "key": "household_debt_ex_housing",
@@ -173,9 +173,9 @@
       "household debt excluding housing"
     ],
     "first_reference": "2005-01-01",
-    "latest_reference": "2026-09-01",
-    "latest_value": 30.84,
-    "rows": 261
+    "latest_reference": "2026-10-01",
+    "latest_value": 30.83,
+    "rows": 262
   },
   {
     "key": "income_commitment",
@@ -195,9 +195,9 @@
       "income commitment"
     ],
     "first_reference": "2005-03-01",
-    "latest_reference": "2026-09-01",
-    "latest_value": 29.02,
-    "rows": 259
+    "latest_reference": "2026-10-01",
+    "latest_value": 28.92,
+    "rows": 260
   },
   {
     "key": "credit_balance_pf",
@@ -216,9 +216,9 @@
       "household credit balance"
     ],
     "first_reference": "2007-03-01",
-    "latest_reference": "2026-10-01",
-    "latest_value": 4718773.0,
-    "rows": 236
+    "latest_reference": "2026-11-01",
+    "latest_value": 4756827.0,
+    "rows": 237
   },
   {
     "key": "credit_balance_pj",
@@ -237,9 +237,9 @@
       "corporate credit balance"
     ],
     "first_reference": "2007-03-01",
-    "latest_reference": "2026-10-01",
-    "latest_value": 2747382.0,
-    "rows": 236
+    "latest_reference": "2026-11-01",
+    "latest_value": 2759775.0,
+    "rows": 237
   },
   {
     "key": "credit_grants_pf",
@@ -259,9 +259,9 @@
       "new household credit"
     ],
     "first_reference": "2011-03-01",
-    "latest_reference": "2026-10-01",
-    "latest_value": 393962.0,
-    "rows": 188
+    "latest_reference": "2026-11-01",
+    "latest_value": 396155.0,
+    "rows": 189
   },
   {
     "key": "credit_grants_pj",
@@ -281,9 +281,9 @@
       "new corporate credit"
     ],
     "first_reference": "2011-03-01",
-    "latest_reference": "2026-10-01",
-    "latest_value": 309969.0,
-    "rows": 188
+    "latest_reference": "2026-11-01",
+    "latest_value": 321407.0,
+    "rows": 189
   },
   {
     "key": "credit_interest_pf",
@@ -304,9 +304,9 @@
       "consumer credit interest"
     ],
     "first_reference": "2011-03-01",
-    "latest_reference": "2026-10-01",
-    "latest_value": 2.75,
-    "rows": 188
+    "latest_reference": "2026-11-01",
+    "latest_value": 2.8,
+    "rows": 189
   },
   {
     "key": "credit_interest_pj",
@@ -324,9 +324,9 @@
       "corporate credit interest"
     ],
     "first_reference": "2011-03-01",
-    "latest_reference": "2026-10-01",
-    "latest_value": 1.62,
-    "rows": 188
+    "latest_reference": "2026-11-01",
+    "latest_value": 1.57,
+    "rows": 189
   },
   {
     "key": "selic",
@@ -345,9 +345,9 @@
       "policy rate"
     ],
     "first_reference": "2011-01-01",
-    "latest_reference": "2026-12-27",
+    "latest_reference": "2026-12-28",
     "latest_value": 13.75,
-    "rows": 5840
+    "rows": 5841
   },
   {
     "key": "ipca",

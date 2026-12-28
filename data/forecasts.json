@@ -2,44 +2,44 @@
   "delinquency_pf": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-27T16:19:25+00:00",
-    "observed_through": "2026-10-01",
+    "generated_at_utc": "2026-12-28T20:07:35+00:00",
+    "observed_through": "2026-11-01",
     "points": [
       {
-        "date": "2026-11-01",
-        "value": 5.3358,
-        "low80": 4.6305,
-        "high80": 6.041
-      },
-      {
         "date": "2026-12-01",
-        "value": 5.3364,
-        "low80": 4.6255,
-        "high80": 6.0474
+        "value": 5.4252,
+        "low80": 4.695,
+        "high80": 6.1554
       },
       {
         "date": "2027-01-01",
-        "value": 5.359,
-        "low80": 4.6423,
-        "high80": 6.0756
+        "value": 5.4384,
+        "low80": 4.7022,
+        "high80": 6.1745
       },
       {
         "date": "2027-02-01",
-        "value": 5.4072,
-        "low80": 4.6848,
-        "high80": 6.1295
+        "value": 5.4715,
+        "low80": 4.7295,
+        "high80": 6.2136
       },
       {
         "date": "2027-03-01",
-        "value": 5.478,
-        "low80": 4.75,
-        "high80": 6.2059
+        "value": 5.5261,
+        "low80": 4.7781,
+        "high80": 6.274
       },
       {
         "date": "2027-04-01",
-        "value": 5.5622,
-        "low80": 4.8287,
-        "high80": 6.2958
+        "value": 5.5975,
+        "low80": 4.8437,
+        "high80": 6.3513
+      },
+      {
+        "date": "2027-05-01",
+        "value": 5.6769,
+        "low80": 4.9173,
+        "high80": 6.4364
       }
     ],
     "note_pt": "Projeção estatística de tendência + sazonalidade; não é previsão oficial.",
@@ -48,44 +48,44 @@
   "delinquency_pj": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-27T16:19:26+00:00",
-    "observed_through": "2026-10-01",
+    "generated_at_utc": "2026-12-28T20:07:36+00:00",
+    "observed_through": "2026-11-01",
     "points": [
       {
-        "date": "2026-11-01",
-        "value": 3.2657,
-        "low80": 2.8136,
-        "high80": 3.7178
-      },
-      {
         "date": "2026-12-01",
-        "value": 3.2739,
-        "low80": 2.8181,
-        "high80": 3.7297
+        "value": 3.2806,
+        "low80": 2.8292,
+        "high80": 3.7321
       },
       {
         "date": "2027-01-01",
-        "value": 3.3034,
-        "low80": 2.844,
-        "high80": 3.7628
+        "value": 3.3072,
+        "low80": 2.8521,
+        "high80": 3.7624
       },
       {
         "date": "2027-02-01",
-        "value": 3.3538,
-        "low80": 2.8908,
-        "high80": 3.8169
+        "value": 3.3539,
+        "low80": 2.8951,
+        "high80": 3.8127
       },
       {
         "date": "2027-03-01",
-        "value": 3.4191,
-        "low80": 2.9525,
-        "high80": 3.8858
+        "value": 3.4155,
+        "low80": 2.9531,
+        "high80": 3.878
       },
       {
         "date": "2027-04-01",
-        "value": 3.4893,
-        "low80": 3.0191,
-        "high80": 3.9595
+        "value": 3.4831,
+        "low80": 3.0171,
+        "high80": 3.9491
+      },
+      {
+        "date": "2027-05-01",
+        "value": 3.546,
+        "low80": 3.0764,
+        "high80": 4.0155
       }
     ],
     "note_pt": "Projeção estatística de tendência + sazonalidade; não é previsão oficial.",
@@ -94,7 +94,7 @@
   "delinquency_card": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-27T16:19:27+00:00",
+    "generated_at_utc": "2026-12-28T20:07:36+00:00",
     "observed_through": "2026-10-01",
     "points": [
       {
@@ -140,44 +140,44 @@
   "delinquency_revolving": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-27T16:19:28+00:00",
-    "observed_through": "2026-10-01",
+    "generated_at_utc": "2026-12-28T20:07:37+00:00",
+    "observed_through": "2026-11-01",
     "points": [
       {
-        "date": "2026-11-01",
-        "value": 65.4899,
-        "low80": 62.1242,
-        "high80": 68.8555
-      },
-      {
         "date": "2026-12-01",
-        "value": 65.4398,
-        "low80": 62.0467,
-        "high80": 68.8329
+        "value": 65.3729,
+        "low80": 62.2349,
+        "high80": 68.511
       },
       {
         "date": "2027-01-01",
-        "value": 65.5496,
-        "low80": 62.1292,
-        "high80": 68.97
+        "value": 65.3917,
+        "low80": 62.228,
+        "high80": 68.5553
       },
       {
         "date": "2027-02-01",
-        "value": 65.8939,
-        "low80": 62.4465,
-        "high80": 69.3413
+        "value": 65.6286,
+        "low80": 62.4395,
+        "high80": 68.8176
       },
       {
         "date": "2027-03-01",
-        "value": 66.4846,
-        "low80": 63.0104,
-        "high80": 69.9588
+        "value": 66.1217,
+        "low80": 62.9074,
+        "high80": 69.3359
       },
       {
         "date": "2027-04-01",
-        "value": 67.2676,
-        "low80": 63.7668,
-        "high80": 70.7685
+        "value": 66.8404,
+        "low80": 63.6011,
+        "high80": 70.0797
+      },
+      {
+        "date": "2027-05-01",
+        "value": 67.6938,
+        "low80": 64.4296,
+        "high80": 70.9579
       }
     ],
     "note_pt": "Projeção estatística de tendência + sazonalidade; não é previsão oficial.",
@@ -186,44 +186,44 @@
   "delinquency_personal": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-27T16:19:29+00:00",
-    "observed_through": "2026-10-01",
+    "generated_at_utc": "2026-12-28T20:07:38+00:00",
+    "observed_through": "2026-11-01",
     "points": [
       {
-        "date": "2026-11-01",
-        "value": 5.2435,
-        "low80": 4.4405,
-        "high80": 6.0465
-      },
-      {
         "date": "2026-12-01",
-        "value": 5.2308,
-        "low80": 4.4212,
-        "high80": 6.0403
+        "value": 5.361,
+        "low80": 4.5126,
+        "high80": 6.2094
       },
       {
         "date": "2027-01-01",
-        "value": 5.2356,
-        "low80": 4.4195,
-        "high80": 6.0517
+        "value": 5.3569,
+        "low80": 4.5015,
+        "high80": 6.2122
       },
       {
         "date": "2027-02-01",
-        "value": 5.2658,
-        "low80": 4.4433,
-        "high80": 6.0883
+        "value": 5.3711,
+        "low80": 4.5089,
+        "high80": 6.2333
       },
       {
         "date": "2027-03-01",
-        "value": 5.3225,
-        "low80": 4.4936,
-        "high80": 6.1514
+        "value": 5.4097,
+        "low80": 4.5407,
+        "high80": 6.2787
       },
       {
         "date": "2027-04-01",
-        "value": 5.3995,
-        "low80": 4.5643,
-        "high80": 6.2348
+        "value": 5.472,
+        "low80": 4.5963,
+        "high80": 6.3478
+      },
+      {
+        "date": "2027-05-01",
+        "value": 5.5512,
+        "low80": 4.6687,
+        "high80": 6.4337
       }
     ],
     "note_pt": "Projeção estatística de tendência + sazonalidade; não é previsão oficial.",
@@ -232,44 +232,44 @@
   "delinquency_vehicle": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-27T16:19:30+00:00",
-    "observed_through": "2026-10-01",
+    "generated_at_utc": "2026-12-28T20:07:39+00:00",
+    "observed_through": "2026-11-01",
     "points": [
       {
-        "date": "2026-11-01",
-        "value": 5.8747,
-        "low80": 4.9654,
-        "high80": 6.7839
-      },
-      {
         "date": "2026-12-01",
-        "value": 5.8346,
-        "low80": 4.9179,
-        "high80": 6.7512
+        "value": 5.9028,
+        "low80": 4.9951,
+        "high80": 6.8105
       },
       {
         "date": "2027-01-01",
-        "value": 5.8391,
-        "low80": 4.9151,
-        "high80": 6.7632
+        "value": 5.8885,
+        "low80": 4.9733,
+        "high80": 6.8036
       },
       {
         "date": "2027-02-01",
-        "value": 5.8935,
-        "low80": 4.9622,
-        "high80": 6.8248
+        "value": 5.917,
+        "low80": 4.9945,
+        "high80": 6.8394
       },
       {
         "date": "2027-03-01",
-        "value": 5.9895,
-        "low80": 5.0509,
-        "high80": 6.928
+        "value": 5.987,
+        "low80": 5.0573,
+        "high80": 6.9168
       },
       {
         "date": "2027-04-01",
-        "value": 6.1076,
-        "low80": 5.1619,
-        "high80": 7.0534
+        "value": 6.0862,
+        "low80": 5.1492,
+        "high80": 7.0232
+      },
+      {
+        "date": "2027-05-01",
+        "value": 6.1943,
+        "low80": 5.2502,
+        "high80": 7.1385
       }
     ],
     "note_pt": "Projeção estatística de tendência + sazonalidade; não é previsão oficial.",

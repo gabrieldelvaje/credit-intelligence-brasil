@@ -9686,20 +9686,20 @@ date,key,value,series_code,category,frequency,unit
 2026-07-29,selic,14.25,432,macro,daily,% a.a.
 2026-07-30,selic,14.25,432,macro,daily,% a.a.
 2026-07-31,selic,14.25,432,macro,daily,% a.a.
-2026-08-01,credit_balance_pf,4680478.0,20541,credito,monthly,R$ mi
-2026-08-01,credit_balance_pj,2731883.0,20540,credito,monthly,R$ mi
-2026-08-01,credit_grants_pf,398368.0,20633,credito,monthly,R$ mi
-2026-08-01,credit_grants_pj,337783.0,20632,credito,monthly,R$ mi
+2026-08-01,credit_balance_pf,4680486.0,20541,credito,monthly,R$ mi
+2026-08-01,credit_balance_pj,2732031.0,20540,credito,monthly,R$ mi
+2026-08-01,credit_grants_pf,398443.0,20633,credito,monthly,R$ mi
+2026-08-01,credit_grants_pj,337899.0,20632,credito,monthly,R$ mi
 2026-08-01,credit_interest_pf,2.73,25435,juros,monthly,% a.m.
-2026-08-01,credit_interest_pj,1.51,25434,juros,monthly,% a.m.
+2026-08-01,credit_interest_pj,1.5,25434,juros,monthly,% a.m.
 2026-08-01,delinquency_card,9.93,21129,inadimplencia,monthly,%
 2026-08-01,delinquency_personal,6.21,21120,inadimplencia,monthly,%
 2026-08-01,delinquency_pf,6.04,21084,inadimplencia,monthly,%
 2026-08-01,delinquency_pj,3.36,21083,inadimplencia,monthly,%
 2026-08-01,delinquency_revolving,66.12,21127,inadimplencia,monthly,%
-2026-08-01,delinquency_vehicle,6.57,21121,inadimplencia,monthly,%
-2026-08-01,household_debt,50.07,29037,familias,monthly,%
-2026-08-01,household_debt_ex_housing,30.93,29038,familias,monthly,%
+2026-08-01,delinquency_vehicle,6.56,21121,inadimplencia,monthly,%
+2026-08-01,household_debt,50.08,29037,familias,monthly,%
+2026-08-01,household_debt_ex_housing,30.94,29038,familias,monthly,%
 2026-08-01,income_commitment,28.93,29034,familias,monthly,%
 2026-08-01,ipca,-0.32,433,macro,monthly,%
 2026-08-01,real_income,5784.0,24380,macro,monthly,R$
@@ -9735,21 +9735,21 @@ date,key,value,series_code,category,frequency,unit
 2026-08-29,selic,14.0,432,macro,daily,% a.a.
 2026-08-30,selic,14.0,432,macro,daily,% a.a.
 2026-08-31,selic,14.0,432,macro,daily,% a.a.
-2026-09-01,credit_balance_pf,4687849.0,20541,credito,monthly,R$ mi
-2026-09-01,credit_balance_pj,2749850.0,20540,credito,monthly,R$ mi
-2026-09-01,credit_grants_pf,392116.0,20633,credito,monthly,R$ mi
-2026-09-01,credit_grants_pj,343237.0,20632,credito,monthly,R$ mi
-2026-09-01,credit_interest_pf,2.75,25435,juros,monthly,% a.m.
+2026-09-01,credit_balance_pf,4688682.0,20541,credito,monthly,R$ mi
+2026-09-01,credit_balance_pj,2750675.0,20540,credito,monthly,R$ mi
+2026-09-01,credit_grants_pf,392376.0,20633,credito,monthly,R$ mi
+2026-09-01,credit_grants_pj,343344.0,20632,credito,monthly,R$ mi
+2026-09-01,credit_interest_pf,2.76,25435,juros,monthly,% a.m.
 2026-09-01,credit_interest_pj,1.49,25434,juros,monthly,% a.m.
 2026-09-01,delinquency_card,10.06,21129,inadimplencia,monthly,%
-2026-09-01,delinquency_personal,6.24,21120,inadimplencia,monthly,%
+2026-09-01,delinquency_personal,6.26,21120,inadimplencia,monthly,%
 2026-09-01,delinquency_pf,5.99,21084,inadimplencia,monthly,%
 2026-09-01,delinquency_pj,3.3,21083,inadimplencia,monthly,%
-2026-09-01,delinquency_revolving,65.62,21127,inadimplencia,monthly,%
+2026-09-01,delinquency_revolving,65.63,21127,inadimplencia,monthly,%
 2026-09-01,delinquency_vehicle,6.76,21121,inadimplencia,monthly,%
-2026-09-01,household_debt,50.02,29037,familias,monthly,%
+2026-09-01,household_debt,50.01,29037,familias,monthly,%
 2026-09-01,household_debt_ex_housing,30.84,29038,familias,monthly,%
-2026-09-01,income_commitment,29.02,29034,familias,monthly,%
+2026-09-01,income_commitment,28.99,29034,familias,monthly,%
 2026-09-01,ipca,0.82,433,macro,monthly,%
 2026-09-01,real_income,5628.0,24380,macro,monthly,R$
 2026-09-01,selic,14.0,432,macro,daily,% a.a.
@@ -9783,18 +9783,21 @@ date,key,value,series_code,category,frequency,unit
 2026-09-28,selic,13.75,432,macro,daily,% a.a.
 2026-09-29,selic,13.75,432,macro,daily,% a.a.
 2026-09-30,selic,13.75,432,macro,daily,% a.a.
-2026-10-01,credit_balance_pf,4718773.0,20541,credito,monthly,R$ mi
-2026-10-01,credit_balance_pj,2747382.0,20540,credito,monthly,R$ mi
-2026-10-01,credit_grants_pf,393962.0,20633,credito,monthly,R$ mi
-2026-10-01,credit_grants_pj,309969.0,20632,credito,monthly,R$ mi
+2026-10-01,credit_balance_pf,4717056.0,20541,credito,monthly,R$ mi
+2026-10-01,credit_balance_pj,2742022.0,20540,credito,monthly,R$ mi
+2026-10-01,credit_grants_pf,391477.0,20633,credito,monthly,R$ mi
+2026-10-01,credit_grants_pj,310183.0,20632,credito,monthly,R$ mi
 2026-10-01,credit_interest_pf,2.75,25435,juros,monthly,% a.m.
-2026-10-01,credit_interest_pj,1.62,25434,juros,monthly,% a.m.
+2026-10-01,credit_interest_pj,1.61,25434,juros,monthly,% a.m.
 2026-10-01,delinquency_card,10.08,21129,inadimplencia,monthly,%
-2026-10-01,delinquency_personal,6.41,21120,inadimplencia,monthly,%
-2026-10-01,delinquency_pf,6.13,21084,inadimplencia,monthly,%
+2026-10-01,delinquency_personal,6.43,21120,inadimplencia,monthly,%
+2026-10-01,delinquency_pf,6.14,21084,inadimplencia,monthly,%
 2026-10-01,delinquency_pj,3.32,21083,inadimplencia,monthly,%
-2026-10-01,delinquency_revolving,65.85,21127,inadimplencia,monthly,%
+2026-10-01,delinquency_revolving,65.84,21127,inadimplencia,monthly,%
 2026-10-01,delinquency_vehicle,6.63,21121,inadimplencia,monthly,%
+2026-10-01,household_debt,50.14,29037,familias,monthly,%
+2026-10-01,household_debt_ex_housing,30.83,29038,familias,monthly,%
+2026-10-01,income_commitment,28.92,29034,familias,monthly,%
 2026-10-01,ipca,0.14,433,macro,monthly,%
 2026-10-01,real_income,5567.0,24380,macro,monthly,R$
 2026-10-01,selic,13.75,432,macro,daily,% a.a.
@@ -9829,6 +9832,17 @@ date,key,value,series_code,category,frequency,unit
 2026-10-29,selic,13.75,432,macro,daily,% a.a.
 2026-10-30,selic,13.75,432,macro,daily,% a.a.
 2026-10-31,selic,13.75,432,macro,daily,% a.a.
+2026-11-01,credit_balance_pf,4756827.0,20541,credito,monthly,R$ mi
+2026-11-01,credit_balance_pj,2759775.0,20540,credito,monthly,R$ mi
+2026-11-01,credit_grants_pf,396155.0,20633,credito,monthly,R$ mi
+2026-11-01,credit_grants_pj,321407.0,20632,credito,monthly,R$ mi
+2026-11-01,credit_interest_pf,2.8,25435,juros,monthly,% a.m.
+2026-11-01,credit_interest_pj,1.57,25434,juros,monthly,% a.m.
+2026-11-01,delinquency_personal,6.55,21120,inadimplencia,monthly,%
+2026-11-01,delinquency_pf,6.26,21084,inadimplencia,monthly,%
+2026-11-01,delinquency_pj,3.35,21083,inadimplencia,monthly,%
+2026-11-01,delinquency_revolving,65.41,21127,inadimplencia,monthly,%
+2026-11-01,delinquency_vehicle,6.67,21121,inadimplencia,monthly,%
 2026-11-01,ipca,0.36,433,macro,monthly,%
 2026-11-01,selic,13.75,432,macro,daily,% a.a.
 2026-11-02,selic,13.75,432,macro,daily,% a.a.
@@ -9887,3 +9901,4 @@ date,key,value,series_code,category,frequency,unit
 2026-12-25,selic,13.75,432,macro,daily,% a.a.
 2026-12-26,selic,13.75,432,macro,daily,% a.a.
 2026-12-27,selic,13.75,432,macro,daily,% a.a.
+2026-12-28,selic,13.75,432,macro,daily,% a.a.
