@@ -2,7 +2,7 @@
   "delinquency_pf": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-28T20:07:35+00:00",
+    "generated_at_utc": "2026-12-29T17:22:02+00:00",
     "observed_through": "2026-11-01",
     "points": [
       {
@@ -48,7 +48,7 @@
   "delinquency_pj": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-28T20:07:36+00:00",
+    "generated_at_utc": "2026-12-29T17:22:03+00:00",
     "observed_through": "2026-11-01",
     "points": [
       {
@@ -94,44 +94,44 @@
   "delinquency_card": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-28T20:07:36+00:00",
-    "observed_through": "2026-10-01",
+    "generated_at_utc": "2026-12-29T17:22:04+00:00",
+    "observed_through": "2026-11-01",
     "points": [
       {
-        "date": "2026-11-01",
-        "value": 9.2571,
-        "low80": 7.9845,
-        "high80": 10.5297
-      },
-      {
         "date": "2026-12-01",
-        "value": 9.1912,
-        "low80": 7.9082,
-        "high80": 10.4742
+        "value": 9.2758,
+        "low80": 8.0355,
+        "high80": 10.5162
       },
       {
         "date": "2027-01-01",
-        "value": 9.2018,
-        "low80": 7.9085,
-        "high80": 10.4951
+        "value": 9.2509,
+        "low80": 8.0005,
+        "high80": 10.5014
       },
       {
         "date": "2027-02-01",
-        "value": 9.299,
-        "low80": 7.9955,
-        "high80": 10.6025
+        "value": 9.3022,
+        "low80": 8.0417,
+        "high80": 10.5627
       },
       {
         "date": "2027-03-01",
-        "value": 9.4697,
-        "low80": 8.1561,
-        "high80": 10.7834
+        "value": 9.4286,
+        "low80": 8.1581,
+        "high80": 10.699
       },
       {
         "date": "2027-04-01",
-        "value": 9.6813,
-        "low80": 8.3575,
-        "high80": 11.005
+        "value": 9.6089,
+        "low80": 8.3286,
+        "high80": 10.8893
+      },
+      {
+        "date": "2027-05-01",
+        "value": 9.8075,
+        "low80": 8.5174,
+        "high80": 11.0977
       }
     ],
     "note_pt": "Projeção estatística de tendência + sazonalidade; não é previsão oficial.",
@@ -140,7 +140,7 @@
   "delinquency_revolving": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-28T20:07:37+00:00",
+    "generated_at_utc": "2026-12-29T17:22:05+00:00",
     "observed_through": "2026-11-01",
     "points": [
       {
@@ -186,7 +186,7 @@
   "delinquency_personal": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-28T20:07:38+00:00",
+    "generated_at_utc": "2026-12-29T17:22:05+00:00",
     "observed_through": "2026-11-01",
     "points": [
       {
@@ -232,7 +232,7 @@
   "delinquency_vehicle": {
     "model": "trend_seasonality_ols",
     "horizon_months": 6,
-    "generated_at_utc": "2026-12-28T20:07:39+00:00",
+    "generated_at_utc": "2026-12-29T17:22:06+00:00",
     "observed_through": "2026-11-01",
     "points": [
       {

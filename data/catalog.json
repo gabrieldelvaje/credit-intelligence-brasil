@@ -66,9 +66,9 @@
       "total credit card"
     ],
     "first_reference": "2011-03-01",
-    "latest_reference": "2026-10-01",
-    "latest_value": 10.08,
-    "rows": 188
+    "latest_reference": "2026-11-01",
+    "latest_value": 10.27,
+    "rows": 189
   },
   {
     "key": "delinquency_revolving",
@@ -345,9 +345,9 @@
       "policy rate"
     ],
     "first_reference": "2011-01-01",
-    "latest_reference": "2026-12-28",
+    "latest_reference": "2026-12-29",
     "latest_value": 13.75,
-    "rows": 5841
+    "rows": 5842
   },
   {
     "key": "ipca",
