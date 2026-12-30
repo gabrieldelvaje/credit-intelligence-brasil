@@ -9845,7 +9845,9 @@ date,key,value,series_code,category,frequency,unit
 2026-11-01,delinquency_revolving,65.41,21127,inadimplencia,monthly,%
 2026-11-01,delinquency_vehicle,6.67,21121,inadimplencia,monthly,%
 2026-11-01,ipca,0.36,433,macro,monthly,%
+2026-11-01,real_income,5506.0,24380,macro,monthly,R$
 2026-11-01,selic,13.75,432,macro,daily,% a.a.
+2026-11-01,unemployment,5.0,24369,macro,monthly,%
 2026-11-02,selic,13.75,432,macro,daily,% a.a.
 2026-11-03,selic,13.75,432,macro,daily,% a.a.
 2026-11-04,selic,13.75,432,macro,daily,% a.a.
@@ -9904,3 +9906,4 @@ date,key,value,series_code,category,frequency,unit
 2026-12-27,selic,13.75,432,macro,daily,% a.a.
 2026-12-28,selic,13.75,432,macro,daily,% a.a.
 2026-12-29,selic,13.75,432,macro,daily,% a.a.
+2026-12-30,selic,13.75,432,macro,daily,% a.a.

@@ -345,9 +345,9 @@
       "policy rate"
     ],
     "first_reference": "2011-01-01",
-    "latest_reference": "2026-12-29",
+    "latest_reference": "2026-12-30",
     "latest_value": 13.75,
-    "rows": 5842
+    "rows": 5843
   },
   {
     "key": "ipca",
@@ -389,9 +389,9 @@
       "jobless rate"
     ],
     "first_reference": "2012-03-01",
-    "latest_reference": "2026-10-01",
-    "latest_value": 5.1,
-    "rows": 176
+    "latest_reference": "2026-11-01",
+    "latest_value": 5.0,
+    "rows": 177
   },
   {
     "key": "real_income",
@@ -415,8 +415,8 @@
       "average earnings"
     ],
     "first_reference": "2012-03-01",
-    "latest_reference": "2026-10-01",
-    "latest_value": 5567.0,
-    "rows": 176
+    "latest_reference": "2026-11-01",
+    "latest_value": 5506.0,
+    "rows": 177
   }
 ]
